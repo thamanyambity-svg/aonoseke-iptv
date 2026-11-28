@@ -1,21 +1,29 @@
 {
-  "generatedAt": "2026-11-28T14:47:51.628Z",
+  "generatedAt": "2026-11-28T23:09:06.052Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1191,
-    "ok": 1012,
-    "geoBlocked": 173,
-    "pending": 7,
-    "dead": 2,
+    "checked": 1192,
+    "ok": 1034,
+    "geoBlocked": 175,
+    "pending": 2,
+    "dead": 6,
     "promotedBackups": 0,
-    "restored": 3,
-    "quarantined": 54
+    "restored": 25,
+    "quarantined": 35
   },
   "deadReasons": {
-    "HTTP 404": 1,
-    "segment : HTTP 404": 1
+    "délai dépassé": 2,
+    "HTTP 404": 4
   },
   "geoBlocked": [
+    {
+      "name": "ABC WWAY 3",
+      "country": "US",
+      "group": "News",
+      "url": "https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8",
+      "reason": "segment refusé (HTTP 403)",
+      "code": 403
+    },
     {
       "name": "NW Economie (576p)",
       "country": "TG",
@@ -1025,14 +1033,6 @@
       "code": 403
     },
     {
-      "name": "Esport3 (1080p)",
-      "country": "ES",
-      "group": "Sport",
-      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-      "reason": "segment refusé (HTTP 403)",
-      "code": 403
-    },
-    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1249,6 +1249,22 @@
       "code": 403
     },
     {
+      "name": "Jiangxi Children's Channel",
+      "country": "CN",
+      "group": "Kids",
+      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Jiangxi Movie Channel",
+      "country": "CN",
+      "group": "Movies",
+      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Kral Pop TV (720p)",
       "country": "TR",
       "group": "Music",
@@ -1403,6 +1419,23 @@
   ],
   "pending": [
     {
+      "name": "TeleHit (576p)",
+      "country": "MX",
+      "group": "Latino",
+      "url": "http://200.115.120.1:8000/play/ca048/index.m3u8",
+      "reason": "connexion refusée"
+    },
+    {
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    }
+  ],
+  "dead": [
+    {
       "name": "Sophia TV Italy (720p)",
       "country": "IT",
       "group": "Italy",
@@ -1417,56 +1450,35 @@
       "reason": "délai dépassé"
     },
     {
-      "name": "RTB 3",
-      "country": "BF",
-      "group": "Afrique",
-      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Jiangxi Children's Channel",
-      "country": "CN",
-      "group": "Kids",
-      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Jiangxi Movie Channel",
-      "country": "CN",
-      "group": "Movies",
-      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "NHK World",
-      "country": "JP",
-      "group": "International",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "AT5",
-      "country": "NL",
-      "group": "Netherlands",
-      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "TSTV (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflector.watchtstv.com/hls/livestream.m3u8",
+      "name": "Persiana Medical",
+      "country": "FR",
+      "group": "France",
+      "url": "https://phd2hls.persiana.live/hls/stream.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "CCTV-9 纪录",
-      "country": "CN",
-      "group": "China",
-      "url": "https://xykt-fix.github.io/Y77.m3u8",
-      "reason": "segment : HTTP 404",
+      "name": "Persiana Travel",
+      "country": "FR",
+      "group": "France",
+      "url": "https://ptravelhls.persiana.live/hls/stream.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Meta Film TV",
+      "country": "IR",
+      "group": "Movies",
+      "url": "https://metafilmhls.wns.live/hls/stream.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "T2 TV",
+      "country": "IR",
+      "group": "Music",
+      "url": "https://t2hls.wns.live/hls/stream.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     }
   ]
