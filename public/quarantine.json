@@ -390,21 +390,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-11-28T14:47:51.628Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Sophia TV Italy (720p)",
-      "country": "IT",
-      "group": "Italy",
-      "logo": "https://i.imgur.com/RPXusvS.png",
-      "url": "https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8",
-      "source": "iptv-org/it"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-11-28T23:09:06.052Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -419,32 +406,6 @@
     "since": "2026-11-28T23:09:06.052Z",
     "okRuns": 0,
     "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "Persiana Medical",
-      "country": "FR",
-      "group": "France",
-      "logo": "",
-      "url": "https://phd2hls.persiana.live/hls/stream.m3u8",
-      "source": "iptv-org/api-2026-10"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-28T23:09:06.052Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Persiana Travel",
-      "country": "FR",
-      "group": "France",
-      "logo": "",
-      "url": "https://ptravelhls.persiana.live/hls/stream.m3u8",
-      "source": "iptv-org/api-2026-10"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-28T23:09:06.052Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -486,6 +447,35 @@
     },
     "reason": "connexion refusée",
     "since": "2026-11-29T04:46:45.081Z",
+    "okRuns": 0,
+    "lastReason": "connexion refusée"
+  },
+  {
+    "channel": {
+      "name": "CCTV-1 综合",
+      "country": "CN",
+      "group": "China",
+      "logo": "",
+      "url": "http://69.30.245.50/live/cctv1.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-11-27T15:52:58.152Z"
+    },
+    "reason": "pas d'autorisation CORS (illisible dans le navigateur et l'appli)",
+    "since": "2026-11-29T14:48:22.467Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "TJK TV (1080p)",
+      "country": "TR",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/3zHdkYG.png",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-11-28T00:53:20.956Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-11-29T14:48:22.467Z",
     "okRuns": 0
   }
 ]

@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-11-29T04:46:45.081Z",
+  "generatedAt": "2026-11-29T14:48:22.467Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
     "checked": 1211,
-    "ok": 1008,
-    "geoBlocked": 200,
-    "pending": 3,
-    "dead": 1,
+    "ok": 1011,
+    "geoBlocked": 199,
+    "pending": 2,
+    "dead": 2,
     "promotedBackups": 0,
-    "restored": 1,
-    "quarantined": 35
+    "restored": 3,
+    "quarantined": 34
   },
   "deadReasons": {
-    "connexion refusée": 1
+    "pas d'autorisation CORS (illisible dans le navigateur et l'appli)": 1,
+    "segment : HTTP 404": 1
   },
   "geoBlocked": [
+    {
+      "name": "WDEF-TV News Chattanooga TN (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u8",
+      "reason": "segment refusé (HTTP 403)",
+      "code": 403
+    },
     {
       "name": "NW Economie (576p)",
       "country": "TG",
@@ -1040,14 +1049,6 @@
       "code": 403
     },
     {
-      "name": "Esport3 (1080p)",
-      "country": "ES",
-      "group": "Sport",
-      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-      "reason": "segment refusé (HTTP 403)",
-      "code": 403
-    },
-    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1424,14 +1425,6 @@
       "code": 403
     },
     {
-      "name": "CCTV-1 综合",
-      "country": "CN",
-      "group": "China",
-      "url": "http://69.30.245.50/live/cctv1.m3u8",
-      "reason": "message « indisponible dans votre pays »",
-      "code": 200
-    },
-    {
       "name": "AuroraTV (720p)",
       "country": "US",
       "group": "USA",
@@ -1618,35 +1611,36 @@
   ],
   "pending": [
     {
-      "name": "TVR Sport",
-      "country": "RO",
-      "group": "Sport",
-      "url": "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8",
+      "name": "American Horrors (480p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://107.167.7.162:8081/playlist/amhor/playlist.m3u8",
       "reason": "délai dépassé"
     },
     {
-      "name": "Super!",
+      "name": "Lazio Style Channel (720p)",
       "country": "IT",
-      "group": "Kids",
-      "url": "https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8",
-      "reason": "certificat invalide"
-    },
-    {
-      "name": "Sportivnyy (1080p)",
-      "country": "RU",
       "group": "Sport",
-      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
+      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
+      "reason": "délai dépassé"
     }
   ],
   "dead": [
     {
-      "name": "TeleHit (576p)",
-      "country": "MX",
-      "group": "Latino",
-      "url": "http://200.115.120.1:8000/play/ca048/index.m3u8",
-      "reason": "connexion refusée"
+      "name": "CCTV-1 综合",
+      "country": "CN",
+      "group": "China",
+      "url": "http://69.30.245.50/live/cctv1.m3u8",
+      "reason": "pas d'autorisation CORS (illisible dans le navigateur et l'appli)",
+      "code": 200
+    },
+    {
+      "name": "TJK TV (1080p)",
+      "country": "TR",
+      "group": "Sport",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
     }
   ]
 }
