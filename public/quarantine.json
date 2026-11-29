@@ -380,21 +380,6 @@
   },
   {
     "channel": {
-      "name": "CCTV-9 纪录",
-      "country": "CN",
-      "group": "China",
-      "logo": "",
-      "url": "https://xykt-fix.github.io/Y77.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-11-26T16:04:57.366Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-11-28T14:47:51.628Z",
-    "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
       "name": "Sportitalia Solocalcio (1080p)",
       "country": "IT",
       "group": "Sport",
@@ -462,7 +447,7 @@
     },
     "reason": "pas d'autorisation CORS (illisible dans le navigateur et l'appli)",
     "since": "2026-11-29T14:48:22.467Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -476,6 +461,90 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-11-29T14:48:22.467Z",
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
+  },
+  {
+    "channel": {
+      "name": "viàMaTélé",
+      "country": "FR",
+      "group": "France",
+      "logo": "",
+      "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-11-29T23:32:53.298Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Medi1TV Afrique (1080p)",
+      "country": "MA",
+      "group": "Afrique",
+      "logo": "https://i.imgur.com/a20DHnj.png",
+      "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8",
+      "source": "iptv-org/curated-2026-10",
+      "restoredAt": "2026-11-14T04:13:56.065Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-11-29T23:32:53.298Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "AT5",
+      "country": "NL",
+      "group": "Netherlands",
+      "logo": "",
+      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-11-22T13:49:34.984Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-11-29T23:32:53.298Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "JooMusic (720p)",
+      "country": "PK",
+      "group": "Music",
+      "logo": "https://i.imgur.com/KHuKQQL.png",
+      "url": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8",
+      "source": "iptv-org/api-2026-10-thematique-monde",
+      "restoredAt": "2026-11-24T03:38:59.341Z"
+    },
+    "reason": "variante : HTTP 404",
+    "since": "2026-11-29T23:32:53.298Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Rai 2",
+      "country": "IT",
+      "group": "Italy",
+      "logo": "",
+      "url": "http://team-tv.co:81/rai2/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-11-24T16:45:08.823Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-11-29T23:32:53.298Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Real Madrid TV (726p)",
+      "country": "ES",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/5pMo7dL.png",
+      "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
+      "source": "iptv-org/curated-2026-10b",
+      "restoredAt": "2026-11-29T04:46:45.081Z"
+    },
+    "reason": "variante : HTTP 404",
+    "since": "2026-11-29T23:32:53.298Z",
     "okRuns": 0
   }
 ]

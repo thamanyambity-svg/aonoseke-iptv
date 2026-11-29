@@ -1,29 +1,22 @@
 {
-  "generatedAt": "2026-11-29T14:48:22.467Z",
+  "generatedAt": "2026-11-29T23:32:53.298Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1211,
-    "ok": 1011,
-    "geoBlocked": 199,
+    "checked": 1212,
+    "ok": 1008,
+    "geoBlocked": 197,
     "pending": 2,
-    "dead": 2,
+    "dead": 6,
     "promotedBackups": 0,
-    "restored": 3,
-    "quarantined": 34
+    "restored": 1,
+    "quarantined": 39
   },
   "deadReasons": {
-    "pas d'autorisation CORS (illisible dans le navigateur et l'appli)": 1,
-    "segment : HTTP 404": 1
+    "HTTP 404": 2,
+    "segment : HTTP 404": 2,
+    "variante : HTTP 404": 2
   },
   "geoBlocked": [
-    {
-      "name": "WDEF-TV News Chattanooga TN (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u8",
-      "reason": "segment refusé (HTTP 403)",
-      "code": 403
-    },
     {
       "name": "NW Economie (576p)",
       "country": "TG",
@@ -81,26 +74,10 @@
       "code": 403
     },
     {
-      "name": "CNA (360p)",
-      "country": "DZ",
-      "group": "Afrique",
-      "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "France 4 (1080p)",
       "country": "FR",
       "group": "France",
       "url": "https://sv1.data-stream.top/8c0a287e56a6e1843143904778be3775b4d3edd4fba4ffcc3f72638c7a71d4d4/hls/francetv4.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "ILTV (720p)",
-      "country": "FR",
-      "group": "France",
-      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1209,6 +1186,14 @@
       "code": 403
     },
     {
+      "name": "TVI Ficcao (720p)",
+      "country": "PT",
+      "group": "Series",
+      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
+      "reason": "segment refusé (HTTP 403)",
+      "code": 403
+    },
+    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1611,35 +1596,68 @@
   ],
   "pending": [
     {
-      "name": "American Horrors (480p)",
-      "country": "US",
-      "group": "USA",
-      "url": "http://107.167.7.162:8081/playlist/amhor/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Lazio Style Channel (720p)",
+      "name": "ACI Sport TV (1080p)",
       "country": "IT",
       "group": "Sport",
-      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
-      "reason": "délai dépassé"
+      "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8",
+      "reason": "certificat invalide"
+    },
+    {
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
     }
   ],
   "dead": [
     {
-      "name": "CCTV-1 综合",
-      "country": "CN",
-      "group": "China",
-      "url": "http://69.30.245.50/live/cctv1.m3u8",
-      "reason": "pas d'autorisation CORS (illisible dans le navigateur et l'appli)",
-      "code": 200
+      "name": "viàMaTélé",
+      "country": "FR",
+      "group": "France",
+      "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
-      "name": "TJK TV (1080p)",
-      "country": "TR",
-      "group": "Sport",
-      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "name": "Medi1TV Afrique (1080p)",
+      "country": "MA",
+      "group": "Afrique",
+      "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "AT5",
+      "country": "NL",
+      "group": "Netherlands",
+      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
       "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "JooMusic (720p)",
+      "country": "PK",
+      "group": "Music",
+      "url": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8",
+      "reason": "variante : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Rai 2",
+      "country": "IT",
+      "group": "Italy",
+      "url": "http://team-tv.co:81/rai2/index.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Real Madrid TV (726p)",
+      "country": "ES",
+      "group": "Sport",
+      "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
+      "reason": "variante : HTTP 404",
       "code": 404
     }
   ]
