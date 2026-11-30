@@ -27,7 +27,7 @@ describe('/api/tmdb', () => {
   it('refuse tout chemin hors liste blanche, sans appeler TMDB', async () => {
     const f = vi.fn();
     vi.stubGlobal('fetch', f);
-    for (const path of ['account', 'search/movie', '../3/account', 'trending/movie/week/../../account', '']) {
+    for (const path of ['account', 'search/movie', '../3/account', 'trending/movie/week/../../account', '__proto__', 'constructor', 'toString', '']) {
       expect((await call({ path })).code).toBe(400);
     }
     expect(f).not.toHaveBeenCalled();

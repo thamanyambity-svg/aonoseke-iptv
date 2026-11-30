@@ -8,8 +8,11 @@
  * @module /api/tmdb
  */
 
-const ALLOWED_PATHS = new Set(['trending/movie/week', 'trending/tv/week']);
-const UPSTREAM = 'https://api.themoviedb.org/3/';
+// Table fixe : la saisie du visiteur ne fait que choisir une ligne, l'adresse envoyée à TMDB vient toujours d'ici.
+const ROUTES = Object.freeze({
+  'trending/movie/week': 'https://api.themoviedb.org/3/trending/movie/week',
+  'trending/tv/week': 'https://api.themoviedb.org/3/trending/tv/week',
+});
 const TIMEOUT_MS = 8000;
 
 export default async function handler(req, res) {
@@ -27,13 +30,14 @@ export default async function handler(req, res) {
   const key = process.env.TMDB_API_KEY;
   if (!key) return res.status(503).json({ error: 'not_configured' });
 
-  const path = typeof req.query?.path === 'string' ? req.query.path : '';
-  if (!ALLOWED_PATHS.has(path)) return res.status(400).json({ error: 'Path not allowed' });
+  const requested = typeof req.query?.path === 'string' ? req.query.path : '';
+  if (!Object.hasOwn(ROUTES, requested)) return res.status(400).json({ error: 'Path not allowed' });
+  const endpoint = ROUTES[requested];
 
   try {
     // Le « Jeton d'accès en lecture » (JWT, commence par eyJ) passe en en-tête ; la « Clé d'API » v3 en paramètre.
     const isToken = key.startsWith('eyJ');
-    const url = `${UPSTREAM}${path}?language=fr-FR${isToken ? '' : `&api_key=${encodeURIComponent(key)}`}`;
+    const url = `${endpoint}?language=fr-FR${isToken ? '' : `&api_key=${encodeURIComponent(key)}`}`;
     const upstream = await fetch(url, {
       headers: { Accept: 'application/json', ...(isToken ? { Authorization: `Bearer ${key}` } : {}) },
       signal: AbortSignal.timeout(TIMEOUT_MS),
