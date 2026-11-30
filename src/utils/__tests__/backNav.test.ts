@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { nextBackAction, swipeDirection, swipeStartAllowed } from '../backNav';
 import type { BackState } from '../backNav';
 
-const idle: BackState = { profile: false, preroll: false, drawer: false, channel: false, directory: false };
+const idle: BackState = { profile: false, film: false, preroll: false, drawer: false, channel: false, directory: false };
 
 describe('nextBackAction', () => {
   it('ne trouve rien à fermer à l’accueil', () => {

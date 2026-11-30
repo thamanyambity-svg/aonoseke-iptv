@@ -6,6 +6,8 @@
 export interface BackState {
   /** Fenêtre du profil ouverte. */
   profile: boolean;
+  /** Un film du catalogue est ouvert en plein écran. */
+  film: boolean;
   /** Publicité pré-roll en attente avant une chaîne. */
   preroll: boolean;
   /** Liste des chaînes ouverte en tiroir (mobile / tablette). */
@@ -16,11 +18,12 @@ export interface BackState {
   directory: boolean;
 }
 
-export type BackAction = 'profile' | 'preroll' | 'drawer' | 'channel' | 'directory';
+export type BackAction = 'profile' | 'film' | 'preroll' | 'drawer' | 'channel' | 'directory';
 
 /** Ce que « retour » doit fermer en premier ; `null` = on est à l'accueil, il n'y a plus rien à fermer. */
 export function nextBackAction(s: BackState): BackAction | null {
   if (s.profile) return 'profile';
+  if (s.film) return 'film';
   if (s.preroll) return 'preroll';
   if (s.drawer) return 'drawer';
   if (s.channel) return 'channel';

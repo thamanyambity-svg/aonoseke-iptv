@@ -22,7 +22,7 @@ vi.mock('@capacitor/app', () => ({
 
 import { useBackNavigation } from '../useBackNavigation';
 
-const idle: BackState = { profile: false, preroll: false, drawer: false, channel: false, directory: false };
+const idle: BackState = { profile: false, film: false, preroll: false, drawer: false, channel: false, directory: false };
 
 function touch(type: 'touchstart' | 'touchend', x: number, y: number): void {
   const t = { clientX: x, clientY: y } as Touch;
