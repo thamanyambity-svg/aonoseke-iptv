@@ -26,6 +26,11 @@ describe('parseFilms', () => {
     expect(parseFilms({ films: [{ ...ok, poster: 'http://image.tmdb.org/t/p/w342/abc.jpg' }] })).toHaveLength(0);
     expect(parseFilms({ films: [{ ...ok, posterFallback: 'https://exemple.com/x.jpg' }] })[0]?.posterFallback).toBeUndefined();
   });
+  it('conserve la source de l’affiche (tmdb ou archive) et ignore une valeur inconnue', () => {
+    expect(parseFilms({ films: [{ ...ok, posterSource: 'archive' }] })[0]?.posterSource).toBe('archive');
+    expect(parseFilms({ films: [{ ...ok, posterSource: 'tmdb' }] })[0]?.posterSource).toBe('tmdb');
+    expect(parseFilms({ films: [{ ...ok, posterSource: 'autre' }] })[0]?.posterSource).toBeUndefined();
+  });
   it('rejette une fiche sans licence ni crédit, et les doublons', () => {
     expect(parseFilms({ films: [{ ...ok, licence: '' }] })).toHaveLength(0);
     expect(parseFilms({ films: [{ ...ok, credit: undefined }] })).toHaveLength(0);

@@ -1,11 +1,18 @@
 import { useMemo, useRef, useState } from 'react';
-import type { JSX } from 'react';
+import type { CSSProperties, JSX } from 'react';
 import { ChevronLeft, ChevronRight, Play, Search, X } from 'lucide-react';
 import type { Film } from '../lib/films.ts';
 import { NO_FILTERS, filterFilms, hasActiveFilters, listGenres } from '../utils/filmFilters.ts';
 import type { FilmFilters, LicenceGroup } from '../utils/filmFilters.ts';
 
 export const FILMS_ID = 'films';
+
+/** Teinte stable par film (fond de la carte-titre). */
+function hueOf(text: string): number {
+  let h = 0;
+  for (let i = 0; i < text.length; i++) h = (h * 31 + text.charCodeAt(i)) >>> 0;
+  return h % 360;
+}
 
 const LICENCES: ReadonlyArray<{ id: LicenceGroup; label: string }> = [
   { id: 'public-domain', label: 'Domaine public' },
@@ -86,12 +93,19 @@ export function FilmsRow({ films, onPlay }: { films: Film[]; onPlay: (f: Film) =
             {shown.map((f) => (
               <button key={f.id} type="button" className="bh-card bh-card-poster bh-card-film" onClick={() => onPlay(f)} aria-label={`Regarder ${f.title} (${f.year})`}>
                 <span className="bh-card-frame">
-                  <img className="bh-poster-img" src={f.poster} alt="" loading="lazy" decoding="async"
-                    onError={(e) => {
-                      const img = e.currentTarget;
-                      if (f.posterFallback && img.src !== f.posterFallback) img.src = f.posterFallback;
-                      else img.style.visibility = 'hidden';
-                    }} />
+                  {f.posterSource === 'archive' ? (
+                    <span className="bh-film-titlecard" style={{ '--tc-hue': hueOf(f.title) } as CSSProperties} aria-hidden="true">
+                      <span className="bh-tc-title">{f.title}</span>
+                      <span className="bh-tc-meta">{f.director} · {f.year}</span>
+                    </span>
+                  ) : (
+                    <img className="bh-poster-img" src={f.poster} alt="" loading="lazy" decoding="async"
+                      onError={(e) => {
+                        const img = e.currentTarget;
+                        if (f.posterFallback && img.src !== f.posterFallback) img.src = f.posterFallback;
+                        else img.style.visibility = 'hidden';
+                      }} />
+                  )}
                   <span className="bh-pill-q bh-pill-kind">{f.licence}</span>
                   <span className="bh-card-play" aria-hidden="true"><Play size={22} fill="currentColor" /></span>
                 </span>

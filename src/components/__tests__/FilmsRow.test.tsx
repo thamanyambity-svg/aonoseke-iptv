@@ -14,6 +14,18 @@ const films = [
 ];
 const cards = (): HTMLElement[] => Array.from(document.querySelectorAll<HTMLElement>('.bh-scroller .bh-card'));
 
+describe('FilmsRow : films sans affiche TMDB', () => {
+  it('affiche une carte-titre (sans image) quand seule une capture d’Internet Archive existe', () => {
+    const f: Film = { ...mk('9', 'La Grève', 1925, 'Sergueï Eisenstein', 'Historique · Muet', 'Domaine public'), posterSource: 'archive' };
+    const g: Film = { ...mk('8', 'Nosferatu', 1922, 'F. W. Murnau', 'Horreur · Muet', 'Domaine public'), posterSource: 'tmdb' };
+    render(<FilmsRow films={[f, g]} onPlay={() => {}} />);
+    const cardsNow = Array.from(document.querySelectorAll<HTMLElement>('.bh-scroller .bh-card'));
+    expect(cardsNow[0]?.querySelector('.bh-film-titlecard')?.textContent).toContain('La Grève');
+    expect(cardsNow[0]?.querySelector('img')).toBeNull();
+    expect(cardsNow[1]?.querySelector('img')).not.toBeNull();
+  });
+});
+
 describe('FilmsRow : recherche et filtres', () => {
   it('affiche tous les films au départ', () => {
     render(<FilmsRow films={films} onPlay={() => {}} />);

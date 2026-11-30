@@ -22,6 +22,8 @@ export interface Film {
   poster: string;
   /** Vignette d'Internet Archive, utilisée si l'affiche ne se charge pas. */
   posterFallback?: string | undefined;
+  /** « tmdb » : vraie affiche ; « archive » : seulement une capture d'Internet Archive (on affiche alors une carte-titre). */
+  posterSource?: 'tmdb' | 'archive' | undefined;
   pageUrl: string;
 }
 
@@ -49,7 +51,7 @@ export function parseFilms(raw: unknown): Film[] {
   const seen = new Set<string>();
   for (const f of list as Array<Record<string, unknown>>) {
     if (!f || typeof f !== 'object') continue;
-    const { id, title, director, genre, synopsis, licence, credit, videoUrl, poster, posterFallback, pageUrl, year, runtimeMin } = f;
+    const { id, title, director, genre, synopsis, licence, credit, videoUrl, poster, posterFallback, posterSource, pageUrl, year, runtimeMin } = f;
     if (!str(id) || !str(title) || !str(director) || !str(genre) || !str(synopsis) || !str(licence) || !str(credit)) continue;
     if (typeof year !== 'number' || !isArchiveUrl(videoUrl) || !isPosterUrl(poster) || !isArchiveUrl(pageUrl)) continue;
     if (seen.has(id)) continue;
@@ -57,6 +59,7 @@ export function parseFilms(raw: unknown): Film[] {
     out.push({
       id, title, year, director, genre, synopsis, licence, credit, videoUrl, poster, pageUrl,
       posterFallback: isArchiveUrl(posterFallback) ? posterFallback : undefined,
+      posterSource: posterSource === 'tmdb' || posterSource === 'archive' ? posterSource : undefined,
       runtimeMin: typeof runtimeMin === 'number' ? runtimeMin : undefined,
     });
   }
