@@ -403,7 +403,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-11-28T23:09:06.052Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -437,20 +437,6 @@
   },
   {
     "channel": {
-      "name": "CCTV-1 综合",
-      "country": "CN",
-      "group": "China",
-      "logo": "",
-      "url": "http://69.30.245.50/live/cctv1.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-11-27T15:52:58.152Z"
-    },
-    "reason": "pas d'autorisation CORS (illisible dans le navigateur et l'appli)",
-    "since": "2026-11-29T14:48:22.467Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "TJK TV (1080p)",
       "country": "TR",
       "group": "Sport",
@@ -475,7 +461,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-11-29T23:32:53.298Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -489,7 +476,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-11-29T23:32:53.298Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -503,7 +491,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-11-29T23:32:53.298Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -517,7 +505,8 @@
     },
     "reason": "variante : HTTP 404",
     "since": "2026-11-29T23:32:53.298Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "variante : HTTP 404"
   },
   {
     "channel": {
@@ -531,7 +520,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-11-29T23:32:53.298Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -545,6 +534,47 @@
     },
     "reason": "variante : HTTP 404",
     "since": "2026-11-29T23:32:53.298Z",
+    "okRuns": 0,
+    "lastReason": "variante : HTTP 404"
+  },
+  {
+    "channel": {
+      "name": "ACI Sport TV (1080p)",
+      "country": "IT",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/U8cHMOt.png",
+      "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8",
+      "source": "iptv-org/api-2026-10-thematique"
+    },
+    "reason": "certificat invalide",
+    "since": "2026-11-30T05:21:22.996Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Rai Movie",
+      "country": "IT",
+      "group": "Italy",
+      "logo": "",
+      "url": "http://team-tv.co:81/raimovie/index.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-11-30T05:21:22.996Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "La Une",
+      "country": "BE",
+      "group": "Belgium",
+      "logo": "",
+      "url": "http://41.205.93.154/LA-UNE/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-11-28T23:09:06.052Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-11-30T05:21:22.996Z",
     "okRuns": 0
   }
 ]
