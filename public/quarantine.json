@@ -109,7 +109,7 @@
     "reason": "HTTP 404",
     "since": "2026-11-16T14:22:24.427Z",
     "okRuns": 0,
-    "lastReason": "erreur réseau (EHOSTUNREACH)"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -390,21 +390,7 @@
     "reason": "délai dépassé",
     "since": "2026-11-28T23:09:06.052Z",
     "okRuns": 0,
-    "lastReason": "erreur réseau (EHOSTUNREACH)"
-  },
-  {
-    "channel": {
-      "name": "T2 TV",
-      "country": "IR",
-      "group": "Music",
-      "logo": "https://i.imgur.com/Wu8MBb7.png",
-      "url": "https://t2hls.wns.live/hls/stream.m3u8",
-      "source": "iptv-org/api-2026-10-thematique-monde"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-28T23:09:06.052Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -433,107 +419,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-11-29T14:48:22.467Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "viàMaTélé",
-      "country": "FR",
-      "group": "France",
-      "logo": "",
-      "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-29T23:32:53.298Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Medi1TV Afrique (1080p)",
-      "country": "MA",
-      "group": "Afrique",
-      "logo": "https://i.imgur.com/a20DHnj.png",
-      "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8",
-      "source": "iptv-org/curated-2026-10",
-      "restoredAt": "2026-11-14T04:13:56.065Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-29T23:32:53.298Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "JooMusic (720p)",
-      "country": "PK",
-      "group": "Music",
-      "logo": "https://i.imgur.com/KHuKQQL.png",
-      "url": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-thematique-monde",
-      "restoredAt": "2026-11-24T03:38:59.341Z"
-    },
-    "reason": "variante : HTTP 404",
-    "since": "2026-11-29T23:32:53.298Z",
-    "okRuns": 1,
-    "lastReason": "variante : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Real Madrid TV (726p)",
-      "country": "ES",
-      "group": "Sport",
-      "logo": "https://i.imgur.com/5pMo7dL.png",
-      "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
-      "source": "iptv-org/curated-2026-10b",
-      "restoredAt": "2026-11-29T04:46:45.081Z"
-    },
-    "reason": "variante : HTTP 404",
-    "since": "2026-11-29T23:32:53.298Z",
-    "okRuns": 1,
-    "lastReason": "variante : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "ACI Sport TV (1080p)",
-      "country": "IT",
-      "group": "Sport",
-      "logo": "https://i.imgur.com/U8cHMOt.png",
-      "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8",
-      "source": "iptv-org/api-2026-10-thematique"
-    },
-    "reason": "certificat invalide",
-    "since": "2026-11-30T05:21:22.996Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Rai Movie",
-      "country": "IT",
-      "group": "Italy",
-      "logo": "",
-      "url": "http://team-tv.co:81/raimovie/index.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-11-30T05:21:22.996Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "La Une",
-      "country": "BE",
-      "group": "Belgium",
-      "logo": "",
-      "url": "http://41.205.93.154/LA-UNE/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-11-28T23:09:06.052Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-30T05:21:22.996Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -546,7 +433,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -559,7 +447,8 @@
     },
     "reason": "variante : HTTP 404",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "variante : HTTP 404"
   },
   {
     "channel": {
@@ -572,7 +461,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -586,7 +476,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -600,7 +490,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -614,7 +504,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -628,7 +518,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -642,7 +532,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -656,7 +546,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -670,7 +560,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -684,7 +574,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -698,7 +588,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -712,7 +602,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -726,7 +616,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -740,7 +630,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -754,7 +644,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -768,6 +658,19 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-30T14:11:48.787Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "American Horrors (480p)",
+      "country": "US",
+      "group": "USA",
+      "logo": "",
+      "url": "http://107.167.7.162:8081/playlist/amhor/playlist.m3u8",
+      "source": "iptv-org/api-2026-10-us-a-confirmer"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-11-30T14:13:33.911Z",
     "okRuns": 0
   }
 ]
