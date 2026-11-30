@@ -18,8 +18,6 @@ import { Player } from './components/Player.tsx';
 import { BrowseHome } from './components/BrowseHome.tsx';
 import { IntroSplash, introAlreadySeen } from './components/IntroSplash.tsx';
 import { PreRollAd } from './components/PreRollAd.tsx';
-import { ErrorBoundary } from './components/ErrorBoundary.tsx';
-import { AdOverlay } from './components/AdOverlay.tsx';
 import { Directory } from './components/Directory.tsx';
 import { Sidebar, countryFlag } from './components/Sidebar.tsx';
 import { useDeadChannels } from './hooks/useDeadChannels.ts';
@@ -275,9 +273,6 @@ function App(): JSX.Element {
                   onClick={(id) => { trackEvent('ad_click', id); void trackAdEvent(id, 'click'); }}
                 />
               )}
-              <ErrorBoundary fallback={null}>
-                <AdOverlay active={!!activeChannel} />
-              </ErrorBoundary>
             </div>
           </>
         )}
