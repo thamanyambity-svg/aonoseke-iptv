@@ -25,6 +25,7 @@ import { Sidebar, countryFlag } from './components/Sidebar.tsx';
 import { useDeadChannels } from './hooks/useDeadChannels.ts';
 import { filterPlayable } from './utils/playableChannels.ts';
 import { isNativeApp } from './lib/nativeAuth.ts';
+import { fetchPlaylistJson, playlistSources } from './lib/playlistSource.ts';
 import { FilmPlayer } from './components/FilmPlayer.tsx';
 import type { Film } from './lib/films.ts';
 import { useBackNavigation } from './hooks/useBackNavigation.ts';
@@ -74,9 +75,8 @@ function App(): JSX.Element {
       try {
         setIsLoading(true);
         setLoadError(null);
-        const res = await fetch(appConfig.playlistUrl, { signal: controller.signal });
-        if (!res.ok) throw new Error(`HTTP ${res.status}: ${res.statusText}`);
-        const data = (await res.json()) as unknown;
+        const sources = playlistSources(appConfig.playlistUrl, isNativeApp(), appConfig.publicSiteUrl);
+        const data = await fetchPlaylistJson(sources, controller.signal);
         const validated = validatePlaylist(data).slice(0, appConfig.maxChannels);
         // Les flux http:// ne se lisent que dans l'application Android (contenu mixte bloqué sur le web).
         const sanitized = filterPlayable(
