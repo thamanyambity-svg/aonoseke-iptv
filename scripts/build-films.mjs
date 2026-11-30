@@ -7,8 +7,8 @@ const curated = JSON.parse(await readFile(new URL('../data/films.curated.json', 
 // Encode chaque segment du chemin (les « / » des sous-dossiers doivent rester des « / »).
 const encodePath = (p) => p.split('/').map(encodeURIComponent).join('/');
 /** Affiche TMDB : le chemin vient du fichier de sélection (relevé via la recherche TMDB) ; on vérifie seulement que l'image répond. */
-// Désactivées par défaut : l'API TMDB gratuite exclut l'usage commercial. Activer avec USE_TMDB_POSTERS=1 une fois la licence obtenue.
-const USE_TMDB = process.env.USE_TMDB_POSTERS === '1';
+// Actives par défaut (plan TMDB accordé). USE_TMDB_POSTERS=0 force les vignettes d'Internet Archive.
+const USE_TMDB = process.env.USE_TMDB_POSTERS !== '0';
 
 async function tmdbPoster(c) {
   if (!USE_TMDB || !c.tmdbPoster) return null;

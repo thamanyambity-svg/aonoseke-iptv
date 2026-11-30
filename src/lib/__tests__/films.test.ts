@@ -16,6 +16,16 @@ describe('parseFilms', () => {
     expect(parseFilms({ films: [{ ...ok, videoUrl: 'http://archive.org/a.mp4' }] })).toHaveLength(0);
     expect(parseFilms({ films: [{ ...ok, videoUrl: 'https://archive.org.evil.com/a.mp4' }] })).toHaveLength(0);
   });
+  it('accepte une affiche TMDB (CDN d’images) et garde la vignette de repli, mais pas un autre hôte', () => {
+    const tmdb = 'https://image.tmdb.org/t/p/w342/abc.jpg';
+    const fallback = 'https://archive.org/services/img/a';
+    const [f] = parseFilms({ films: [{ ...ok, poster: tmdb, posterFallback: fallback }] });
+    expect(f?.poster).toBe(tmdb);
+    expect(f?.posterFallback).toBe(fallback);
+    expect(parseFilms({ films: [{ ...ok, poster: 'https://exemple.com/a.jpg' }] })).toHaveLength(0);
+    expect(parseFilms({ films: [{ ...ok, poster: 'http://image.tmdb.org/t/p/w342/abc.jpg' }] })).toHaveLength(0);
+    expect(parseFilms({ films: [{ ...ok, posterFallback: 'https://exemple.com/x.jpg' }] })[0]?.posterFallback).toBeUndefined();
+  });
   it('rejette une fiche sans licence ni crédit, et les doublons', () => {
     expect(parseFilms({ films: [{ ...ok, licence: '' }] })).toHaveLength(0);
     expect(parseFilms({ films: [{ ...ok, credit: undefined }] })).toHaveLength(0);
