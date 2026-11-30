@@ -30,6 +30,79 @@
     "verified": true
   },
   {
+    "name": "Gospel Channel",
+    "country": "CD",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.berosat.live:19360/gospel-channel/gospel-channel.m3u8",
+    "source": "github.com/bermufine/rdcongo",
+    "restoredAt": "2026-11-19T05:13:09.599Z",
+    "verifiedAt": "2026-11-30T14:13:33.911Z",
+    "verified": true
+  },
+  {
+    "name": "Afrobeat Tv",
+    "country": "CD",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
+    "source": "github.com/bermufine/rdcongo",
+    "restoredAt": "2026-11-28T23:09:06.052Z",
+    "verifiedAt": "2026-11-30T14:13:33.911Z",
+    "verified": true
+  },
+  {
+    "name": "Lollywood HD TV",
+    "country": "CD",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "RL PRO TV (480p)",
+    "country": "CD",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "DRTV International",
+    "country": "CG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://vps122407.serveur-vps.net/hls/drtv.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Esaie 45 Tele",
+    "country": "CG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Tele Congo",
+    "country": "CG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://trn03.bozztv.com/gin-telecongo/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "geoBlocked": true,
+    "geoReason": "HTTP 403 (accès refusé)"
+  },
+  {
     "name": "RTVC (720p)",
     "country": "CI",
     "group": "Afrique",
@@ -11635,17 +11708,6 @@
     "verified": true
   },
   {
-    "name": "Gospel Channel",
-    "country": "CD",
-    "group": "Afrique",
-    "logo": "",
-    "url": "https://stream.berosat.live:19360/gospel-channel/gospel-channel.m3u8",
-    "source": "github.com/bermufine/rdcongo",
-    "restoredAt": "2026-11-19T05:13:09.599Z",
-    "verifiedAt": "2026-11-30T14:13:33.911Z",
-    "verified": true
-  },
-  {
     "name": "Public Sénat",
     "country": "FR",
     "group": "France",
@@ -11943,17 +12005,6 @@
     "verified": true
   },
   {
-    "name": "Afrobeat Tv",
-    "country": "CD",
-    "group": "Afrique",
-    "logo": "",
-    "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
-    "source": "github.com/bermufine/rdcongo",
-    "restoredAt": "2026-11-28T23:09:06.052Z",
-    "verifiedAt": "2026-11-30T14:13:33.911Z",
-    "verified": true
-  },
-  {
     "name": "BATV (480p)",
     "country": "US",
     "group": "USA",
@@ -12237,5 +12288,1219 @@
     "restoredAt": "2026-11-30T14:13:33.911Z",
     "verified": true,
     "verifiedAt": "2026-11-30T14:13:33.911Z"
+  },
+  {
+    "name": "CBS News Miami (720p)",
+    "country": "US",
+    "group": "USA",
+    "logo": "https://i.imgur.com/DExbVa9.png",
+    "url": "https://lineup.cbsivideo.com/playout/8796731e-7ce7-4bcf-bb04-41ef5a969c62/master.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "TF1",
+    "country": "FR",
+    "group": "France",
+    "logo": "",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "TMC",
+    "country": "FR",
+    "group": "France",
+    "logo": "",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "TF1 Séries Films",
+    "country": "FR",
+    "group": "France",
+    "logo": "",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Africanews English (720p)",
+    "country": "FR",
+    "group": "News",
+    "logo": "https://a.jsrdn.com/hls/22886/africanews/extras/1080_logo.png",
+    "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Sportitalia (1080p)",
+    "country": "IT",
+    "group": "Sport",
+    "logo": "https://i.imgur.com/0CJGGgd.png",
+    "url": "https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "The Chat Show Channel (1080p)",
+    "country": "GB",
+    "group": "Series",
+    "logo": "https://yt3.googleusercontent.com/aQ_vvywmcBt4X1SmeEMgT3uf7bb1Z__I9XVwabeg7RrSSEuIhswMlvwhyi0Wl4PlLHwXufLgOg=s900-c-k-c0x00ffffff-no-rj",
+    "url": "https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Scripps News (1080p)",
+    "country": "US",
+    "group": "News",
+    "logo": "https://i.imgur.com/UfN6aAi.png",
+    "url": "https://pb-syzbb4sicfx4g.akamaized.net/ScrippsNews_US.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "KNXV-TV 61.1 (720p)",
+    "country": "US",
+    "group": "USA",
+    "logo": "https://i.imgur.com/43s7KXt.png",
+    "url": "https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "ABC News Live (720p)",
+    "country": "US",
+    "group": "News",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+    "url": "https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Buzzr (720p)",
+    "country": "US",
+    "group": "USA",
+    "logo": "https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/122019/buzzr-01.png?XpxREagj3UuXaSkmg8dIrgARuDpSggra&itok=lEDMDvuS",
+    "url": "http://23.237.104.106:8080/USA_BUZZR/index.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "CRTV",
+    "country": "CM",
+    "group": "Afrique",
+    "logo": "https://i.imgur.com/cQWNh3L.png",
+    "url": "https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Outdoor Channel (1080p)",
+    "country": "US",
+    "group": "USA",
+    "logo": "https://i.imgur.com/Kh4MWaY.png",
+    "url": "http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Nolly Africa (1080p)",
+    "country": "GB",
+    "group": "Movies",
+    "logo": "https://i.imgur.com/IxtGpti.png",
+    "url": "https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Sportitalia Solocalcio (1080p)",
+    "country": "IT",
+    "group": "Sport",
+    "logo": "https://i.imgur.com/hu56Ya5.png",
+    "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "2M (576p)",
+    "country": "MA",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://185.9.2.18/chid_218/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "2M Monde",
+    "country": "MA",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "A2i Music (720p)",
+    "country": "SN",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "ACNN (480p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_014/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "ACN TV (1080p)",
+    "country": "CM",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Afrik Info TV",
+    "country": "GN",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://kali.vdopanel.com:3119/hybrid/play.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Afroculture TV",
+    "country": "CI",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Al Maghribia (1080p)",
+    "country": "MA",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://185.9.2.18/chid_205/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Alpha Digital (480p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Amou Yazid TV (576p)",
+    "country": "DZ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Approval TV (720p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://tv.bigicloud.com/hls/approvaltv/approvaltv.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "AP TV (720p)",
+    "country": "GH",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Ark TV (1080p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Balafon TV",
+    "country": "CM",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "BCS StarCross TV (576p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_001/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Benie TV (720p)",
+    "country": "CI",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://tv.voozmedia.fun/benietv/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Benin TV Junior (720p)",
+    "country": "BJ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "BOKTV (720p)",
+    "country": "ZA",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://livestream2.bokradio.co.za/hls/Bok5c.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Bride TV (576p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_013/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "BTN TV",
+    "country": "RW",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://tv.btnrwanda.com:3973/live/btnv2live.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "BTV (480p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Bukedde TV 1 (576p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.hydeinnovations.com/bukedde1flussonic/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Bukedde TV 2 (576p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.hydeinnovations.com/bukedde2flussonic/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "CAM 10 TV (720p)",
+    "country": "CM",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.it-innov.com/cam10tv/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Capuchin TV",
+    "country": "KE",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Champion TV",
+    "country": "CI",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Chandel TV (720p)",
+    "country": "TG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Chosen TV English (360p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_024/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Coza TV (576p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_019/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Daabaaru TV (1080p)",
+    "country": "BJ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://tv.daabaaru.bj/hls/live.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Diaspora 24",
+    "country": "SN",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://vdo3.pro-fhi.net:3218/stream/play.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Digital Channel (480p)",
+    "country": "BJ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Dodoma TV (360p)",
+    "country": "TZ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Dream Channel (1080p)",
+    "country": "CM",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Dream TV (480p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Eden TV (540p)",
+    "country": "BJ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://rtmp.edentv.bj/hls/stream.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "El Watania 1 (1080p)",
+    "country": "TN",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Elyssa TV (1080p)",
+    "country": "TN",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://tv.elyssatv.com/live/master.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "FORT TV (480p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "For You TV",
+    "country": "CM",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Glorious Times TV (1080p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "HMTV (720p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Homebase TV (480p)",
+    "country": "ZA",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_022/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Huda TV (720p)",
+    "country": "EG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "IBN TV (480p)",
+    "country": "TZ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://138.68.138.119:8080/live/5a8993709ea19/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "IBN TV Africa (720p)",
+    "country": "TZ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Inooro TV",
+    "country": "KE",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Isango TV (480p)",
+    "country": "RW",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Itage TV (480p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_011/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Ivoire Channel (720p)",
+    "country": "CI",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "K24 (1080p)",
+    "country": "KE",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "KC2 (720p)",
+    "country": "RW",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "KK TV (1080p)",
+    "country": "AO",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "KRC TV",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "KTV (1080p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.kingdommediaug.com/ktv/video.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Laura Dave Media TV (720p)",
+    "country": "CM",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Le Nouveau Manager TV",
+    "country": "BJ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://lnmlive.com/live/lnmtv.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Lixdof TV (720p)",
+    "country": "GH",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Lolwe TV (576p)",
+    "country": "KE",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Louga TV (480p)",
+    "country": "SN",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "LoveWorld UK (1080p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:lwukweb.smil/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Mahaasin TV",
+    "country": "TZ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "MERU TV (720p)",
+    "country": "KE",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Morning Cloud TV (720p)",
+    "country": "KE",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://livecdn.live247stream.com/mc/tv/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Mosaique FM (1080p)",
+    "country": "TN",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "My TV Channel (720p)",
+    "country": "CM",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Nigbati (720p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "NTV (1080p)",
+    "country": "CI",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "NuView TV (360p)",
+    "country": "ZA",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_002/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "PLEX TV (720p)",
+    "country": "CM",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Qausain TV (720p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Rapid TV (480p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream-hls.castr-cdn.com/6a05a899db0ebd344a759542/live_9655bc604f8211f19e748901a3f596d0/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Rave TV (576p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Reino Infantil",
+    "country": "MZ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Resurrection TV (720p)",
+    "country": "GH",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://1681360479.rsc.cdn77.org/1681360479/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "ROV TV (576p)",
+    "country": "ZA",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_012/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "RTB (360p)",
+    "country": "BF",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Rwanda TV (480p)",
+    "country": "RW",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://197.243.19.131:1935/rtv25/rtv/chunklist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Sahara 24 (1080p)",
+    "country": "MR",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://live.saharamedias.net:3317/live/shara24live.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Salvation TV (576p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_017/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Savane TV",
+    "country": "BF",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Seneweb TV",
+    "country": "SN",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "SenJeunes TV (480p)",
+    "country": "SN",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Serie Max (720p)",
+    "country": "CI",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Silverbird News 24 (576p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "SolTV (720p)",
+    "country": "GQ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.solmediaeg.com/soltv/soltv.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Sunna TV (576p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_015/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Superscreen TV (412p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Synagogue TV (576p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_038/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Tal TV (1080p)",
+    "country": "NE",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://mediaserver1.castpin.com/hls/taltv/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Tayari West TV (1080p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.hydeinnovations.com/tarari-west/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Tele Regency TV (576p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Tele Sahel (1080p)",
+    "country": "NE",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://mediaserver1.castpin.com/hls/telesahel/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Tooro TV (1080p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "TV2 (1080p)",
+    "country": "DZ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "http://185.9.2.18/chid_347/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "TVC Benin (720p)",
+    "country": "BJ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://live.tvcbenin.com/direct/729c37a1d3319ee21991227b1f84c687.sdp/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "TV Mana Mocambique (1080p)",
+    "country": "MZ",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "TV West (720p)",
+    "country": "UG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://stream.hydeinnovations.com/tvwest-flussonic/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "TV Zimbo (1080p)",
+    "country": "AO",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Wazobia Max TV Port-Harcourt (720p)",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://wazobia.live:8333/channel/wmaxph.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "Yadah TV (576p)",
+    "country": "ZW",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_018/Stream/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "YOUNIB Media TV (720p)",
+    "country": "KE",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "verified": true
+  },
+  {
+    "name": "TeleHit (576p)",
+    "country": "MX",
+    "group": "Latino",
+    "logo": "https://i.imgur.com/NVxHxJn.png",
+    "url": "http://190.61.47.54:8000/play/a029/index.m3u8",
+    "source": "iptv-org",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "geoBlocked": true,
+    "geoReason": "HTTP 403 (accès refusé)"
+  },
+  {
+    "name": "Channels TV",
+    "country": "NG",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://cs2.push2stream.com/CHANNELSTV-DVR/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "geoBlocked": true,
+    "geoReason": "HTTP 403 (accès refusé)"
+  },
+  {
+    "name": "ORTM 1",
+    "country": "ML",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://cs2.push2stream.com/ORTM-DVR/playlist.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "geoBlocked": true,
+    "geoReason": "HTTP 403 (accès refusé)"
+  },
+  {
+    "name": "SABC 3 (576i)",
+    "country": "ZA",
+    "group": "Afrique",
+    "logo": "",
+    "url": "https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8",
+    "source": "iptv-org (api/streams)",
+    "verifiedAt": "2026-11-30T14:20:27.873Z",
+    "geoBlocked": true,
+    "geoReason": "HTTP 403 + message de blocage par pays"
   }
 ]

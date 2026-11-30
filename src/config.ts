@@ -7,7 +7,11 @@ const playlistUrl = import.meta.env.VITE_PLAYLIST_URL as string | undefined;
 const maxChannels = import.meta.env.VITE_MAX_CHANNELS as string | undefined;
 const apiTimeout = import.meta.env.VITE_API_TIMEOUT as string | undefined;
 
+/** Adresse du site publié : l'application Android y lit la playlist à jour et l'API (affiches TMDB). */
+const publicSiteUrl = 'https://iptv-web-player-aonoseke-drc.vercel.app';
+
 export const appConfig = {
+  publicSiteUrl,
   // API & Data
   playlistUrl: playlistUrl ?? '/playlist.json',
   maxChannels: maxChannels ? parseInt(maxChannels, 10) : 5000,

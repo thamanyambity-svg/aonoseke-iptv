@@ -13,6 +13,7 @@
  */
 
 import { isNativeApp } from './nativeAuth.ts';
+import { appConfig } from '../config.ts';
 
 export interface Poster {
   /** URL de rendu par défaut (w342 — léger, pas l'original 4K). */
@@ -29,9 +30,8 @@ export interface Poster {
  * Les appels TMDB passent par /api/tmdb (fonction Vercel) : la clé reste côté serveur (variable `TMDB_API_KEY`).
  * Dans l'application Android, la page est servie en local : on appelle alors le site publié.
  */
-const PUBLIC_SITE = 'https://iptv-web-player-aonoseke-drc.vercel.app';
 const apiBase = (): string =>
-  (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? (isNativeApp() ? PUBLIC_SITE : '');
+  (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? (isNativeApp() ? appConfig.publicSiteUrl : '');
 const img = (size: string, path: string): string => `https://image.tmdb.org/t/p/${size}${path}`;
 
 function toPoster(path: string, meta?: Pick<Poster, 'title' | 'year' | 'kind'>): Poster {
