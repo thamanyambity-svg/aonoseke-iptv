@@ -7,7 +7,7 @@ import { fetchPosters, splitRows, type Poster } from '../lib/posters.ts';
  * Fond cinématique de l'empty-state : 3 lignes de vignettes en défilement
  * infini (gauche / droite / gauche).
  *
- * - Affiches RÉELLES via TMDB (films + séries/docs) si VITE_TMDB_API_KEY défini.
+ * - Affiches RÉELLES via TMDB (films + séries/docs) si la clé TMDB est configurée côté serveur.
  * - Repli local "genres" sinon → jamais d'image cassée.
  * - Animation marquee (cinScrollLeft/Right), overlay et dimensions PRÉSERVÉS.
  */

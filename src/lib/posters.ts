@@ -1,9 +1,9 @@
 /**
  * Affiches pour le fond cinématique de l'empty-state.
  *
- * Source DYNAMIQUE : API TMDB (tendances films + séries de la semaine) si
- * `VITE_TMDB_API_KEY` est défini. Sinon → tableau vide (le composant bascule
- * sur un repli de genres local, jamais d'image cassée).
+ * Source DYNAMIQUE : API TMDB (tendances films + séries de la semaine) via /api/tmdb,
+ * si la variable serveur `TMDB_API_KEY` est définie. Sinon (ou en cas d'échec) → 20 affiches
+ * de secours servies par le CDN public de TMDB, jamais d'image cassée.
  *
  * NB : ce projet est Vite + React (pas Next.js) → pas de `next/image`.
  * L'optimisation passe par le `<img>` natif (loading / srcSet / sizes /
@@ -11,6 +11,8 @@
  *
  * @module posters
  */
+
+import { isNativeApp } from './nativeAuth.ts';
 
 export interface Poster {
   /** URL de rendu par défaut (w342 — léger, pas l'original 4K). */
@@ -23,7 +25,13 @@ export interface Poster {
   kind?: 'movie' | 'tv' | undefined;
 }
 
-const TMDB_KEY = import.meta.env.VITE_TMDB_API_KEY as string | undefined;
+/**
+ * Les appels TMDB passent par /api/tmdb (fonction Vercel) : la clé reste côté serveur (variable `TMDB_API_KEY`).
+ * Dans l'application Android, la page est servie en local : on appelle alors le site publié.
+ */
+const PUBLIC_SITE = 'https://iptv-web-player-aonoseke-drc.vercel.app';
+const apiBase = (): string =>
+  (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? (isNativeApp() ? PUBLIC_SITE : '');
 const img = (size: string, path: string): string => `https://image.tmdb.org/t/p/${size}${path}`;
 
 function toPoster(path: string, meta?: Pick<Poster, 'title' | 'year' | 'kind'>): Poster {
@@ -39,7 +47,7 @@ function toPoster(path: string, meta?: Pick<Poster, 'title' | 'year' | 'kind'>):
 /**
  * Jeu de secours : vrais posters TMDB (films populaires) servis par le CDN
  * `image.tmdb.org` SANS clé. Garantit de vraies affiches même sans
- * `VITE_TMDB_API_KEY` (l'API ne sert qu'à rafraîchir dynamiquement la liste).
+ * `TMDB_API_KEY` côté serveur (l'API ne sert qu'à rafraîchir dynamiquement la liste).
  */
 const FALLBACK_PATHS: string[] = [
   '/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg', '/zm0KAbOjlt9eR5y7vDiL2dEOwMl.jpg',
@@ -57,9 +65,7 @@ const FALLBACK_PATHS: string[] = [
 interface TrendItem { path: string; title?: string | undefined; year?: string | undefined; kind: 'movie' | 'tv' }
 
 async function trending(kind: 'movie' | 'tv'): Promise<TrendItem[]> {
-  const res = await fetch(
-    `https://api.themoviedb.org/3/trending/${kind}/week?api_key=${TMDB_KEY}&language=fr-FR`,
-  );
+  const res = await fetch(`${apiBase()}/api/tmdb?path=trending/${kind}/week`);
   if (!res.ok) throw new Error(`TMDB ${kind} ${res.status}`);
   const data = (await res.json()) as {
     results?: Array<{ poster_path?: string | null; title?: string; name?: string; release_date?: string; first_air_date?: string }>;
@@ -76,10 +82,9 @@ async function trending(kind: 'movie' | 'tv'): Promise<TrendItem[]> {
 
 /**
  * Récupère 20–30 affiches réelles (films + séries/docs entrelacés).
- * Renvoie `[]` si pas de clé TMDB ou en cas d'échec réseau (jamais d'exception).
+ * Se rabat sur les affiches de secours si TMDB n'est pas configuré ou en cas d'échec réseau (jamais d'exception).
  */
 async function loadPosters(): Promise<Poster[]> {
-  if (!TMDB_KEY) return FALLBACK_PATHS.map((p) => toPoster(p));
   try {
     const [movies, tv] = await Promise.all([trending('movie'), trending('tv')]);
     // Entrelace films / séries pour varier, plafonne à 30.
