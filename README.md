@@ -398,3 +398,13 @@ storePassword=…
 keyAlias=aonoseke
 keyPassword=…
 ```
+
+## Catalogue de films légal
+
+La rangée « Films libres » de l'accueil propose des films gratuits et légaux : films libres Blender (licence Creative Commons BY) et classiques du cinéma muet dans le domaine public. Les vidéos restent hébergées par Internet Archive ; l'application n'en copie aucune.
+
+- Sélection : `data/films.curated.json` (titre, réalisateur, synopsis, licence, crédit).
+- Génération : `node scripts/build-films.mjs` lit les métadonnées d'Internet Archive (fichier mp4, durée) et écrit `public/films.json`.
+- Seuls les liens HTTPS vers archive.org sont acceptés (`src/lib/films.ts`).
+- Les licences CC BY imposent un crédit : il s'affiche sur la fiche du film.
+- Pour ajouter un film : vérifier sa licence ou son statut de domaine public, l'ajouter au fichier de sélection, relancer le script. Ne pas ajouter de film dont les droits sont incertains dans le pays visé (ex. Chaplin, Keaton ou _Metropolis_ sont protégés dans de nombreux pays).

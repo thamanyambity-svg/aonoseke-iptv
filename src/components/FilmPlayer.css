@@ -1,0 +1,74 @@
+.film-player {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  display: flex;
+  flex-direction: column;
+  background: var(--void, #0d0a04);
+  color: var(--text, #f5ecd7);
+  overflow-y: auto;
+}
+.film-player-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: calc(env(safe-area-inset-top, 0px) + 10px) 16px 10px;
+  background: linear-gradient(#000c, transparent);
+}
+.film-player-close {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: inherit;
+  cursor: pointer;
+}
+.film-player-close:hover,
+.film-player-close:focus-visible {
+  background: var(--lime, #f0b429);
+  color: #000;
+  outline: none;
+}
+.film-player-title {
+  font: 700 16px var(--display, sans-serif);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.film-player-video {
+  display: block;
+  width: 100%;
+  max-height: 72vh;
+  background: #000;
+}
+.film-player-info {
+  max-width: 880px;
+  padding: 18px 20px calc(env(safe-area-inset-bottom, 0px) + 28px);
+  font: 400 15px / 1.55 var(--body, sans-serif);
+}
+.film-player-info h2 {
+  margin: 0 0 4px;
+  font: 800 22px var(--display, sans-serif);
+}
+.film-player-info h2 span {
+  color: var(--text-2, #b9ad92);
+  font-weight: 500;
+}
+.film-player-meta {
+  margin: 0 0 10px;
+  color: var(--text-2, #b9ad92);
+}
+.film-player-legal {
+  margin-top: 14px;
+  font-size: 12.5px;
+  color: var(--text-2, #b9ad92);
+}
+.film-player-legal a {
+  color: var(--lime, #f0b429);
+}

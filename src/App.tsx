@@ -25,6 +25,8 @@ import { Sidebar, countryFlag } from './components/Sidebar.tsx';
 import { useDeadChannels } from './hooks/useDeadChannels.ts';
 import { filterPlayable } from './utils/playableChannels.ts';
 import { isNativeApp } from './lib/nativeAuth.ts';
+import { FilmPlayer } from './components/FilmPlayer.tsx';
+import type { Film } from './lib/films.ts';
 import { useBackNavigation } from './hooks/useBackNavigation.ts';
 import type { BackAction } from './utils/backNav.ts';
 import { useAds, trackAdEvent } from './hooks/useAds.ts';
@@ -63,6 +65,7 @@ function App(): JSX.Element {
   const selectCount = useRef(0);
 
   const [showProfile, setShowProfile] = useState(false);
+  const [openFilm, setOpenFilm] = useState<Film | null>(null);
   const [showIntro, setShowIntro] = useState(() => !introAlreadySeen());
 
   useEffect(() => {
@@ -146,6 +149,7 @@ function App(): JSX.Element {
   useBackNavigation(
     () => ({
       profile: showProfile,
+      film: !!openFilm,
       preroll: !!prerollAd,
       drawer: sidebarOpen && !window.matchMedia(DOCKED_SIDEBAR_QUERY).matches,
       channel: !!activeChannel,
@@ -154,6 +158,7 @@ function App(): JSX.Element {
     (action: BackAction) => {
       switch (action) {
         case 'profile': setShowProfile(false); break;
+        case 'film': setOpenFilm(null); break;
         case 'preroll': setPrerollAd(null); pendingChannel.current = null; break;
         case 'drawer': setSidebarOpen(false); break;
         case 'channel': setActiveChannel(null); setError(null); break;
@@ -246,7 +251,7 @@ function App(): JSX.Element {
 
             <div className="video-container">
               {!activeChannel && (
-                <BrowseHome channels={channels} isLoading={isLoading} onSelect={handleSelectChannel} />
+                <BrowseHome channels={channels} isLoading={isLoading} onSelect={handleSelectChannel} onPlayFilm={setOpenFilm} />
               )}
               <Player
                 url={activeChannel?.url ?? ''}
@@ -277,6 +282,8 @@ function App(): JSX.Element {
           </>
         )}
       </main>
+
+      {openFilm && <FilmPlayer film={openFilm} onClose={() => setOpenFilm(null)} />}
 
       {showProfile && user && (
         <Suspense fallback={null}>
