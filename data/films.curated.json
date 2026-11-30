@@ -7,7 +7,9 @@
     "genre": "Animation",
     "licence": "CC BY 3.0",
     "credit": "© Blender Foundation | peach.blender.org",
-    "synopsis": "Un gros lapin au grand cœur voit sa paisible matinée gâchée par trois rongeurs malicieux. Il prépare sa revanche."
+    "synopsis": "Un gros lapin au grand cœur voit sa paisible matinée gâchée par trois rongeurs malicieux. Il prépare sa revanche.",
+    "tmdbId": 10378,
+    "tmdbPoster": "/i9jJzvoXET4D9pOkoEwncSdNNER.jpg"
   },
   {
     "id": "Sintel",
@@ -17,7 +19,9 @@
     "genre": "Animation",
     "licence": "CC BY 3.0",
     "credit": "© Blender Foundation | durian.blender.org",
-    "synopsis": "Une jeune femme part à la recherche du petit dragon qu'elle avait recueilli, au bout d'un voyage qui la mènera plus loin qu'elle ne l'imaginait."
+    "synopsis": "Une jeune femme part à la recherche du petit dragon qu'elle avait recueilli, au bout d'un voyage qui la mènera plus loin qu'elle ne l'imaginait.",
+    "tmdbId": 45745,
+    "tmdbPoster": "/l98Zns4oQe1BSvbF4hJ8oL6VSf0.jpg"
   },
   {
     "id": "Tears-of-Steel",
@@ -27,7 +31,9 @@
     "genre": "Science-fiction",
     "licence": "CC BY 3.0",
     "credit": "© Blender Foundation | mango.blender.org",
-    "synopsis": "Dans une Amsterdam futuriste, un groupe de scientifiques tente de sauver le monde d'une menace robotique en revenant sur son passé."
+    "synopsis": "Dans une Amsterdam futuriste, un groupe de scientifiques tente de sauver le monde d'une menace robotique en revenant sur son passé.",
+    "tmdbId": 133701,
+    "tmdbPoster": "/8qy3jRmaHR7f8VZh3iXCqCWfFsH.jpg"
   },
   {
     "id": "ElephantsDream",
@@ -37,7 +43,9 @@
     "genre": "Animation",
     "licence": "CC BY 3.0",
     "credit": "© Blender Foundation | orange.blender.org",
-    "synopsis": "Deux personnages explorent une machinerie immense et surréaliste, entre rêve et mécanique. Premier film libre au monde réalisé avec Blender."
+    "synopsis": "Deux personnages explorent une machinerie immense et surréaliste, entre rêve et mécanique. Premier film libre au monde réalisé avec Blender.",
+    "tmdbId": 9761,
+    "tmdbPoster": "/9zROtU9TkpZQrOuEaMAp68FOWLK.jpg"
   },
   {
     "id": "CosmosLaundromatFirstCycle",
@@ -47,7 +55,9 @@
     "genre": "Animation",
     "licence": "CC BY 4.0",
     "credit": "© Blender Foundation | gooseberry.blender.org",
-    "synopsis": "Un mouton dépressif rencontre un vendeur excentrique qui lui offre l'occasion de vivre mille vies."
+    "synopsis": "Un mouton dépressif rencontre un vendeur excentrique qui lui offre l'occasion de vivre mille vies.",
+    "tmdbId": 358332,
+    "tmdbPoster": "/5ZXi0oitpEgAdoJglFTc5SZF9nt.jpg"
   },
   {
     "id": "Nosferatu_most_complete_version_93_mins.",
@@ -57,7 +67,9 @@
     "genre": "Horreur · Muet",
     "licence": "Domaine public",
     "credit": "Film muet, domaine public",
-    "synopsis": "Un comte mystérieux venu de Transylvanie s'installe dans une petite ville allemande et y répand la peste. Le grand classique de l'expressionnisme."
+    "synopsis": "Un comte mystérieux venu de Transylvanie s'installe dans une petite ville allemande et y répand la peste. Le grand classique de l'expressionnisme.",
+    "tmdbId": 653,
+    "tmdbPoster": "/zv7J85D8CC9qYagAEhPM63CIG6j.jpg"
   },
   {
     "id": "DasKabinettdesDoktorCaligariTheCabinetofDrCaligari",
@@ -67,7 +79,9 @@
     "genre": "Horreur · Muet",
     "licence": "Domaine public",
     "credit": "Film muet, domaine public",
-    "synopsis": "Un forain présente un somnambule capable de prédire l'avenir, tandis que d'étranges meurtres frappent la ville."
+    "synopsis": "Un forain présente un somnambule capable de prédire l'avenir, tandis que d'étranges meurtres frappent la ville.",
+    "tmdbId": 234,
+    "tmdbPoster": "/myK9DeIsXWGKgUTZyGXg2IfFk0W.jpg"
   },
   {
     "id": "ThePhantomoftheOpera",
@@ -77,7 +91,9 @@
     "genre": "Drame · Muet",
     "licence": "Domaine public",
     "credit": "Film muet, domaine public",
-    "synopsis": "Sous l'Opéra de Paris, un compositeur défiguré hante les coulisses et s'éprend d'une jeune cantatrice, avec Lon Chaney."
+    "synopsis": "Sous l'Opéra de Paris, un compositeur défiguré hante les coulisses et s'éprend d'une jeune cantatrice, avec Lon Chaney.",
+    "tmdbId": 964,
+    "tmdbPoster": "/mvaYpAYj957C2tlq3vVJPSzGJXK.jpg"
   },
   {
     "id": "ATripToTheMoonGeorgeMelies",
@@ -87,7 +103,9 @@
     "genre": "Science-fiction · Muet",
     "licence": "Domaine public",
     "credit": "Film muet, domaine public",
-    "synopsis": "Des savants embarquent dans un obus géant pour la Lune. Un des tout premiers films de science-fiction de l'histoire."
+    "synopsis": "Des savants embarquent dans un obus géant pour la Lune. Un des tout premiers films de science-fiction de l'histoire.",
+    "tmdbId": 775,
+    "tmdbPoster": "/9o0v5LLFk51nyTBHZSre6OB37n2.jpg"
   },
   {
     "id": "BattleshipPotemkin",
@@ -97,7 +115,9 @@
     "genre": "Drame · Muet",
     "licence": "Domaine public",
     "credit": "Film muet, domaine public",
-    "synopsis": "En 1905, l'équipage d'un cuirassé se mutine contre ses officiers, déclenchant un soulèvement à Odessa."
+    "synopsis": "En 1905, l'équipage d'un cuirassé se mutine contre ses officiers, déclenchant un soulèvement à Odessa.",
+    "tmdbId": 643,
+    "tmdbPoster": "/hZmsRLsCnE9Zshf1YJONUpCOhds.jpg"
   },
   {
     "id": "ChelovekskinoapparatomManWithAMovieCamera",
@@ -107,7 +127,9 @@
     "genre": "Documentaire · Muet",
     "licence": "Domaine public",
     "credit": "Film muet, domaine public",
-    "synopsis": "Une journée dans la vie d'une ville soviétique, filmée sans acteurs ni décors, par un opérateur qui cherche le cinéma pur."
+    "synopsis": "Une journée dans la vie d'une ville soviétique, filmée sans acteurs ni décors, par un opérateur qui cherche le cinéma pur.",
+    "tmdbId": 26317,
+    "tmdbPoster": "/vJgAdgJWX54v0oXfIvhwjlZnmgn.jpg"
   },
   {
     "id": "BerlinSymphonyofaGreatCity",
@@ -117,6 +139,140 @@
     "genre": "Documentaire · Muet",
     "licence": "Domaine public",
     "credit": "Film muet, domaine public",
-    "synopsis": "De l'aube à la nuit, le rythme d'une métropole européenne des années 1920, monté comme une partition musicale."
+    "synopsis": "De l'aube à la nuit, le rythme d'une métropole européenne des années 1920, monté comme une partition musicale.",
+    "tmdbId": 222,
+    "tmdbPoster": "/1APQoI9PKgZtg6PWZjIbr0U7GvZ.jpg"
+  },
+  {
+    "id": "Sita_Sings_the_Blues",
+    "tmdbId": 20529,
+    "title": "Sita Sings the Blues",
+    "year": 2008,
+    "director": "Nina Paley",
+    "genre": "Animation",
+    "licence": "CC0",
+    "credit": "Nina Paley, offert au public (CC0)",
+    "synopsis": "Le Ramayana, l'épopée indienne de Sita, se mêle à une rupture amoureuse d'aujourd'hui, sur les chansons jazz des années 1920 d'Annette Hanshaw.",
+    "tmdbPoster": "/hrtW78FNfwFSiIetgey0cR8AT0g.jpg"
+  },
+  {
+    "id": "Caminandes1LlamaDrama",
+    "tmdbId": 253777,
+    "title": "Caminandes : Llama Drama",
+    "year": 2013,
+    "director": "Pablo Vazquez",
+    "genre": "Animation",
+    "licence": "CC BY 3.0",
+    "credit": "© Blender Foundation | caminandes.com",
+    "synopsis": "Koro le lama veut traverser la route, mais une clôture et un petit rongeur ne lui facilitent pas la tâche.",
+    "tmdbPoster": "/66VPke0YSiyfe97aobbcZ55ts56.jpg"
+  },
+  {
+    "id": "Caminandes2GranDillama",
+    "tmdbId": 253774,
+    "title": "Caminandes : Gran Dillama",
+    "year": 2013,
+    "director": "Pablo Vazquez",
+    "genre": "Animation",
+    "licence": "CC BY 3.0",
+    "credit": "© Blender Foundation | caminandes.com",
+    "synopsis": "Koro le lama est persuadé que l'herbe est plus verte de l'autre côté de la clôture. Il va falloir la franchir.",
+    "tmdbPoster": "/7YtEiEzRBVCr8Sbgo1kVsr3OCMk.jpg"
+  },
+  {
+    "id": "CaminandesLlamigos",
+    "tmdbId": 406956,
+    "title": "Caminandes : Llamigos",
+    "year": 2016,
+    "director": "Pablo Vazquez",
+    "genre": "Animation",
+    "licence": "CC BY 3.0",
+    "credit": "© Blender Foundation | caminandes.com",
+    "synopsis": "C'est l'hiver en Patagonie et la nourriture se fait rare. Koro se bat avec Oti le pingouin pour la dernière baie.",
+    "tmdbPoster": "/753kJbZ5iS7DUomTKX9qF5Cs5NY.jpg"
+  },
+  {
+    "id": "sprite-fright",
+    "tmdbId": 891761,
+    "title": "Sprite Fright",
+    "year": 2021,
+    "director": "Mathew Luhn",
+    "genre": "Horreur · Animation",
+    "licence": "CC BY 4.0",
+    "credit": "© Blender Foundation | studio.blender.org",
+    "synopsis": "Dans l'Angleterre des années 80, des adolescents bruyants s'aventurent dans une forêt isolée et réveillent de paisibles créatures champignons… plus dangereuses qu'elles n'en ont l'air.",
+    "tmdbPoster": "/AjWJQOogG4Irpff6K49tzrUTb1s.jpg"
+  },
+  {
+    "id": "Faust1926_201808",
+    "tmdbId": 10728,
+    "title": "Faust",
+    "year": 1926,
+    "director": "F. W. Murnau",
+    "genre": "Fantastique · Muet",
+    "licence": "Domaine public",
+    "credit": "Film muet, domaine public",
+    "synopsis": "En pleine peste, un vieil alchimiste conclut un pacte avec Méphisto : la jeunesse éternelle contre son âme. L'adaptation de Goethe par Murnau.",
+    "tmdbPoster": "/rN703hMFxmkZfyEzsXvFtuFhkXE.jpg"
+  },
+  {
+    "id": "TheGreatTrainRobbery1903_201307",
+    "tmdbId": 5698,
+    "title": "Le Vol du grand rapide",
+    "year": 1903,
+    "director": "Edwin S. Porter",
+    "genre": "Western · Muet",
+    "licence": "Domaine public",
+    "credit": "Film muet, domaine public",
+    "synopsis": "Des bandits attaquent un train, et une troupe se lance à leur poursuite. Un des tout premiers westerns du cinéma, en 12 minutes.",
+    "tmdbPoster": "/vEYr1sJR1dOFGXwXawpBN6hDRGF.jpg"
+  },
+  {
+    "id": "Intolerance",
+    "tmdbId": 3059,
+    "title": "Intolérance",
+    "year": 1916,
+    "director": "D. W. Griffith",
+    "genre": "Drame · Muet",
+    "licence": "Domaine public",
+    "credit": "Film muet, domaine public",
+    "synopsis": "Quatre histoires, de Babylone à l'Amérique moderne, s'entremêlent pour raconter le combat de l'amour contre l'intolérance. Une fresque monumentale.",
+    "tmdbPoster": "/lJCabs4TMOsKfnl0BmA5Hf16Ezb.jpg"
+  },
+  {
+    "id": "TheHandsOfOrlac1924",
+    "tmdbId": 2974,
+    "title": "Les Mains d'Orlac",
+    "year": 1924,
+    "director": "Robert Wiene",
+    "genre": "Horreur · Muet",
+    "licence": "Domaine public",
+    "credit": "Film muet, domaine public",
+    "synopsis": "Un pianiste célèbre perd les deux mains dans un accident. On lui greffe celles d'un assassin exécuté, et il s'inquiète de ce qu'elles pourraient lui faire faire.",
+    "tmdbPoster": "/40WWy1SSx8rh1r4mn1MNpCKIteF.jpg"
+  },
+  {
+    "id": "nanookOfTheNorth1922",
+    "tmdbId": 669,
+    "title": "Nanouk l'Esquimau",
+    "year": 1922,
+    "director": "Robert Flaherty",
+    "genre": "Documentaire · Muet",
+    "licence": "Domaine public",
+    "credit": "Film muet, domaine public",
+    "synopsis": "Un des premiers documentaires : la vie d'une famille inuit dans le Grand Nord canadien, entre chasse, pêche et igloo.",
+    "tmdbPoster": "/9WAboi1QbKu41WkyGxQVNpXwwxx.jpg"
+  },
+  {
+    "id": "THEHUNCHBACKOFNOTREDAME1923LonChaneyPatsyRuthMiller",
+    "tmdbId": 18987,
+    "title": "Notre-Dame de Paris",
+    "year": 1923,
+    "director": "Wallace Worsley",
+    "genre": "Drame · Muet",
+    "licence": "Domaine public",
+    "credit": "Film muet, domaine public",
+    "synopsis": "Quasimodo, le sonneur bossu de Notre-Dame, tente de sauver la belle Esmeralda, avec Lon Chaney dans le rôle-titre.",
+    "tmdbPoster": "/3oheTQrTuqS1jPUW6GOc65ZbM5u.jpg"
   }
 ]

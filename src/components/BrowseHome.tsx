@@ -104,7 +104,11 @@ function FilmsRow({ films, onPlay }: { films: Film[]; onPlay: (f: Film) => void 
             <button key={f.id} type="button" className="bh-card bh-card-poster bh-card-film" onClick={() => onPlay(f)} aria-label={`Regarder ${f.title} (${f.year})`}>
               <span className="bh-card-frame">
                 <img className="bh-poster-img" src={f.poster} alt="" loading="lazy" decoding="async"
-                  onError={(e) => { e.currentTarget.style.visibility = 'hidden'; }} />
+                  onError={(e) => {
+                    const img = e.currentTarget;
+                    if (f.posterFallback && img.src !== f.posterFallback) img.src = f.posterFallback;
+                    else img.style.visibility = 'hidden';
+                  }} />
                 <span className="bh-pill-q bh-pill-kind">{f.licence}</span>
                 <span className="bh-card-play" aria-hidden="true"><Play size={22} fill="currentColor" /></span>
               </span>

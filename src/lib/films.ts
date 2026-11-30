@@ -20,18 +20,24 @@ export interface Film {
   runtimeMin?: number | undefined;
   videoUrl: string;
   poster: string;
+  /** Vignette d'Internet Archive, utilisée si l'affiche ne se charge pas. */
+  posterFallback?: string | undefined;
   pageUrl: string;
 }
 
-const isArchiveUrl = (v: unknown): v is string => {
+const isHttpsOn = (v: unknown, hosts: readonly string[]): v is string => {
   if (typeof v !== 'string') return false;
   try {
     const u = new URL(v);
-    return u.protocol === 'https:' && (u.hostname === 'archive.org' || u.hostname.endsWith('.archive.org'));
+    return u.protocol === 'https:' && hosts.some((h) => u.hostname === h || u.hostname.endsWith(`.${h}`));
   } catch {
     return false;
   }
 };
+
+const isArchiveUrl = (v: unknown): v is string => isHttpsOn(v, ['archive.org']);
+/** Affiches : Internet Archive, ou le CDN d'images de TMDB (affichage uniquement, aucun appel d'API). */
+const isPosterUrl = (v: unknown): v is string => isHttpsOn(v, ['archive.org', 'image.tmdb.org']);
 
 const str = (v: unknown): v is string => typeof v === 'string' && v.trim().length > 0;
 
@@ -43,13 +49,14 @@ export function parseFilms(raw: unknown): Film[] {
   const seen = new Set<string>();
   for (const f of list as Array<Record<string, unknown>>) {
     if (!f || typeof f !== 'object') continue;
-    const { id, title, director, genre, synopsis, licence, credit, videoUrl, poster, pageUrl, year, runtimeMin } = f;
+    const { id, title, director, genre, synopsis, licence, credit, videoUrl, poster, posterFallback, pageUrl, year, runtimeMin } = f;
     if (!str(id) || !str(title) || !str(director) || !str(genre) || !str(synopsis) || !str(licence) || !str(credit)) continue;
-    if (typeof year !== 'number' || !isArchiveUrl(videoUrl) || !isArchiveUrl(poster) || !isArchiveUrl(pageUrl)) continue;
+    if (typeof year !== 'number' || !isArchiveUrl(videoUrl) || !isPosterUrl(poster) || !isArchiveUrl(pageUrl)) continue;
     if (seen.has(id)) continue;
     seen.add(id);
     out.push({
       id, title, year, director, genre, synopsis, licence, credit, videoUrl, poster, pageUrl,
+      posterFallback: isArchiveUrl(posterFallback) ? posterFallback : undefined,
       runtimeMin: typeof runtimeMin === 'number' ? runtimeMin : undefined,
     });
   }
