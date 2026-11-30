@@ -8,11 +8,9 @@
  * @module /api/tmdb
  */
 
-// Table fixe : la saisie du visiteur ne fait que choisir une ligne, l'adresse envoyée à TMDB vient toujours d'ici.
-const ROUTES = Object.freeze({
-  'trending/movie/week': 'https://api.themoviedb.org/3/trending/movie/week',
-  'trending/tv/week': 'https://api.themoviedb.org/3/trending/tv/week',
-});
+// Adresses fixes : la saisie du visiteur ne fait que choisir laquelle, elle n'entre jamais dans l'adresse envoyée à TMDB.
+const MOVIE_TRENDING = 'https://api.themoviedb.org/3/trending/movie/week';
+const TV_TRENDING = 'https://api.themoviedb.org/3/trending/tv/week';
 const TIMEOUT_MS = 8000;
 
 export default async function handler(req, res) {
@@ -31,8 +29,10 @@ export default async function handler(req, res) {
   if (!key) return res.status(503).json({ error: 'not_configured' });
 
   const requested = typeof req.query?.path === 'string' ? req.query.path : '';
-  if (!Object.hasOwn(ROUTES, requested)) return res.status(400).json({ error: 'Path not allowed' });
-  const endpoint = ROUTES[requested];
+  let endpoint;
+  if (requested === 'trending/movie/week') endpoint = MOVIE_TRENDING;
+  else if (requested === 'trending/tv/week') endpoint = TV_TRENDING;
+  else return res.status(400).json({ error: 'Path not allowed' });
 
   try {
     // Le « Jeton d'accès en lecture » (JWT, commence par eyJ) passe en en-tête ; la « Clé d'API » v3 en paramètre.
