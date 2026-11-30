@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight, Play } from 'lucide-react';
 import { CinematicBg } from './CinematicBg.tsx';
 import { fetchPosters } from '../lib/posters.ts';
 import { fetchFilms } from '../lib/films.ts';
+import { FilmsRow, FILMS_ID } from './FilmsRow.tsx';
 import type { Film } from '../lib/films.ts';
 import type { Poster } from '../lib/posters.ts';
 import type { Channel } from '../types';
@@ -76,48 +77,6 @@ function Row({ id, title, channels, onSelect }: { id: string; title: string; cha
           {channels.map((ch) => <Poster key={ch.url} channel={ch} onSelect={onSelect} />)}
         </div>
         <button type="button" className="bh-arrow bh-arrow-right" onClick={() => scroll(1)} aria-label={`${title} : suivant`}>
-          <ChevronRight size={26} />
-        </button>
-      </div>
-    </section>
-  );
-}
-
-const FILMS_ID = 'films';
-
-/** Films libres de droits et du domaine public (hébergés par Internet Archive). */
-function FilmsRow({ films, onPlay }: { films: Film[]; onPlay: (f: Film) => void }): JSX.Element {
-  const scroller = useRef<HTMLDivElement>(null);
-  const scroll = (dir: -1 | 1): void => {
-    const el = scroller.current;
-    if (el) el.scrollBy({ left: dir * el.clientWidth * 0.85, behavior: 'smooth' });
-  };
-  return (
-    <section className="bh-row" id={`bh-row-${FILMS_ID}`} aria-label="Films libres">
-      <h3 className="bh-row-title">Films libres<span className="bh-row-count">{films.length} · à la demande, gratuits et légaux</span></h3>
-      <div className="bh-row-wrap">
-        <button type="button" className="bh-arrow bh-arrow-left" onClick={() => scroll(-1)} aria-label="Films libres : précédent">
-          <ChevronLeft size={26} />
-        </button>
-        <div className="bh-scroller" ref={scroller}>
-          {films.map((f) => (
-            <button key={f.id} type="button" className="bh-card bh-card-poster bh-card-film" onClick={() => onPlay(f)} aria-label={`Regarder ${f.title} (${f.year})`}>
-              <span className="bh-card-frame">
-                <img className="bh-poster-img" src={f.poster} alt="" loading="lazy" decoding="async"
-                  onError={(e) => {
-                    const img = e.currentTarget;
-                    if (f.posterFallback && img.src !== f.posterFallback) img.src = f.posterFallback;
-                    else img.style.visibility = 'hidden';
-                  }} />
-                <span className="bh-pill-q bh-pill-kind">{f.licence}</span>
-                <span className="bh-card-play" aria-hidden="true"><Play size={22} fill="currentColor" /></span>
-              </span>
-              <span className="bh-card-name">{f.title}</span>
-              <span className="bh-card-sub">{f.year} · {f.genre.split(' · ')[0]}</span>
-            </button>
-          ))}
-        </div>
-        <button type="button" className="bh-arrow bh-arrow-right" onClick={() => scroll(1)} aria-label="Films libres : suivant">
           <ChevronRight size={26} />
         </button>
       </div>
@@ -212,7 +171,8 @@ export function BrowseHome({ channels, isLoading, onSelect, onPlayFilm }: Browse
     return [
       q('.bh-chip'),
       q('.bh-hero-actions button'),
-      ...q('.bh-scroller').map((s) => q('.bh-card', s)),
+      // Dans l'ordre de la page : rangées de cartes et, avant les films, la ligne de filtres (boutons seulement).
+      ...q('.bh-scroller, .bh-films-filters').map((el) => (el.classList.contains('bh-scroller') ? q('.bh-card', el) : q('button', el))),
     ];
   };
 
@@ -225,6 +185,8 @@ export function BrowseHome({ channels, isLoading, onSelect, onPlayFilm }: Browse
   const onKeyDown = (e: React.KeyboardEvent<HTMLDivElement>): void => {
     const dir = keyToDir(e.key);
     if (!dir) return;
+    // Dans le champ de recherche, gauche/droite déplacent le curseur : on ne les détourne pas.
+    if ((dir === 'left' || dir === 'right') && e.target instanceof HTMLInputElement) return;
     const lines = grid();
     const activeEl = document.activeElement as HTMLElement | null;
     const row = lines.findIndex((l) => activeEl && l.includes(activeEl));

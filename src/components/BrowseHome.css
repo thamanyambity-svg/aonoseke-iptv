@@ -611,3 +611,99 @@
   width: 100%;
   height: 100%;
 }
+
+/* ── Films libres : recherche et filtres ── */
+.bh-films-filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 var(--bh-gutter) 14px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.bh-films-filters::-webkit-scrollbar {
+  display: none;
+}
+.bh-films-search {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 34px;
+  width: clamp(190px, 24vw, 280px);
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-md);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-2);
+}
+.bh-films-search:focus-within {
+  border-color: var(--lime);
+  color: var(--text-1);
+}
+.bh-films-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text-1);
+  font: 500 13px var(--body);
+}
+.bh-films-search input::placeholder {
+  color: var(--text-3, var(--text-2));
+  opacity: 0.8;
+}
+.bh-fchip {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-md);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-2);
+  font: 600 13px var(--body);
+  cursor: pointer;
+  transition:
+    color 0.15s,
+    background 0.15s,
+    border-color 0.15s;
+}
+.bh-fchip:hover,
+.bh-fchip:focus-visible {
+  color: var(--text-1);
+  background: rgba(255, 255, 255, 0.09);
+  outline: none;
+}
+.bh-fchip:focus-visible {
+  box-shadow: 0 0 0 2px var(--lime);
+}
+.bh-fchip.is-active {
+  color: #1a1405;
+  background: var(--lime);
+  border-color: var(--lime);
+}
+.bh-fsep {
+  flex: 0 0 1px;
+  height: 20px;
+  background: var(--border-md);
+}
+.bh-films-empty {
+  margin: 8px var(--bh-gutter) 0;
+  padding: 26px 0;
+  color: var(--text-2);
+  font: 500 14px var(--body);
+}
+.bh-films-empty-btn {
+  margin-left: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--lime);
+  font: 700 14px var(--body);
+  cursor: pointer;
+  text-decoration: underline;
+}
