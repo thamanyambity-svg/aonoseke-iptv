@@ -34,8 +34,16 @@ for (const c of curated) {
   const meta = await res.json();
   if (meta.is_dark || meta.metadata?.noindex) { console.error(`✗ ${c.id}: retiré par Internet Archive`); continue; }
   const files = (meta.files ?? []).filter((f) => rank(f) > 0 && !/_(thumb|sample)\b/i.test(f.name));
+  // Ne garder que les fichiers de durée complète : certains items contiennent aussi des extraits (bande-annonce, épisodes).
+  const maxLen = Math.max(0, ...files.map((f) => Number(f.length) || 0));
+  const full = maxLen ? files.filter((f) => Number(f.length) >= maxLen * 0.9) : files;
+  files.length = 0;
+  files.push(...full);
   files.sort((a, b) => rank(b) - rank(a) || Number(a.size) - Number(b.size));
-  const best = files[0];
+  // Longs films : si la meilleure version dépasse ~700 Mo, on prend la plus légère (lecture sur données mobiles).
+  const long = files.filter((f) => Number(f.length) > 1800);
+  const lightest = [...files].sort((a, b) => Number(a.size) - Number(b.size))[0];
+  const best = files[0] && long.includes(files[0]) && Number(files[0].size) > 700e6 && lightest ? lightest : files[0];
   if (!best) { console.error(`✗ ${c.id}: aucun mp4`); continue; }
   const tmdb = await tmdbPoster(c);
   const archiveThumb = `https://archive.org/services/img/${encodeURIComponent(c.id)}`;

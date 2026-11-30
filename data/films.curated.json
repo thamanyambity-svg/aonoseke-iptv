@@ -274,5 +274,41 @@
     "credit": "Film muet, domaine public",
     "synopsis": "Quasimodo, le sonneur bossu de Notre-Dame, tente de sauver la belle Esmeralda, avec Lon Chaney dans le rôle-titre.",
     "tmdbPoster": "/3oheTQrTuqS1jPUW6GOc65ZbM5u.jpg"
+  },
+  {
+    "id": "WithinOurGates",
+    "tmdbId": 77621,
+    "tmdbPoster": "/36MR5nOWUZypLY3i32LCjdqxXOQ.jpg",
+    "title": "Within Our Gates",
+    "year": 1920,
+    "director": "Oscar Micheaux",
+    "genre": "Drame · Muet",
+    "licence": "Domaine public",
+    "credit": "Film muet, domaine public",
+    "synopsis": "Sylvia, une jeune enseignante noire, se bat pour sauver une école destinée aux enfants noirs défavorisés du Sud des États-Unis. Plus ancien film conservé réalisé par un cinéaste afro-américain ; contient des scènes de violence raciste."
+  },
+  {
+    "id": "valkaama",
+    "tmdbId": 74890,
+    "tmdbPoster": "/9OIDrGePKJOcsls6vueSRnIMRaA.jpg",
+    "title": "Valkaama",
+    "year": 2010,
+    "director": "Tim Baumann",
+    "genre": "Drame",
+    "licence": "CC BY-SA 4.0",
+    "credit": "© Tim Baumann et l'équipe de Valkaama | CC BY-SA 4.0",
+    "synopsis": "Lasse, un poète suédois qui parcourt le monde depuis des années, décide de faire un dernier grand voyage avec son ami Ari, vers un lieu mystérieux du nord de la Finlande appelé Valkaama."
+  },
+  {
+    "id": "wing_it",
+    "tmdbId": 1177628,
+    "tmdbPoster": "/kVRGAgqUC2u75pLsXgDj14tOsRJ.jpg",
+    "title": "Wing It!",
+    "year": 2023,
+    "director": "Rik Schutte",
+    "genre": "Animation",
+    "licence": "CC BY 4.0",
+    "credit": "© Blender Foundation | studio.blender.org",
+    "synopsis": "Un ingénieur sérieux reçoit la visite d'un apprenti pilote enthousiaste. Les deux se retrouvent propulsés dans les airs à bord d'une navette spatiale hors de contrôle."
   }
 ]
