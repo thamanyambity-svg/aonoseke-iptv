@@ -418,7 +418,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -437,20 +437,6 @@
   },
   {
     "channel": {
-      "name": "iHolyfield TV",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/GBeBWNR.png",
-      "url": "https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-us"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-30T14:11:48.787Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
       "name": "American Horrors (480p)",
       "country": "US",
       "group": "USA",
@@ -460,7 +446,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-11-30T14:13:33.911Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -474,7 +460,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-11-30T17:53:46.348Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -487,7 +473,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-11-30T17:53:46.348Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -500,6 +486,87 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-11-30T17:53:46.348Z",
+    "okRuns": 0,
+    "lastReason": "flux terminé (ENDLIST)"
+  },
+  {
+    "channel": {
+      "name": "CCTV-9 纪录",
+      "country": "CN",
+      "group": "China",
+      "logo": "",
+      "url": "https://xykt-fix.github.io/Y77.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-11-29T23:32:53.298Z"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-01T08:12:51.770Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Sportitalia Solocalcio (1080p)",
+      "country": "IT",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/hu56Ya5.png",
+      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
+      "source": "iptv-org"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-01T08:12:51.770Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "2M (576p)",
+      "country": "MA",
+      "group": "Afrique",
+      "logo": "",
+      "url": "http://185.9.2.18/chid_218/index.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-01T08:12:51.770Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Reino Infantil",
+      "country": "MZ",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-01T08:12:51.770Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "TV Zimbo (1080p)",
+      "country": "AO",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-01T08:12:51.770Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "TJK TV (1080p)",
+      "country": "TR",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/3zHdkYG.png",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-11-30T17:53:46.348Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-01T08:12:51.770Z",
     "okRuns": 0
   }
 ]
