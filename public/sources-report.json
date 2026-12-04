@@ -1,21 +1,25 @@
 {
-  "generatedAt": "2026-12-03T14:12:37.811Z",
+  "generatedAt": "2026-12-04T09:24:44.400Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1320,
-    "ok": 928,
-    "geoBlocked": 202,
-    "pending": 183,
-    "dead": 12,
+    "checked": 1313,
+    "ok": 925,
+    "geoBlocked": 201,
+    "pending": 8,
+    "dead": 188,
     "promotedBackups": 0,
-    "restored": 5,
-    "quarantined": 59
+    "restored": 9,
+    "quarantined": 238
   },
   "deadReasons": {
-    "réponse qui n'est pas un flux HLS": 2,
-    "HTTP 404": 6,
-    "variante : HTTP 404": 1,
-    "délai dépassé": 3
+    "HTTP 404": 5,
+    "délai dépassé": 174,
+    "HTTP 502": 1,
+    "certificat invalide": 2,
+    "flux terminé (ENDLIST)": 1,
+    "domaine introuvable": 3,
+    "HTTP 503": 1,
+    "segment : HTTP 404": 1
   },
   "geoBlocked": [
     {
@@ -63,14 +67,6 @@
       "country": "FR",
       "group": "France",
       "url": "https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "KSTV Uganda",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://unseenlive.s3.eu-west-1.amazonaws.com/kstv/hls/0/stream.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1179,14 +1175,6 @@
       "code": 403
     },
     {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1335,6 +1323,14 @@
       "country": "IN",
       "group": "Music",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "TRT Cocuk (1440p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1637,6 +1633,89 @@
   ],
   "pending": [
     {
+      "name": "3Cat Plats bruts (1080p)",
+      "country": "ES",
+      "group": "Classic",
+      "url": "https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "FashionTV Paris L'Original (1080p)",
+      "country": "FR",
+      "group": "France",
+      "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "VEJA+ TV (1080p)",
+      "country": "BR",
+      "group": "Brazil",
+      "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Koogi TV (1080p)",
+      "country": "EG",
+      "group": "Afrique",
+      "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "KSTV Uganda",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://unseenlive.s3.eu-west-1.amazonaws.com/kstv/hls/0/stream.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Le Figaro TV Ile-de-France (720p)",
+      "country": "FR",
+      "group": "France",
+      "url": "https://static.lefigaro.fr/secom/tnt.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "T Sports 7",
+      "country": "TH",
+      "group": "Sport",
+      "url": "https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    }
+  ],
+  "dead": [
+    {
+      "name": "BritBox Mysteries (1080p)",
+      "country": "US",
+      "group": "Documentary",
+      "url": "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Cold Case Files (1080p)",
+      "country": "US",
+      "group": "Series",
+      "url": "https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Dog the Bounty Hunter (1080p)",
+      "country": "US",
+      "group": "Series",
+      "url": "https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
       "name": "ABC WWAY 3",
       "country": "US",
       "group": "News",
@@ -1651,13 +1730,6 @@
       "reason": "délai dépassé"
     },
     {
-      "name": "Zylo Ciné Nanar (1080p)",
-      "country": "FR",
-      "group": "France",
-      "url": "https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
       "name": "Zylo Fréquence Novelas (1080p)",
       "country": "FR",
       "group": "Telenovelas",
@@ -1669,13 +1741,6 @@
       "country": "ZA",
       "group": "Afrique",
       "url": "https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Chada TV (720p)",
-      "country": "MA",
-      "group": "Afrique",
-      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
       "reason": "délai dépassé"
     },
     {
@@ -2877,11 +2942,27 @@
       "reason": "délai dépassé"
     },
     {
+      "name": "Coptic TV (720p)",
+      "country": "EG",
+      "group": "Afrique",
+      "url": "https://ctv.icopts.app/CTV/index.fmp4.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
       "name": "TBN Ukraine (720p)",
       "country": "US",
       "group": "USA",
       "url": "https://5d23269b3ec0c.streamlock.net/WEB_Ukraine24/ngrp:Ukraine24.stream-adaptive/playlist.m3u8",
       "reason": "certificat invalide"
+    },
+    {
+      "name": "The Doctors (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Doctors/index.m3u8",
+      "reason": "flux terminé (ENDLIST)",
+      "code": 200
     },
     {
       "name": "Stryk TV",
@@ -2912,105 +2993,27 @@
       "reason": "domaine introuvable"
     },
     {
+      "name": "KC2 (720p)",
+      "country": "RW",
+      "group": "Afrique",
+      "url": "http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
       "name": "REFLET TV (1080p)",
       "country": "CI",
       "group": "Afrique",
       "url": "https://edge-a3.evrideo.tv/8f37c9f0-fe22-44f4-b64a-76ad11730daf_1000026630_HLS/manifest.m3u8",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "Lollywood HD TV",
-      "country": "CD",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
+      "reason": "HTTP 503",
+      "code": 503
     },
     {
-      "name": "Ebony TV by Lionsgate (1080p)",
-      "country": "US",
-      "group": "Movies",
-      "url": "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "KTV Sport (1080p)",
-      "country": "KW",
+      "name": "TJK TV (1080p)",
+      "country": "TR",
       "group": "Sport",
-      "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
-      "reason": "variante : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Puissance TV",
-      "country": "FR",
-      "group": "France",
-      "url": "https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Faith Africa (1080p)",
-      "country": "ZA",
-      "group": "Afrique",
-      "url": "https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "DBM TV (1080p)",
-      "country": "FR",
-      "group": "France",
-      "url": "https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Doctor Who Classic (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://aegis-cloudfront-1.tubi.video/34cd3ae2-bb20-4594-af20-01f241a525ba/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "NHL Network (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Champion TV",
-      "country": "CI",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "FORT TV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "KRC TV",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Silverbird News 24 (576p)",
-      "country": "NG",
-      "group": "Afrique",
-      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8",
-      "reason": "HTTP 404",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "reason": "segment : HTTP 404",
       "code": 404
     }
   ]
