@@ -713,7 +713,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "délai dépassé"
   },
   {
@@ -743,132 +743,6 @@
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
     "lastReason": "domaine introuvable"
-  },
-  {
-    "channel": {
-      "name": "Dabanga TV (1080p)",
-      "country": "SD",
-      "group": "Afrique",
-      "logo": "https://i.imgur.com/BH1N6TA.png",
-      "url": "https://hls.dabangasudan.org/hls/stream.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "LN24SA (1080p)",
-      "country": "ZA",
-      "group": "Afrique",
-      "logo": "https://i.imgur.com/Hg5YTwu.png",
-      "url": "https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "LoveWorld Arabic (360p)",
-      "country": "NG",
-      "group": "Afrique",
-      "logo": "https://i.imgur.com/KYMjRjK.png",
-      "url": "https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "LoveworldSAT (1080p)",
-      "country": "NG",
-      "group": "Afrique",
-      "logo": "https://i.imgur.com/Fg65XCS.png",
-      "url": "https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/index.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "LoveWorld USA (720p)",
-      "country": "NG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://cdn3.wowza.com/5/RGtVZkFxL3FOQkxX/LWU/ngrp:lwu.stream_all/playlist.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "MBC 1 Egypt (1080p)",
-      "country": "EG",
-      "group": "Afrique",
-      "logo": "https://i.imgur.com/CiA3plN.png",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "MBC Masr 2 (1080p)",
-      "country": "EG",
-      "group": "Afrique",
-      "logo": "https://i.imgur.com/KHo7Gtn.png",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "MBC Masr (1080p)",
-      "country": "EG",
-      "group": "Afrique",
-      "logo": "https://i.imgur.com/o2elx0u.png",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "Muzangala TV (1080p)",
-      "country": "AO",
-      "group": "Afrique",
-      "logo": "https://i.imgur.com/fBeaJoS.png",
-      "url": "https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1344,20 +1218,6 @@
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "TV4 (360p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/CRvQ6sF.png",
-      "url": "https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8",
-      "source": "iptv-org/us"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -2631,7 +2491,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -2645,7 +2505,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -2659,7 +2519,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -2673,7 +2533,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -2758,7 +2618,7 @@
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "réponse qui n'est pas un flux HLS"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -3122,7 +2982,7 @@
     "reason": "domaine introuvable",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "domaine introuvable"
   },
   {
     "channel": {
@@ -3136,7 +2996,7 @@
     "reason": "certificat invalide",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "certificat invalide"
   },
   {
     "channel": {
@@ -3179,7 +3039,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "HTTP 503"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -3193,7 +3053,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -3222,7 +3082,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-04T20:07:28.299Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -3264,7 +3124,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-05T05:23:42.722Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -3277,7 +3137,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-05T05:23:42.722Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -3290,7 +3151,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-05T05:23:42.722Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -3303,7 +3165,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-05T05:23:42.722Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -3316,7 +3179,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-05T05:23:42.722Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -3329,7 +3192,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-05T05:23:42.722Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -3343,6 +3206,59 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-05T05:23:42.722Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "Esaie 45 Tele",
+      "country": "CG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "CORS refusé pour l'appli Android",
+    "since": "2026-12-05T14:56:45.440Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "NHK World",
+      "country": "JP",
+      "group": "International",
+      "logo": "",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-05T14:56:45.440Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "SolTV (720p)",
+      "country": "GQ",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.solmediaeg.com/soltv/soltv.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-05T14:56:45.440Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Lixdof TV (720p)",
+      "country": "GH",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-04T09:24:44.400Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-05T14:56:45.440Z",
     "okRuns": 0
   }
 ]
