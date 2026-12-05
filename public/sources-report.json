@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-12-04T20:07:28.299Z",
+  "generatedAt": "2026-12-05T05:23:42.722Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1134,
-    "ok": 930,
-    "geoBlocked": 201,
-    "pending": 1,
-    "dead": 4,
+    "checked": 1132,
+    "ok": 922,
+    "geoBlocked": 202,
+    "pending": 9,
+    "dead": 7,
     "promotedBackups": 0,
-    "restored": 2,
-    "quarantined": 240
+    "restored": 8,
+    "quarantined": 239
   },
   "deadReasons": {
-    "segment : HTTP 404": 2,
-    "réponse qui n'est pas un flux HLS": 1,
-    "HTTP 404": 1
+    "HTTP 404": 4,
+    "segment : HTTP 404": 3
   },
   "geoBlocked": [
     {
@@ -1354,6 +1353,14 @@
       "code": 403
     },
     {
+      "name": "Sport en France",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/sport-en-france-dm.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "CBC",
       "country": "CA",
       "group": "Canada",
@@ -1472,14 +1479,6 @@
       "url": "http://69.30.245.50/live/cctv1.m3u8",
       "reason": "message « indisponible dans votre pays »",
       "code": 200
-    },
-    {
-      "name": "TVC Benin (720p)",
-      "country": "BJ",
-      "group": "Afrique",
-      "url": "https://live.tvcbenin.com/direct/729c37a1d3319ee21991227b1f84c687.sdp/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
     },
     {
       "name": "TeleHit (576p)",
@@ -1624,47 +1623,136 @@
       "url": "https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
-    }
-  ],
-  "pending": [
+    },
     {
       "name": "Public Sénat",
       "country": "FR",
       "group": "France",
       "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    }
+  ],
+  "pending": [
+    {
+      "name": "Epic Bhojpuri (1080p)",
+      "country": "IN",
+      "group": "Movies",
+      "url": "https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Epic Kids (1080p)",
+      "country": "IN",
+      "group": "Kids",
+      "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Epic Music (1080p)",
+      "country": "IN",
+      "group": "Music",
+      "url": "https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Minika Cocuk (720p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Minika Go (720p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "V gostyakh u skazki (1080p)",
+      "country": "RU",
+      "group": "Kids",
+      "url": "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "NHK World",
+      "country": "JP",
+      "group": "International",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    },
+    {
+      "name": "Sportitalia Solocalcio (1080p)",
+      "country": "IT",
+      "group": "Sport",
+      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
       "reason": "délai dépassé"
     }
   ],
   "dead": [
     {
-      "name": "AT5",
-      "country": "NL",
-      "group": "Netherlands",
-      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+      "name": "Kairali We (576p)",
+      "country": "IN",
+      "group": "Movies",
+      "url": "https://streams.tangotv.in/WETV/ORIGIN/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Number 1 Ask (720p)",
+      "country": "TR",
+      "group": "Music",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "HMTV (720p)",
-      "country": "NG",
-      "group": "Afrique",
-      "url": "https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 204
-    },
-    {
-      "name": "Laura Dave Media TV (720p)",
-      "country": "CM",
-      "group": "Afrique",
-      "url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
+      "name": "Number 1 TV (720p)",
+      "country": "TR",
+      "group": "Music",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Serie Max (720p)",
+      "name": "Afroculture TV",
       "country": "CI",
       "group": "Afrique",
-      "url": "https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8",
+      "url": "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Chandel TV (720p)",
+      "country": "TG",
+      "group": "Afrique",
+      "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Superscreen TV (412p)",
+      "country": "NG",
+      "group": "Afrique",
+      "url": "https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Dream Channel (1080p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
       "reason": "HTTP 404",
       "code": 404
     }
