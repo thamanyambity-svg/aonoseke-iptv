@@ -1,20 +1,21 @@
 {
-  "generatedAt": "2026-12-05T14:56:45.440Z",
+  "generatedAt": "2026-12-05T23:38:39.782Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1133,
-    "ok": 934,
+    "checked": 1139,
+    "ok": 941,
     "geoBlocked": 201,
-    "pending": 4,
-    "dead": 4,
+    "pending": 1,
+    "dead": 6,
     "promotedBackups": 0,
     "restored": 10,
-    "quarantined": 233
+    "quarantined": 229
   },
   "deadReasons": {
-    "CORS refusé pour l'appli Android": 1,
-    "délai dépassé": 1,
-    "HTTP 404": 2
+    "certificat invalide": 1,
+    "délai dépassé": 2,
+    "segment : HTTP 404": 2,
+    "HTTP 404": 1
   },
   "geoBlocked": [
     {
@@ -502,6 +503,14 @@
       "country": "FR",
       "group": "France",
       "url": "http://145.239.5.177/148/index.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Pasiones Latin America (1080p)",
+      "country": "US",
+      "group": "Latino",
+      "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1007,14 +1016,6 @@
       "group": "Documentary",
       "url": "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/mobile_wifi_main_hd_abr_v2.m3u8",
       "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Esport3 (1080p)",
-      "country": "ES",
-      "group": "Sport",
-      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-      "reason": "segment refusé (HTTP 403)",
       "code": 403
     },
     {
@@ -1628,6 +1629,15 @@
   ],
   "pending": [
     {
+      "name": "Dream TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "reason": "délai dépassé"
+    }
+  ],
+  "dead": [
+    {
       "name": "Indywood TV (720p)",
       "country": "IN",
       "group": "Movies",
@@ -1649,42 +1659,26 @@
       "reason": "délai dépassé"
     },
     {
-      "name": "Tele Regency TV (576p)",
-      "country": "NG",
+      "name": "Bukedde TV 2 (576p)",
+      "country": "UG",
       "group": "Afrique",
-      "url": "https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "Esaie 45 Tele",
-      "country": "CG",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
-      "reason": "CORS refusé pour l'appli Android",
-      "code": 200
-    },
-    {
-      "name": "NHK World",
-      "country": "JP",
-      "group": "International",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "SolTV (720p)",
-      "country": "GQ",
-      "group": "Afrique",
-      "url": "https://stream.solmediaeg.com/soltv/soltv.m3u8",
-      "reason": "HTTP 404",
+      "url": "https://stream.hydeinnovations.com/bukedde2flussonic/index.m3u8",
+      "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Lixdof TV (720p)",
-      "country": "GH",
+      "name": "Digital Channel (480p)",
+      "country": "BJ",
       "group": "Afrique",
-      "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
+      "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Nigbati (720p)",
+      "country": "NG",
+      "group": "Afrique",
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8",
       "reason": "HTTP 404",
       "code": 404
     }
