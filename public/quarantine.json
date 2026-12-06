@@ -615,8 +615,8 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-03T14:12:37.811Z",
-    "okRuns": 1,
-    "lastReason": "réponse qui n'est pas un flux HLS"
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -728,7 +728,7 @@
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "domaine introuvable"
   },
   {
     "channel": {
@@ -2267,7 +2267,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "délai dépassé"
   },
   {
@@ -2338,7 +2338,7 @@
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "réponse qui n'est pas un flux HLS"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2366,7 +2366,7 @@
     "reason": "HTTP 502",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "HTTP 502"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2715,7 +2715,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "délai dépassé"
   },
   {
@@ -2729,7 +2729,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "délai dépassé"
   },
   {
@@ -2744,7 +2744,7 @@
     "reason": "certificat invalide",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "certificat invalide"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2758,7 +2758,7 @@
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "flux terminé (ENDLIST)"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2772,7 +2772,7 @@
     "reason": "domaine introuvable",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "domaine introuvable"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2786,7 +2786,7 @@
     "reason": "certificat invalide",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "certificat invalide"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2800,7 +2800,7 @@
     "reason": "domaine introuvable",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "domaine introuvable"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2814,7 +2814,7 @@
     "reason": "domaine introuvable",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "domaine introuvable"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2829,7 +2829,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "HTTP 503"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2843,7 +2843,7 @@
     "reason": "segment : HTTP 404",
     "since": "2026-12-04T20:07:28.299Z",
     "okRuns": 0,
-    "lastReason": "segment : HTTP 404"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2857,7 +2857,7 @@
     "reason": "HTTP 404",
     "since": "2026-12-04T20:07:28.299Z",
     "okRuns": 0,
-    "lastReason": "HTTP 404"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2871,7 +2871,7 @@
     "reason": "segment : HTTP 404",
     "since": "2026-12-05T05:23:42.722Z",
     "okRuns": 0,
-    "lastReason": "segment : HTTP 404"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2885,7 +2885,7 @@
     "reason": "segment : HTTP 404",
     "since": "2026-12-05T05:23:42.722Z",
     "okRuns": 0,
-    "lastReason": "segment : HTTP 404"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2898,8 +2898,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-05T05:23:42.722Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2913,7 +2913,7 @@
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-05T14:56:45.440Z",
     "okRuns": 0,
-    "lastReason": "réponse qui n'est pas un flux HLS"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2927,7 +2927,7 @@
     "reason": "certificat invalide",
     "since": "2026-12-05T23:38:39.782Z",
     "okRuns": 0,
-    "lastReason": "certificat invalide"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2941,7 +2941,7 @@
     "reason": "délai dépassé",
     "since": "2026-12-05T23:38:39.782Z",
     "okRuns": 0,
-    "lastReason": "HTTP 404"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2955,7 +2955,7 @@
     "reason": "délai dépassé",
     "since": "2026-12-05T23:38:39.782Z",
     "okRuns": 0,
-    "lastReason": "HTTP 404"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2968,7 +2968,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-05T23:38:39.782Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2981,7 +2982,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-05T23:38:39.782Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -2994,7 +2996,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-05T23:38:39.782Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -3007,7 +3010,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-06T04:59:33.645Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -3020,7 +3024,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-06T04:59:33.645Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -3034,7 +3039,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-06T04:59:33.645Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -3048,6 +3054,73 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-06T04:59:33.645Z",
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
+  },
+  {
+    "channel": {
+      "name": "RL PRO TV (480p)",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "variante : réponse qui n'est pas un flux HLS",
+    "since": "2026-12-06T14:55:53.748Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "MCI Television (1080p)",
+      "country": "CO",
+      "group": "Movies",
+      "logo": "https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg",
+      "url": "https://video.ejeserver.com/live/mcitelevision.m3u8",
+      "source": "iptv-org/api-2026-10-thematique"
+    },
+    "reason": "certificat invalide",
+    "since": "2026-12-06T14:55:53.748Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Dodoma TV (360p)",
+      "country": "TZ",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-06T14:55:53.748Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Tele Regency TV (576p)",
+      "country": "NG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-06T14:55:53.748Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Lixdof TV (720p)",
+      "country": "GH",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-06T04:59:33.645Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-06T14:55:53.748Z",
     "okRuns": 0
   }
 ]
