@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-06T14:55:53.748Z",
+  "generatedAt": "2026-12-06T23:46:13.252Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1154,
-    "ok": 947,
-    "geoBlocked": 200,
-    "pending": 2,
-    "dead": 5,
+    "checked": 1149,
+    "ok": 934,
+    "geoBlocked": 201,
+    "pending": 6,
+    "dead": 8,
     "promotedBackups": 0,
     "restored": 0,
-    "quarantined": 223
+    "quarantined": 231
   },
   "deadReasons": {
-    "variante : réponse qui n'est pas un flux HLS": 1,
-    "certificat invalide": 1,
-    "HTTP 404": 2,
-    "segment : HTTP 404": 1
+    "variante : HTTP 404": 1,
+    "HTTP 404": 3,
+    "segment : HTTP 404": 3,
+    "délai dépassé": 1
   },
   "geoBlocked": [
     {
@@ -1171,6 +1171,14 @@
       "code": 403
     },
     {
+      "name": "TVI Ficcao (720p)",
+      "country": "PT",
+      "group": "Series",
+      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1621,11 +1629,105 @@
   ],
   "pending": [
     {
+      "name": "Carac 3 (1080p)",
+      "country": "CH",
+      "group": "France",
+      "url": "https://lfmhd.vedge.infomaniak.com/livecast/lfmhd/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Totalmusic 80s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    },
+    {
+      "name": "ACN TV (1080p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "AT5",
+      "country": "NL",
+      "group": "Netherlands",
+      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+      "reason": "délai dépassé"
+    }
+  ],
+  "dead": [
+    {
+      "name": "WATC-DT 57.1 (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8",
+      "reason": "variante : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "CC-TV (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/charlotte/G0055_009/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Rai 2",
+      "country": "IT",
+      "group": "Italy",
+      "url": "http://team-tv.co:81/rai2/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "CAM 10 TV (720p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "https://stream.it-innov.com/cam10tv/index.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "KTV (1080p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://stream.kingdommediaug.com/ktv/video.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "KRC TV",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
       "name": "TJK TV (1080p)",
       "country": "TR",
       "group": "Sport",
       "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-      "reason": "délai dépassé"
+      "reason": "segment : HTTP 404",
+      "code": 404
     },
     {
       "name": "NHK World",
@@ -1633,47 +1735,6 @@
       "group": "International",
       "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
       "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "RL PRO TV (480p)",
-      "country": "CD",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
-      "reason": "variante : réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "MCI Television (1080p)",
-      "country": "CO",
-      "group": "Movies",
-      "url": "https://video.ejeserver.com/live/mcitelevision.m3u8",
-      "reason": "certificat invalide"
-    },
-    {
-      "name": "Dodoma TV (360p)",
-      "country": "TZ",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Tele Regency TV (576p)",
-      "country": "NG",
-      "group": "Afrique",
-      "url": "https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Lixdof TV (720p)",
-      "country": "GH",
-      "group": "Afrique",
-      "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
     }
   ]
 }

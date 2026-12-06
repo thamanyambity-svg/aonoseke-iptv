@@ -67,7 +67,7 @@
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-12T14:20:37.280Z",
     "okRuns": 0,
-    "lastReason": "HTTP 500"
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -404,7 +404,7 @@
     },
     "reason": "connexion refusée",
     "since": "2026-11-29T04:46:45.081Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "connexion refusée"
   },
   {
@@ -616,7 +616,7 @@
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-03T14:12:37.811Z",
     "okRuns": 0,
-    "lastReason": "segment : HTTP 404"
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -3068,7 +3068,8 @@
     },
     "reason": "variante : réponse qui n'est pas un flux HLS",
     "since": "2026-12-06T14:55:53.748Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -3081,7 +3082,8 @@
     },
     "reason": "certificat invalide",
     "since": "2026-12-06T14:55:53.748Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -3094,7 +3096,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-06T14:55:53.748Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -3107,7 +3110,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-06T14:55:53.748Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -3121,6 +3125,117 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-06T14:55:53.748Z",
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
+  },
+  {
+    "channel": {
+      "name": "WATC-DT 57.1 (720p)",
+      "country": "US",
+      "group": "USA",
+      "logo": "https://i.imgur.com/FhIRe7O.png",
+      "url": "https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8",
+      "source": "iptv-org/api-2026-10-us"
+    },
+    "reason": "variante : HTTP 404",
+    "since": "2026-12-06T23:46:13.252Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "CC-TV (720p)",
+      "country": "US",
+      "group": "USA",
+      "logo": "",
+      "url": "https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/charlotte/G0055_009/playlist.m3u8",
+      "source": "iptv-org/api-2026-10-us",
+      "restoredAt": "2026-11-13T04:17:53.069Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-06T23:46:13.252Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Rai 2",
+      "country": "IT",
+      "group": "Italy",
+      "logo": "",
+      "url": "http://team-tv.co:81/rai2/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-11-30T14:11:48.787Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-06T23:46:13.252Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "CAM 10 TV (720p)",
+      "country": "CM",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.it-innov.com/cam10tv/index.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-06T23:46:13.252Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "KTV (1080p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.kingdommediaug.com/ktv/video.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-04T09:24:44.400Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-06T23:46:13.252Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "KRC TV",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-05T05:23:42.722Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-06T23:46:13.252Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "TJK TV (1080p)",
+      "country": "TR",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/3zHdkYG.png",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-05T23:38:39.782Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-06T23:46:13.252Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "NHK World",
+      "country": "JP",
+      "group": "International",
+      "logo": "",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-06T04:59:33.645Z"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-06T23:46:13.252Z",
     "okRuns": 0
   }
 ]
