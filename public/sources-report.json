@@ -1,21 +1,20 @@
 {
-  "generatedAt": "2026-12-05T23:38:39.782Z",
+  "generatedAt": "2026-12-06T04:59:33.645Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1139,
+    "checked": 1143,
     "ok": 941,
-    "geoBlocked": 201,
-    "pending": 1,
-    "dead": 6,
+    "geoBlocked": 198,
+    "pending": 15,
+    "dead": 4,
     "promotedBackups": 0,
-    "restored": 10,
-    "quarantined": 229
+    "restored": 15,
+    "quarantined": 218
   },
   "deadReasons": {
-    "certificat invalide": 1,
-    "délai dépassé": 2,
-    "segment : HTTP 404": 2,
-    "HTTP 404": 1
+    "HTTP 404": 2,
+    "segment : HTTP 404": 1,
+    "réponse qui n'est pas un flux HLS": 1
   },
   "geoBlocked": [
     {
@@ -503,14 +502,6 @@
       "country": "FR",
       "group": "France",
       "url": "http://145.239.5.177/148/index.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Pasiones Latin America (1080p)",
-      "country": "US",
-      "group": "Latino",
-      "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1019,6 +1010,14 @@
       "code": 403
     },
     {
+      "name": "Esport3 (1080p)",
+      "country": "ES",
+      "group": "Sport",
+      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+      "reason": "segment refusé (HTTP 403)",
+      "code": 403
+    },
+    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1395,30 +1394,6 @@
       "code": 403
     },
     {
-      "name": "BATV (480p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-batv.cablecast.tv/live-5/live/live.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Access Sacramento Channel 17",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-access-sacramento.cablecast.tv/live-7/live/live.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "GCO.tv (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "MSTV (1080p)",
       "country": "US",
       "group": "USA",
@@ -1629,58 +1604,143 @@
   ],
   "pending": [
     {
-      "name": "Dream TV (480p)",
-      "country": "UG",
+      "name": "MCI Television (1080p)",
+      "country": "CO",
+      "group": "Movies",
+      "url": "https://video.ejeserver.com/live/mcitelevision.m3u8",
+      "reason": "certificat invalide"
+    },
+    {
+      "name": "Lazio Style Channel (720p)",
+      "country": "IT",
+      "group": "Sport",
+      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Jordan Songs (1080p)",
+      "country": "JO",
+      "group": "Music",
+      "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Sensacion Costa",
+      "country": "CL",
+      "group": "Music",
+      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Rai 5",
+      "country": "IT",
+      "group": "Italy",
+      "url": "http://team-tv.co:81/rai5/index.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "SFGovTV San Francisco The Government Channel (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_048/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "SFGovTV2 (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_050/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Isibo TV",
+      "country": "RW",
       "group": "Afrique",
-      "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "url": "https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Rai 4",
+      "country": "IT",
+      "group": "Italy",
+      "url": "http://team-tv.co:81/rai4/index.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "WVVH-CD 18.1 (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "BATV (480p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-batv.cablecast.tv/live-5/live/live.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Access Sacramento Channel 17",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-access-sacramento.cablecast.tv/live-7/live/live.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "GCO.tv (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Sophia TV Italy (720p)",
+      "country": "IT",
+      "group": "Italy",
+      "url": "https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8",
       "reason": "délai dépassé"
     }
   ],
   "dead": [
     {
-      "name": "Indywood TV (720p)",
-      "country": "IN",
-      "group": "Movies",
-      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8",
-      "reason": "certificat invalide"
-    },
-    {
-      "name": "Alpha Digital (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "BTV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Bukedde TV 2 (576p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://stream.hydeinnovations.com/bukedde2flussonic/index.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Digital Channel (480p)",
-      "country": "BJ",
-      "group": "Afrique",
-      "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Nigbati (720p)",
+      "name": "Rave TV (576p)",
       "country": "NG",
       "group": "Afrique",
-      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8",
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u8",
       "reason": "HTTP 404",
       "code": 404
+    },
+    {
+      "name": "Wazobia Max TV Port-Harcourt (720p)",
+      "country": "NG",
+      "group": "Afrique",
+      "url": "https://wazobia.live:8333/channel/wmaxph.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Reino Infantil",
+      "country": "MZ",
+      "group": "Afrique",
+      "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Lollywood HD TV",
+      "country": "CD",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
+      "reason": "réponse qui n'est pas un flux HLS",
+      "code": 200
     }
   ]
 }

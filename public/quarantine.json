@@ -67,7 +67,7 @@
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-11-12T14:20:37.280Z",
     "okRuns": 0,
-    "lastReason": "réponse qui n'est pas un flux HLS"
+    "lastReason": "HTTP 500"
   },
   {
     "channel": {
@@ -522,20 +522,6 @@
   },
   {
     "channel": {
-      "name": "YOUNIB Media TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-02T09:50:14.702Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
       "name": "Ebony TV by Lionsgate (1080p)",
       "country": "US",
       "group": "Movies",
@@ -629,7 +615,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-03T14:12:37.811Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -2281,48 +2267,6 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 0,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "Euronews Portuguese (720p)",
-      "country": "FR",
-      "group": "News",
-      "logo": "https://i.imgur.com/8t9mdg9.png",
-      "url": "https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "Euronews Spanish (720p)",
-      "country": "FR",
-      "group": "News",
-      "logo": "https://a.jsrdn.com/hls/22886/euronews-spa/extras/1080_logo.png",
-      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "Ici RDI (720p)",
-      "country": "CA",
-      "group": "News",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ICI_RDI_logo.svg/960px-ICI_RDI_logo.svg.png",
-      "url": "https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 1,
     "lastReason": "délai dépassé"
   },
@@ -2351,7 +2295,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "délai dépassé"
   },
   {
@@ -2370,90 +2314,6 @@
   },
   {
     "channel": {
-      "name": "Rai News 24 (1080p)",
-      "country": "IT",
-      "group": "News",
-      "logo": "https://i.imgur.com/n2u57y3.png",
-      "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "Reuters TV (1080p)",
-      "country": "US",
-      "group": "News",
-      "logo": "https://i.imgur.com/6eQ2nCJ.png",
-      "url": "https://amg00453-reuters-amg00453c1-samsung-gb-2113.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsunggb/playlist.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "Sky News Arabia (1080p)",
-      "country": "AE",
-      "group": "News",
-      "logo": "https://i.imgur.com/SvjU4h6.png",
-      "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "TRT Arabi (1080p)",
-      "country": "TR",
-      "group": "News",
-      "logo": "https://i.imgur.com/dEfI2M9.png",
-      "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "TRT Haber (720p)",
-      "country": "TR",
-      "group": "News",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png",
-      "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "TRT World",
-      "country": "TR",
-      "group": "News",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png",
-      "url": "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
       "name": "UN Web TV (540p)",
       "country": "US",
       "group": "News",
@@ -2468,20 +2328,6 @@
   },
   {
     "channel": {
-      "name": "WELT",
-      "country": "DE",
-      "group": "News",
-      "logo": "https://i.imgur.com/s4TZoxx.png",
-      "url": "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
       "name": "CBS Sports Golazo Network (720p)",
       "country": "US",
       "group": "Sport",
@@ -2492,7 +2338,7 @@
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -2757,7 +2603,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "délai dépassé"
   },
   {
@@ -2869,7 +2715,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -2883,7 +2729,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -2898,7 +2744,7 @@
     "reason": "certificat invalide",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "certificat invalide"
   },
   {
     "channel": {
@@ -2987,21 +2833,6 @@
   },
   {
     "channel": {
-      "name": "AT5",
-      "country": "NL",
-      "group": "Netherlands",
-      "logo": "",
-      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-11-30T14:11:48.787Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-04T20:07:28.299Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
       "name": "Laura Dave Media TV (720p)",
       "country": "CM",
       "group": "Afrique",
@@ -3067,7 +2898,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-05T05:23:42.722Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -3081,47 +2912,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-05T14:56:45.440Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "NHK World",
-      "country": "JP",
-      "group": "International",
-      "logo": "",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-05T14:56:45.440Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "SolTV (720p)",
-      "country": "GQ",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.solmediaeg.com/soltv/soltv.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-05T14:56:45.440Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Lixdof TV (720p)",
-      "country": "GH",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-04T09:24:44.400Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-05T14:56:45.440Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -3134,7 +2926,8 @@
     },
     "reason": "certificat invalide",
     "since": "2026-12-05T23:38:39.782Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "certificat invalide"
   },
   {
     "channel": {
@@ -3147,7 +2940,8 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-05T23:38:39.782Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -3160,7 +2954,8 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-05T23:38:39.782Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -3173,7 +2968,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-05T23:38:39.782Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -3186,7 +2981,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-05T23:38:39.782Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -3199,6 +2994,60 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-05T23:38:39.782Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "Rave TV (576p)",
+      "country": "NG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-06T04:59:33.645Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Wazobia Max TV Port-Harcourt (720p)",
+      "country": "NG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://wazobia.live:8333/channel/wmaxph.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-06T04:59:33.645Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Reino Infantil",
+      "country": "MZ",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-03T14:12:37.811Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-06T04:59:33.645Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Lollywood HD TV",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-05T05:23:42.722Z"
+    },
+    "reason": "réponse qui n'est pas un flux HLS",
+    "since": "2026-12-06T04:59:33.645Z",
     "okRuns": 0
   }
 ]
