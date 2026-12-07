@@ -394,21 +394,6 @@
   },
   {
     "channel": {
-      "name": "TeleHit (576p)",
-      "country": "MX",
-      "group": "Latino",
-      "logo": "https://i.imgur.com/NVxHxJn.png",
-      "url": "http://200.115.120.1:8000/play/ca048/index.m3u8",
-      "source": "iptv-org/api-2026-10-http-android",
-      "restoredAt": "2026-11-18T14:51:15.328Z"
-    },
-    "reason": "connexion refusée",
-    "since": "2026-11-29T04:46:45.081Z",
-    "okRuns": 1,
-    "lastReason": "connexion refusée"
-  },
-  {
-    "channel": {
       "name": "Kozoom TV (1080p)",
       "country": "FR",
       "group": "Sport",
@@ -728,7 +713,7 @@
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "domaine introuvable"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -937,7 +922,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-04T09:24:44.400Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -3125,7 +3110,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-06T14:55:53.748Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -3139,7 +3124,8 @@
     },
     "reason": "variante : HTTP 404",
     "since": "2026-12-06T23:46:13.252Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "variante : HTTP 404"
   },
   {
     "channel": {
@@ -3153,7 +3139,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-06T23:46:13.252Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -3167,7 +3154,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-06T23:46:13.252Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -3180,7 +3167,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-06T23:46:13.252Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -3194,7 +3181,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-06T23:46:13.252Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -3208,7 +3195,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-06T23:46:13.252Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -3222,7 +3209,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-06T23:46:13.252Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -3236,6 +3223,89 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-06T23:46:13.252Z",
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
+  },
+  {
+    "channel": {
+      "name": "Espoir Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
+      "source": "github.com/bermufine/rdcongo"
+    },
+    "reason": "CORS refusé pour l'appli Android",
+    "since": "2026-12-07T05:24:27.203Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "logo": "https://pbs.twimg.com/profile_images/2067373416173260801/9cUCY5wX_200x200.jpg",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "source": "free-tv-2026-10",
+      "restoredAt": "2026-11-27T01:19:56.864Z"
+    },
+    "reason": "HTTP 503",
+    "since": "2026-12-07T05:24:27.203Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Glorious Times TV (1080p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-07T05:24:27.203Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "FORT TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-04T20:07:28.299Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-07T05:24:27.203Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "HMTV (720p)",
+      "country": "NG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-05T23:38:39.782Z"
+    },
+    "reason": "réponse qui n'est pas un flux HLS",
+    "since": "2026-12-07T05:24:27.203Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "AT5",
+      "country": "NL",
+      "group": "Netherlands",
+      "logo": "",
+      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-06T04:59:33.645Z"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-07T05:24:27.203Z",
     "okRuns": 0
   }
 ]

@@ -1,20 +1,21 @@
 {
-  "generatedAt": "2026-12-06T23:46:13.252Z",
+  "generatedAt": "2026-12-07T05:24:27.203Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1149,
+    "checked": 1141,
     "ok": 934,
-    "geoBlocked": 201,
-    "pending": 6,
-    "dead": 8,
+    "geoBlocked": 202,
+    "pending": 0,
+    "dead": 6,
     "promotedBackups": 0,
-    "restored": 0,
-    "quarantined": 231
+    "restored": 1,
+    "quarantined": 236
   },
   "deadReasons": {
-    "variante : HTTP 404": 1,
-    "HTTP 404": 3,
-    "segment : HTTP 404": 3,
+    "CORS refusé pour l'appli Android": 1,
+    "HTTP 503": 1,
+    "HTTP 404": 2,
+    "réponse qui n'est pas un flux HLS": 1,
     "délai dépassé": 1
   },
   "geoBlocked": [
@@ -1011,6 +1012,14 @@
       "code": 403
     },
     {
+      "name": "Esport3 (1080p)",
+      "country": "ES",
+      "group": "Sport",
+      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+      "reason": "segment refusé (HTTP 403)",
+      "code": 403
+    },
+    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1168,14 +1177,6 @@
       "group": "Kids",
       "url": "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
       "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
     {
@@ -1619,6 +1620,14 @@
       "code": 403
     },
     {
+      "name": "Public Sénat",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Canal 3",
       "country": "BF",
       "group": "Afrique",
@@ -1627,27 +1636,15 @@
       "code": 403
     }
   ],
-  "pending": [
+  "pending": [],
+  "dead": [
     {
-      "name": "Carac 3 (1080p)",
-      "country": "CH",
-      "group": "France",
-      "url": "https://lfmhd.vedge.infomaniak.com/livecast/lfmhd/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "délai dépassé"
+      "name": "Espoir Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
+      "reason": "CORS refusé pour l'appli Android",
+      "code": 200
     },
     {
       "name": "America TeVe",
@@ -1658,82 +1655,34 @@
       "code": 503
     },
     {
-      "name": "ACN TV (1080p)",
-      "country": "CM",
+      "name": "Glorious Times TV (1080p)",
+      "country": "UG",
       "group": "Afrique",
-      "url": "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8",
-      "reason": "délai dépassé"
+      "url": "https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "FORT TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "HMTV (720p)",
+      "country": "NG",
+      "group": "Afrique",
+      "url": "https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8",
+      "reason": "réponse qui n'est pas un flux HLS",
+      "code": 204
     },
     {
       "name": "AT5",
       "country": "NL",
       "group": "Netherlands",
       "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "WATC-DT 57.1 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8",
-      "reason": "variante : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "CC-TV (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/charlotte/G0055_009/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Rai 2",
-      "country": "IT",
-      "group": "Italy",
-      "url": "http://team-tv.co:81/rai2/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "CAM 10 TV (720p)",
-      "country": "CM",
-      "group": "Afrique",
-      "url": "https://stream.it-innov.com/cam10tv/index.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "KTV (1080p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://stream.kingdommediaug.com/ktv/video.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "KRC TV",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "TJK TV (1080p)",
-      "country": "TR",
-      "group": "Sport",
-      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "NHK World",
-      "country": "JP",
-      "group": "International",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
       "reason": "délai dépassé"
     }
   ]
