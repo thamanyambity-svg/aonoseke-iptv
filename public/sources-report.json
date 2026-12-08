@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-07T17:57:50.320Z",
+  "generatedAt": "2026-12-08T05:58:19.014Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1136,
-    "ok": 965,
-    "geoBlocked": 152,
-    "pending": 9,
-    "dead": 16,
+    "checked": 1126,
+    "ok": 1126,
+    "geoBlocked": 151,
+    "pending": 2,
+    "dead": 10,
     "promotedBackups": 0,
-    "restored": 6,
-    "quarantined": 246
+    "restored": 163,
+    "quarantined": 93
   },
   "deadReasons": {
-    "HTTP 404": 2,
-    "réponse qui n'est pas un flux HLS": 14
+    "délai dépassé": 1,
+    "HTTP 502": 8,
+    "HTTP 404": 1
   },
   "geoBlocked": [
     {
@@ -961,14 +962,6 @@
       "code": 403
     },
     {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1235,6 +1228,22 @@
   ],
   "pending": [
     {
+      "name": "A Haber (1080p)",
+      "country": "TR",
+      "group": "News",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Akili Kids!",
+      "country": "KE",
+      "group": "Afrique",
+      "url": "https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8",
+      "reason": "délai dépassé"
+    }
+  ],
+  "dead": [
+    {
       "name": "BATV (480p)",
       "country": "US",
       "group": "USA",
@@ -1304,136 +1313,14 @@
       "url": "https://reflect-broadcast-psdschools.cablecast.tv/live-6/live/live.m3u8",
       "reason": "HTTP 502",
       "code": 502
-    }
-  ],
-  "dead": [
+    },
     {
-      "name": "Mix Hollywood (1080p)",
-      "country": "EG",
+      "name": "Chandel TV (720p)",
+      "country": "TG",
       "group": "Afrique",
-      "url": "https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8",
+      "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
       "reason": "HTTP 404",
       "code": 404
-    },
-    {
-      "name": "Tarang Music (720p)",
-      "country": "IN",
-      "group": "Music",
-      "url": "https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "AuroraTV (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "City of Fairfield Channel 26 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-fairfield-ca.cablecast.tv/live-8/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "City of Loveland TV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "CreaTV Channel 15 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "CreaTV Channel 27 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-creatv.cablecast.tv/live-19/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "CreaTV Channel 28 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-creatv.cablecast.tv/live-14/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "CreaTV Channel 30 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-creatv.cablecast.tv/live-16/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "HKTV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "KCAT (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "KFON TV (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-watchkfon-fontana.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "TBCN (480p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "VSCTV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "SF Commons 29 (480p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "SF Commons 76 (480p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
     }
   ]
 }
