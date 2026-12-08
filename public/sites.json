@@ -8,9 +8,9 @@
     "url": "https://pluto.tv",
     "logo": "https://www.google.com/s2/favicons?domain=pluto.tv&sz=64",
     "description": "250+ chaînes gratuites financées par la pub",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "tubi",
@@ -21,9 +21,9 @@
     "url": "https://tubitv.com",
     "logo": "https://www.google.com/s2/favicons?domain=tubitv.com&sz=64",
     "description": "50 000+ films et séries gratuits (Fox)",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "plex",
@@ -34,9 +34,9 @@
     "url": "https://watch.plex.tv",
     "logo": "https://www.google.com/s2/favicons?domain=plex.tv&sz=64",
     "description": "Films, séries et chaînes live gratuits",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "samsung-tv-plus",
@@ -47,9 +47,9 @@
     "url": "https://www.samsungtvplus.com",
     "logo": "https://www.google.com/s2/favicons?domain=samsungtvplus.com&sz=64",
     "description": "Chaînes FAST de Samsung, sans abonnement",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "rakuten-tv",
@@ -60,9 +60,9 @@
     "url": "https://rakuten.tv",
     "logo": "https://www.google.com/s2/favicons?domain=rakuten.tv&sz=64",
     "description": "Chaînes gratuites + location de films",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "molotov",
@@ -73,9 +73,9 @@
     "url": "https://www.molotov.tv",
     "logo": "https://www.google.com/s2/favicons?domain=molotov.tv&sz=64",
     "description": "TV française en direct + replay",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "france-tv",
@@ -86,9 +86,9 @@
     "url": "https://www.france.tv",
     "logo": "https://www.google.com/s2/favicons?domain=france.tv&sz=64",
     "description": "France 2, 3, 4, 5 — direct & replay gratuits",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "arte",
@@ -99,9 +99,9 @@
     "url": "https://www.arte.tv",
     "logo": "https://www.google.com/s2/favicons?domain=arte.tv&sz=64",
     "description": "Docs, cinéma, culture — franco-allemand",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "6play",
@@ -112,9 +112,9 @@
     "url": "https://www.6play.fr",
     "logo": "https://www.google.com/s2/favicons?domain=6play.fr&sz=64",
     "description": "M6, W9, 6ter — direct & replay",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "tf1plus",
@@ -125,9 +125,9 @@
     "url": "https://www.tf1.fr",
     "logo": "https://www.google.com/s2/favicons?domain=tf1.fr&sz=64",
     "description": "TF1, TMC, TFX — streaming gratuit",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "crackle",
@@ -140,7 +140,7 @@
     "description": "Films et séries gratuits (Chicken Soup)",
     "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "roku-channel",
@@ -151,9 +151,9 @@
     "url": "https://therokuchannel.roku.com",
     "logo": "https://www.google.com/s2/favicons?domain=roku.com&sz=64",
     "description": "Chaînes live + VOD gratuits",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "distrotv",
@@ -164,9 +164,9 @@
     "url": "https://www.distro.tv",
     "logo": "https://www.google.com/s2/favicons?domain=distro.tv&sz=64",
     "description": "250+ chaînes live internationales",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "iptv-org",
@@ -177,9 +177,9 @@
     "url": "https://iptv-org.github.io/",
     "logo": "https://www.google.com/s2/favicons?domain=github.io&sz=64",
     "description": "Index open-source de chaînes publiques",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "1flex",
@@ -190,9 +190,9 @@
     "url": "https://www.1flex.org/",
     "logo": "https://www.google.com/s2/favicons?domain=1flex.org&sz=64",
     "description": "Annuaire de services IPTV — ajoutez votre playlist pour être consultable.",
-    "status": "online",
+    "status": "offline",
     "legal": false,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "kanopy",
@@ -203,9 +203,9 @@
     "url": "https://www.kanopy.com",
     "logo": "https://www.google.com/s2/favicons?domain=kanopy.com&sz=64",
     "description": "Cinéma & docs via bibliothèques publiques",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "youtube",
@@ -216,9 +216,9 @@
     "url": "https://www.youtube.com",
     "logo": "https://www.google.com/s2/favicons?domain=youtube.com&sz=64",
     "description": "Films gratuits, chaînes, lives",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "crunchyroll",
@@ -228,9 +228,9 @@
     "country": "US",
     "url": "https://www.crunchyroll.com",
     "description": "Anime en streaming (offre gratuite avec pub)",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "adn",
@@ -240,9 +240,9 @@
     "country": "FR",
     "url": "https://animationdigitalnetwork.com",
     "description": "Animation Digital Network — anime VOSTFR/VF",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "retrocrush",
@@ -252,9 +252,9 @@
     "country": "US",
     "url": "https://www.retrocrush.tv",
     "description": "Anime classique gratuit",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "viki",
@@ -264,9 +264,9 @@
     "country": "US",
     "url": "https://www.viki.com",
     "description": "Dramas asiatiques (offre gratuite avec pub)",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "kocowa",
@@ -276,9 +276,9 @@
     "country": "US",
     "url": "https://www.kocowa.com",
     "description": "Dramas et variétés coréens",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   },
   {
     "id": "tubi-anime",
@@ -288,8 +288,8 @@
     "country": "US",
     "url": "https://tubitv.com/category/anime",
     "description": "Section anime gratuite de Tubi",
-    "status": "online",
+    "status": "offline",
     "legal": true,
-    "verifiedAt": "2026-12-08T05:58:19.014Z"
+    "verifiedAt": "2026-12-08T17:44:29.069Z"
   }
 ]
