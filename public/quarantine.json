@@ -545,7 +545,7 @@
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-03T14:12:37.811Z",
     "okRuns": 0,
-    "lastReason": "réponse qui n'est pas un flux HLS"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1375,7 +1375,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-08T17:44:29.069Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1432,7 +1433,8 @@
     },
     "reason": "domaine introuvable",
     "since": "2026-12-09T03:05:39.470Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1445,7 +1447,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-09T03:05:39.470Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1458,7 +1461,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-09T03:05:39.470Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1471,7 +1474,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-09T03:05:39.470Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1485,7 +1489,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-09T03:05:39.470Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1499,7 +1504,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-09T03:05:39.470Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1513,7 +1519,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-09T03:05:39.470Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1527,7 +1534,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-09T03:05:39.470Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1541,7 +1549,8 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-09T03:05:39.470Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1555,6 +1564,21 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-09T03:05:39.470Z",
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
+  },
+  {
+    "channel": {
+      "name": "La Une",
+      "country": "BE",
+      "group": "Belgium",
+      "logo": "",
+      "url": "http://41.205.93.154/LA-UNE/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-11-30T14:13:33.911Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-09T19:44:52.692Z",
     "okRuns": 0
   }
 ]

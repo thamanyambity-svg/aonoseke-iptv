@@ -1,21 +1,18 @@
 {
-  "generatedAt": "2026-12-09T03:05:39.470Z",
+  "generatedAt": "2026-12-09T19:44:52.692Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1273,
+    "checked": 1263,
     "ok": 1071,
-    "geoBlocked": 183,
-    "pending": 9,
-    "dead": 10,
+    "geoBlocked": 184,
+    "pending": 7,
+    "dead": 1,
     "promotedBackups": 0,
     "restored": 0,
-    "quarantined": 109
+    "quarantined": 110
   },
   "deadReasons": {
-    "domaine introuvable": 1,
-    "HTTP 404": 7,
-    "délai dépassé": 1,
-    "réponse qui n'est pas un flux HLS": 1
+    "segment : HTTP 404": 1
   },
   "geoBlocked": [
     {
@@ -747,14 +744,6 @@
       "code": 403
     },
     {
-      "name": "ARTN TV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://streamer1.connectto.com/ARTN_mobile/index.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "BIG Civic Channel",
       "country": "US",
       "group": "USA",
@@ -1475,157 +1464,89 @@
       "code": 403
     },
     {
+      "name": "CNA (360p)",
+      "country": "DZ",
+      "group": "Afrique",
+      "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "France 4 (1080p)",
       "country": "FR",
       "group": "France",
       "url": "https://sv1.data-stream.top/8c0a287e56a6e1843143904778be3775b4d3edd4fba4ffcc3f72638c7a71d4d4/hls/francetv4.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
+    },
+    {
+      "name": "ILTV (720p)",
+      "country": "FR",
+      "group": "France",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
     }
   ],
   "pending": [
     {
-      "name": "Jordan Sport (1080p)",
-      "country": "JO",
-      "group": "Sport",
-      "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Dream TV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Puissance TV",
-      "country": "FR",
-      "group": "France",
-      "url": "https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Faith Africa (1080p)",
-      "country": "ZA",
-      "group": "Afrique",
-      "url": "https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "DBM TV (1080p)",
-      "country": "FR",
-      "group": "France",
-      "url": "https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "WildEarth (1080p)",
-      "country": "ZA",
-      "group": "Afrique",
-      "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Alpha Digital (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "BTV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "America TeVe",
+      "name": "ARTN TV (1080p)",
       "country": "US",
       "group": "USA",
-      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "url": "https://streamer1.connectto.com/ARTN_mobile/index.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Dong Nai TV 2 (720p)",
+      "country": "VN",
+      "group": "Sport",
+      "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Horoshee Kino (720p)",
+      "country": "RU",
+      "group": "Movies",
+      "url": "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Lazio Style Channel (720p)",
+      "country": "IT",
+      "group": "Sport",
+      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
+      "reason": "connexion refusée"
+    },
+    {
+      "name": "Inooro TV",
+      "country": "KE",
+      "group": "Afrique",
+      "url": "https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8",
+      "reason": "certificat invalide"
+    },
+    {
+      "name": "Sportitalia Solocalcio (1080p)",
+      "country": "IT",
+      "group": "Sport",
+      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
+      "reason": "connexion refusée"
+    },
+    {
+      "name": "AT5",
+      "country": "NL",
+      "group": "Netherlands",
+      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
       "reason": "délai dépassé"
     }
   ],
   "dead": [
     {
-      "name": "Tastemade en Espanol (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://tastemadees16us-xumo.amagi.tv/playlist.m3u8",
-      "reason": "domaine introuvable"
-    },
-    {
-      "name": "Balafon TV",
-      "country": "CM",
-      "group": "Afrique",
-      "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
-      "reason": "HTTP 404",
+      "name": "La Une",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "http://41.205.93.154/LA-UNE/index.m3u8",
+      "reason": "segment : HTTP 404",
       "code": 404
-    },
-    {
-      "name": "Isango TV (480p)",
-      "country": "RW",
-      "group": "Afrique",
-      "url": "http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "SenJeunes TV (480p)",
-      "country": "SN",
-      "group": "Afrique",
-      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "MERU TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Afrik Info TV",
-      "country": "GN",
-      "group": "Afrique",
-      "url": "https://kali.vdopanel.com:3119/hybrid/play.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "KRC TV",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Dodoma TV (360p)",
-      "country": "TZ",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "NHK World",
-      "country": "JP",
-      "group": "International",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Espoir Tv",
-      "country": "CD",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
     }
   ]
 }
