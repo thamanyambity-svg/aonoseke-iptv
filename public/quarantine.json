@@ -1330,7 +1330,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-08T17:44:29.069Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1344,7 +1345,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-08T17:44:29.069Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1358,7 +1360,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-08T17:44:29.069Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1372,7 +1375,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-08T17:44:29.069Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1385,7 +1388,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-08T17:44:29.069Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1399,7 +1403,8 @@
     },
     "reason": "HTTP 421",
     "since": "2026-12-08T17:44:29.069Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1413,6 +1418,143 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-08T17:44:29.069Z",
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
+  },
+  {
+    "channel": {
+      "name": "Tastemade en Espanol (1080p)",
+      "country": "US",
+      "group": "USA",
+      "logo": "https://i.imgur.com/8s6aRwv.png",
+      "url": "https://tastemadees16us-xumo.amagi.tv/playlist.m3u8",
+      "source": "iptv-org/api-2026-10"
+    },
+    "reason": "domaine introuvable",
+    "since": "2026-12-09T03:05:39.470Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Balafon TV",
+      "country": "CM",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-09T03:05:39.470Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Isango TV (480p)",
+      "country": "RW",
+      "group": "Afrique",
+      "logo": "",
+      "url": "http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-09T03:05:39.470Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "SenJeunes TV (480p)",
+      "country": "SN",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-09T03:05:39.470Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "MERU TV (720p)",
+      "country": "KE",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-02T09:50:14.702Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-09T03:05:39.470Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Afrik Info TV",
+      "country": "GN",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://kali.vdopanel.com:3119/hybrid/play.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-04T09:24:44.400Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-09T03:05:39.470Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "KRC TV",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-07T17:57:50.320Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-09T03:05:39.470Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Dodoma TV (360p)",
+      "country": "TZ",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-08T05:58:19.014Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-09T03:05:39.470Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "NHK World",
+      "country": "JP",
+      "group": "International",
+      "logo": "",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-08T05:58:19.014Z"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-09T03:05:39.470Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Espoir Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
+      "source": "github.com/bermufine/rdcongo",
+      "restoredAt": "2026-12-08T17:44:29.069Z"
+    },
+    "reason": "réponse qui n'est pas un flux HLS",
+    "since": "2026-12-09T03:05:39.470Z",
     "okRuns": 0
   }
 ]

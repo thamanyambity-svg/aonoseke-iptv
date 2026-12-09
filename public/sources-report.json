@@ -1,20 +1,21 @@
 {
-  "generatedAt": "2026-12-08T17:44:29.069Z",
+  "generatedAt": "2026-12-09T03:05:39.470Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1279,
-    "ok": 1082,
-    "geoBlocked": 185,
-    "pending": 6,
-    "dead": 7,
+    "checked": 1273,
+    "ok": 1071,
+    "geoBlocked": 183,
+    "pending": 9,
+    "dead": 10,
     "promotedBackups": 0,
-    "restored": 1,
-    "quarantined": 99
+    "restored": 0,
+    "quarantined": 109
   },
   "deadReasons": {
-    "HTTP 404": 4,
-    "segment : HTTP 404": 2,
-    "HTTP 421": 1
+    "domaine introuvable": 1,
+    "HTTP 404": 7,
+    "délai dépassé": 1,
+    "réponse qui n'est pas un flux HLS": 1
   },
   "geoBlocked": [
     {
@@ -1202,26 +1203,10 @@
       "code": 403
     },
     {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "segment refusé (HTTP 403)",
-      "code": 403
-    },
-    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
       "url": "https://d3b2epqdk0p7vd.cloudfront.net/out/v1/8a448b5e16384af4a3c8146a7b049c32/index.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "VM Latino (720p)",
-      "country": "CR",
-      "group": "Music",
-      "url": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1500,6 +1485,71 @@
   ],
   "pending": [
     {
+      "name": "Jordan Sport (1080p)",
+      "country": "JO",
+      "group": "Sport",
+      "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Dream TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Puissance TV",
+      "country": "FR",
+      "group": "France",
+      "url": "https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Faith Africa (1080p)",
+      "country": "ZA",
+      "group": "Afrique",
+      "url": "https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithAfrica.smil/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "DBM TV (1080p)",
+      "country": "FR",
+      "group": "France",
+      "url": "https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "WildEarth (1080p)",
+      "country": "ZA",
+      "group": "Afrique",
+      "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Alpha Digital (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "BTV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "délai dépassé"
+    }
+  ],
+  "dead": [
+    {
       "name": "Tastemade en Espanol (1080p)",
       "country": "US",
       "group": "USA",
@@ -1507,26 +1557,60 @@
       "reason": "domaine introuvable"
     },
     {
-      "name": "O'zbekiston Tarixi (1080p)",
-      "country": "UZ",
-      "group": "Documentary",
-      "url": "https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8",
-      "reason": "délai dépassé"
+      "name": "Balafon TV",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
-      "name": "Sportivnyy (1080p)",
-      "country": "RU",
-      "group": "Sport",
-      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
+      "name": "Isango TV (480p)",
+      "country": "RW",
+      "group": "Afrique",
+      "url": "http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "SenJeunes TV (480p)",
+      "country": "SN",
+      "group": "Afrique",
+      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "MERU TV (720p)",
+      "country": "KE",
+      "group": "Afrique",
+      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
       "name": "Afrik Info TV",
       "country": "GN",
       "group": "Afrique",
       "url": "https://kali.vdopanel.com:3119/hybrid/play.m3u8",
-      "reason": "délai dépassé"
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "KRC TV",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Dodoma TV (360p)",
+      "country": "TZ",
+      "group": "Afrique",
+      "url": "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
       "name": "NHK World",
@@ -1536,69 +1620,12 @@
       "reason": "délai dépassé"
     },
     {
-      "name": "AT5",
-      "country": "NL",
-      "group": "Netherlands",
-      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "PCTV 28 (480p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/pinole/G0032_002/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "SFGovTV San Francisco The Government Channel (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_048/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "SFGovTV2 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_050/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "La Deux",
-      "country": "BE",
-      "group": "Belgium",
-      "url": "http://41.205.93.154/TIPIK/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Benin TV Junior (720p)",
-      "country": "BJ",
+      "name": "Espoir Tv",
+      "country": "CD",
       "group": "Afrique",
-      "url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "West Hollywood WeHoTV (West Hollywood CA) (360p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://cdn3.wowza.com/5/M0lyamVmM2JWcjhQ/weho/G0161_004/playlist.m3u8",
-      "reason": "HTTP 421",
-      "code": 421
-    },
-    {
-      "name": "ERi-TV 1 (576p)",
-      "country": "ER",
-      "group": "Afrique",
-      "url": "https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
+      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
+      "reason": "réponse qui n'est pas un flux HLS",
+      "code": 200
     }
   ]
 }
