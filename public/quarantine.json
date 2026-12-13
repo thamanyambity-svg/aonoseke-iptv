@@ -334,7 +334,7 @@
     "reason": "variante : HTTP 404",
     "since": "2026-11-30T14:11:48.787Z",
     "okRuns": 0,
-    "lastReason": "HTTP 503"
+    "lastReason": "variante : HTTP 404"
   },
   {
     "channel": {
@@ -474,7 +474,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-03T14:12:37.811Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -616,7 +616,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 503"
   },
   {
     "channel": {
@@ -673,7 +673,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-06T23:46:13.252Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -702,22 +702,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-08T05:58:19.014Z",
-    "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Benin TV Junior (720p)",
-      "country": "BJ",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-08T17:44:29.069Z",
     "okRuns": 1,
-    "lastReason": "flux terminé (ENDLIST)"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -750,20 +736,6 @@
   },
   {
     "channel": {
-      "name": "SenJeunes TV (480p)",
-      "country": "SN",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-09T03:05:39.470Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
       "name": "MERU TV (720p)",
       "country": "KE",
       "group": "Afrique",
@@ -789,23 +761,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-09T03:05:39.470Z",
-    "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Espoir Tv",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
-      "source": "github.com/bermufine/rdcongo",
-      "restoredAt": "2026-12-08T17:44:29.069Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-09T03:05:39.470Z",
     "okRuns": 1,
-    "lastReason": "CORS refusé pour l'appli Android"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -834,22 +791,8 @@
     },
     "reason": "connexion refusée",
     "since": "2026-12-10T12:14:28.236Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "connexion refusée"
-  },
-  {
-    "channel": {
-      "name": "Mahaasin TV",
-      "country": "TZ",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-10T12:14:28.236Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -896,59 +839,6 @@
   },
   {
     "channel": {
-      "name": "Afrobeat Tv",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
-      "source": "github.com/bermufine/rdcongo",
-      "restoredAt": "2026-11-28T23:09:06.052Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-12T04:51:24.851Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "RTB 3",
-      "country": "BF",
-      "group": "Afrique",
-      "logo": "https://i.imgur.com/OFZm8ic.png",
-      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-12T04:51:24.851Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "TV5Monde Info (1080p)",
-      "country": "FR",
-      "group": "France",
-      "logo": "https://i.imgur.com/AJx5Fy2.png",
-      "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8",
-      "source": "iptv-org/api-2026-10"
-    },
-    "reason": "pas d'autorisation CORS (illisible dans le navigateur et l'appli)",
-    "since": "2026-12-12T04:51:24.851Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "CBC Toronto",
-      "country": "CA",
-      "group": "France",
-      "logo": "https://i.imgur.com/H5yEbxf.png",
-      "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8",
-      "source": "free-tv-2026-10"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-12T04:51:24.851Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "Totalmusic 80s (720p)",
       "country": "GB",
       "group": "Music",
@@ -958,7 +848,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-12T04:51:24.851Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -976,60 +867,6 @@
   },
   {
     "channel": {
-      "name": "CBC",
-      "country": "CA",
-      "group": "Canada",
-      "logo": "",
-      "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-12T04:51:24.851Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Tayari West TV (1080p)",
-      "country": "UG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.hydeinnovations.com/tarari-west/index.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-12T04:51:24.851Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Digital Channel (480p)",
-      "country": "BJ",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-08T05:58:19.014Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-12T04:51:24.851Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "AT5",
-      "country": "NL",
-      "group": "Netherlands",
-      "logo": "",
-      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-08T05:58:19.014Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-12T04:51:24.851Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "City TV Carlsbad (720p)",
       "country": "US",
       "group": "USA",
@@ -1039,7 +876,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1052,7 +890,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1065,7 +904,7 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1078,7 +917,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -1092,7 +932,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1105,7 +945,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1118,7 +958,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1132,7 +973,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -1146,7 +988,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1160,6 +1002,62 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-12T21:20:04.365Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "Rai 4",
+      "country": "IT",
+      "group": "Italy",
+      "logo": "",
+      "url": "http://team-tv.co:81/rai4/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-11-27T01:19:56.864Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-13T10:57:20.814Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Esaie 45 Tele",
+      "country": "CG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-12T21:20:04.365Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-13T10:57:20.814Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "FORT TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-12T21:20:04.365Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-13T10:57:20.814Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-12T21:20:04.365Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-13T10:57:20.814Z",
     "okRuns": 0
   }
 ]
