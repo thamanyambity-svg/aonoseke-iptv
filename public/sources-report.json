@@ -1,23 +1,20 @@
 {
-  "generatedAt": "2026-12-14T23:59:06.855Z",
+  "generatedAt": "2026-12-15T18:51:36.790Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1291,
-    "ok": 1057,
-    "geoBlocked": 209,
-    "pending": 17,
+    "checked": 1283,
+    "ok": 1065,
+    "geoBlocked": 211,
+    "pending": 3,
     "dead": 12,
     "promotedBackups": 0,
-    "restored": 4,
-    "quarantined": 82
+    "restored": 8,
+    "quarantined": 86
   },
   "deadReasons": {
-    "CORS refusé pour le site web": 1,
-    "délai dépassé": 2,
-    "HTTP 404": 4,
-    "segment : HTTP 404": 1,
-    "réponse qui n'est pas un flux HLS": 3,
-    "flux terminé (ENDLIST)": 1
+    "HTTP 404": 9,
+    "flux terminé (ENDLIST)": 1,
+    "segment : HTTP 404": 2
   },
   "geoBlocked": [
     {
@@ -489,6 +486,14 @@
       "country": "FR",
       "group": "France",
       "url": "http://145.239.5.177/148/index.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Pasiones Latin America (1080p)",
+      "country": "US",
+      "group": "Latino",
+      "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1237,6 +1242,22 @@
       "code": 403
     },
     {
+      "name": "Jiangxi Children's Channel",
+      "country": "CN",
+      "group": "Kids",
+      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Jiangxi Movie Channel",
+      "country": "CN",
+      "group": "Movies",
+      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Kral Pop TV (720p)",
       "country": "TR",
       "group": "Music",
@@ -1337,14 +1358,6 @@
       "country": "FR",
       "group": "France",
       "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/lcp-public-senat.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "L'Équipe",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/la-chaine-l-equipe-en-direct-dm.m3u8",
       "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1695,222 +1708,123 @@
   ],
   "pending": [
     {
-      "name": "CVTV Channel 194 (1080p)",
+      "name": "30A Luxe Life Discovered (720p)",
       "country": "US",
       "group": "USA",
-      "url": "https://livestream.telvue.com/cvtv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "reason": "erreur réseau (UND_ERR_SOCKET)"
+      "url": "https://30a-tv.com/feeds/vidaa/luxelife.m3u8",
+      "reason": "délai dépassé"
     },
     {
-      "name": "Dong Nai TV 2 (720p)",
-      "country": "VN",
+      "name": "ToonGoggles (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8",
+      "reason": "domaine introuvable"
+    },
+    {
+      "name": "T Sports 7",
+      "country": "TH",
       "group": "Sport",
-      "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Epic Crimes (1080p)",
-      "country": "IN",
-      "group": "Documentary",
-      "url": "https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Golf Channel",
-      "country": "CZ",
-      "group": "Sport",
-      "url": "https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Hard Knocks (1080p)",
-      "country": "CA",
-      "group": "Sport",
-      "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Aqlvoy",
-      "country": "UZ",
-      "group": "Kids",
-      "url": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "DanceTV Deep House District (1080p)",
-      "country": "EE",
-      "group": "Music",
-      "url": "https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Hitradio O3 (720p)",
-      "country": "AT",
-      "group": "Music",
-      "url": "https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/master.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Jiangxi Children's Channel",
-      "country": "CN",
-      "group": "Kids",
-      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Jiangxi Movie Channel",
-      "country": "CN",
-      "group": "Movies",
-      "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "V gostyakh u skazki (1080p)",
-      "country": "RU",
-      "group": "Kids",
-      "url": "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Zoom (720p)",
-      "country": "IN",
-      "group": "Music",
-      "url": "https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Télé MB",
-      "country": "BE",
-      "group": "Belgium",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Sensacion Costa",
-      "country": "CL",
-      "group": "Music",
-      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
-      "reason": "HTTP 500",
-      "code": 500
-    },
-    {
-      "name": "LN24SA (1080p)",
-      "country": "ZA",
-      "group": "Afrique",
-      "url": "https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8",
-      "reason": "variante : HTTP 503",
-      "code": 503
-    },
-    {
-      "name": "LoveworldSAT (1080p)",
-      "country": "NG",
-      "group": "Afrique",
-      "url": "https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/index.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
-    },
-    {
-      "name": "DBM TV (1080p)",
-      "country": "FR",
-      "group": "France",
-      "url": "https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8",
+      "url": "https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8",
       "reason": "délai dépassé"
     }
   ],
   "dead": [
     {
-      "name": "The Price Is Right: The Barker Era (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://amg00145-buzzr-bigballs-tpir-8min-rokuus-otcre.amagi.tv/playlist/amg00145-buzzr-bigballs-tpir-8min-rokuus/playlist.m3u8",
-      "reason": "CORS refusé pour le site web",
+      "name": "DI.TV 80 (720p)",
+      "country": "IT",
+      "group": "Italy",
+      "url": "https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Sangeet Bangla (720p)",
+      "country": "IN",
+      "group": "Music",
+      "url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8",
+      "reason": "flux terminé (ENDLIST)",
       "code": 200
     },
     {
-      "name": "365 days TV (576p)",
-      "country": "RU",
-      "group": "Documentary",
-      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "BOKTV (720p)",
-      "country": "ZA",
-      "group": "Afrique",
-      "url": "https://livestream2.bokradio.co.za/hls/Bok5c.m3u8",
+      "name": "L'Équipe",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/la-chaine-l-equipe-en-direct-dm.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Seneweb TV",
-      "country": "SN",
-      "group": "Afrique",
-      "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
+      "name": "NTV",
+      "country": "CA",
+      "group": "Canada",
+      "url": "https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Window TV (720p)",
+      "name": "Impact Network (720p)",
       "country": "US",
       "group": "USA",
-      "url": "https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8",
+      "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Isibo TV",
+      "country": "RW",
+      "group": "Afrique",
+      "url": "https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "My TV Channel (720p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "PLEX TV (720p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "DRTV International",
+      "country": "CG",
+      "group": "Afrique",
+      "url": "https://vps122407.serveur-vps.net/hls/drtv.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Lollywood HD TV",
-      "country": "CD",
+      "name": "SenJeunes TV (480p)",
+      "country": "SN",
       "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "HMTV (720p)",
-      "country": "NG",
-      "group": "Afrique",
-      "url": "https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 204
-    },
-    {
-      "name": "NHK World",
-      "country": "JP",
-      "group": "International",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Savane TV",
-      "country": "BF",
-      "group": "Afrique",
-      "url": "https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8",
+      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Champion TV",
-      "country": "CI",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "Dodoma TV (360p)",
-      "country": "TZ",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8",
+      "name": "Rai 4",
+      "country": "IT",
+      "group": "Italy",
+      "url": "http://team-tv.co:81/rai4/index.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Talent TV (480p)",
-      "country": "LK",
-      "group": "Sport",
-      "url": "https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8",
-      "reason": "flux terminé (ENDLIST)",
-      "code": 200
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
     }
   ]
 }
