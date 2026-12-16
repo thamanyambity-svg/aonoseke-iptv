@@ -592,21 +592,6 @@
   },
   {
     "channel": {
-      "name": "Reino Infantil",
-      "country": "MZ",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-03T14:12:37.811Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-06T04:59:33.645Z",
-    "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
       "name": "MCI Television (1080p)",
       "country": "CO",
       "group": "Movies",
@@ -645,7 +630,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-08T05:58:19.014Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "HTTP 404"
   },
   {
@@ -704,8 +689,8 @@
     },
     "reason": "connexion refusée",
     "since": "2026-12-10T12:14:28.236Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
+    "okRuns": 0,
+    "lastReason": "connexion refusée"
   },
   {
     "channel": {
@@ -719,7 +704,7 @@
     },
     "reason": "connexion refusée",
     "since": "2026-12-10T12:14:28.236Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "connexion refusée"
   },
   {
@@ -752,20 +737,6 @@
   },
   {
     "channel": {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-12T04:51:24.851Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
       "name": "K100 (1080p)",
       "country": "IS",
       "group": "Music",
@@ -780,55 +751,12 @@
   },
   {
     "channel": {
-      "name": "White Plains Community Media (360p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/XGQfBbW.png",
-      "url": "https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-us"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
       "name": "TRT Diyanet Cocuk (720p)",
       "country": "TR",
       "group": "Kids",
       "logo": "https://i.imgur.com/8PmXz9t.png",
       "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
       "source": "iptv-org/api-2026-10-thematique-monde"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 0,
-    "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Sahara 24 (1080p)",
-      "country": "MR",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://live.saharamedias.net:3317/live/shara24live.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-12T21:20:04.365Z",
-    "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Laura Dave Media TV (720p)",
-      "country": "CM",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-08T05:58:19.014Z"
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-12T21:20:04.365Z",
@@ -852,21 +780,6 @@
   },
   {
     "channel": {
-      "name": "Dream Channel (1080p)",
-      "country": "CM",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-05T23:38:39.782Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-14T02:58:37.312Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
       "name": "AT5",
       "country": "NL",
       "group": "Netherlands",
@@ -877,88 +790,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-14T02:58:37.312Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "The Price Is Right: The Barker Era (1080p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/LuE8Wl4.png",
-      "url": "https://amg00145-buzzr-bigballs-tpir-8min-rokuus-otcre.amagi.tv/playlist/amg00145-buzzr-bigballs-tpir-8min-rokuus/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-us"
-    },
-    "reason": "CORS refusé pour le site web",
-    "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "365 days TV (576p)",
-      "country": "RU",
-      "group": "Documentary",
-      "logo": "https://i.imgur.com/NfnAiTR.png",
-      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
-      "source": "iptv-org/api-2026-10-thematique"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "BOKTV (720p)",
-      "country": "ZA",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://livestream2.bokradio.co.za/hls/Bok5c.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Seneweb TV",
-      "country": "SN",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Window TV (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://whiplash.cc/assets/img/channels/windowtv.png",
-      "url": "https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8",
-      "source": "iptv-org/us",
-      "restoredAt": "2026-12-08T05:58:19.014Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Lollywood HD TV",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -972,35 +805,8 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "NHK World",
-      "country": "JP",
-      "group": "International",
-      "logo": "",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Savane TV",
-      "country": "BF",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -1029,21 +835,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Talent TV (480p)",
-      "country": "LK",
-      "group": "Sport",
-      "logo": "https://talenttv.lk/logo-footer.png",
-      "url": "https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-14T02:58:37.312Z"
-    },
-    "reason": "flux terminé (ENDLIST)",
-    "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1056,7 +849,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1069,7 +863,7 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1082,7 +876,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1095,7 +890,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1109,7 +904,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1123,7 +919,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1136,7 +932,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1149,7 +945,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1163,7 +959,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1177,7 +974,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1191,7 +988,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1205,6 +1002,89 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "ToonGoggles (720p)",
+      "country": "US",
+      "group": "USA",
+      "logo": "https://i.imgur.com/JMnxswq.png",
+      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8",
+      "source": "iptv-org/api-2026-10-us"
+    },
+    "reason": "domaine introuvable",
+    "since": "2026-12-16T10:40:11.730Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Public Sénat",
+      "country": "FR",
+      "group": "France",
+      "logo": "",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
+      "source": "github.com/Paradise-91/ParaTV",
+      "restoredAt": "2026-12-04T09:24:44.400Z"
+    },
+    "reason": "variante : HTTP 404",
+    "since": "2026-12-16T10:40:11.730Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Afroculture TV",
+      "country": "CI",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-12T21:20:04.365Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-16T10:40:11.730Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "La Deux",
+      "country": "BE",
+      "group": "Belgium",
+      "logo": "",
+      "url": "http://41.205.93.154/TIPIK/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-14T02:58:37.312Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-16T10:40:11.730Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "FORT TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-14T23:59:06.855Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-16T10:40:11.730Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "TJK TV (1080p)",
+      "country": "TR",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/3zHdkYG.png",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-15T18:51:36.790Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-16T10:40:11.730Z",
     "okRuns": 0
   }
 ]

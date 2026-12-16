@@ -1,20 +1,21 @@
 {
-  "generatedAt": "2026-12-15T18:51:36.790Z",
+  "generatedAt": "2026-12-16T10:40:11.730Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1283,
-    "ok": 1065,
+    "checked": 1279,
+    "ok": 1074,
     "geoBlocked": 211,
     "pending": 3,
-    "dead": 12,
+    "dead": 6,
     "promotedBackups": 0,
-    "restored": 8,
-    "quarantined": 86
+    "restored": 15,
+    "quarantined": 77
   },
   "deadReasons": {
-    "HTTP 404": 9,
-    "flux terminé (ENDLIST)": 1,
-    "segment : HTTP 404": 2
+    "domaine introuvable": 1,
+    "variante : HTTP 404": 1,
+    "HTTP 404": 3,
+    "segment : HTTP 404": 1
   },
   "geoBlocked": [
     {
@@ -486,14 +487,6 @@
       "country": "FR",
       "group": "France",
       "url": "http://145.239.5.177/148/index.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Pasiones Latin America (1080p)",
-      "country": "US",
-      "group": "Latino",
-      "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1010,14 +1003,6 @@
       "code": 403
     },
     {
-      "name": "Esport3 (1080p)",
-      "country": "ES",
-      "group": "Sport",
-      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-      "reason": "segment refusé (HTTP 403)",
-      "code": 403
-    },
-    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1178,14 +1163,6 @@
       "code": 403
     },
     {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1322,6 +1299,14 @@
       "code": 403
     },
     {
+      "name": "Peppers TV (576p)",
+      "country": "IN",
+      "group": "Music",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "ServusTV (1080p)",
       "country": "AT",
       "group": "Movies",
@@ -1334,6 +1319,14 @@
       "country": "IN",
       "group": "Music",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "TRT Cocuk (1440p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1704,16 +1697,42 @@
       "url": "https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
+    },
+    {
+      "name": "CCTV-1 综合",
+      "country": "CN",
+      "group": "China",
+      "url": "http://69.30.245.50/live/cctv1.m3u8",
+      "reason": "message « indisponible dans votre pays »",
+      "code": 200
     }
   ],
   "pending": [
     {
-      "name": "30A Luxe Life Discovered (720p)",
+      "name": "Sensacion Costa",
+      "country": "CL",
+      "group": "Music",
+      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
+      "reason": "segment : HTTP 500",
+      "code": 500
+    },
+    {
+      "name": "KTV (1080p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://stream.kingdommediaug.com/ktv/video.m3u8",
+      "reason": "certificat invalide"
+    },
+    {
+      "name": "America TeVe",
       "country": "US",
       "group": "USA",
-      "url": "https://30a-tv.com/feeds/vidaa/luxelife.m3u8",
-      "reason": "délai dépassé"
-    },
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "variante : HTTP 503",
+      "code": 503
+    }
+  ],
+  "dead": [
     {
       "name": "ToonGoggles (720p)",
       "country": "US",
@@ -1722,107 +1741,42 @@
       "reason": "domaine introuvable"
     },
     {
-      "name": "T Sports 7",
-      "country": "TH",
-      "group": "Sport",
-      "url": "https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "DI.TV 80 (720p)",
-      "country": "IT",
-      "group": "Italy",
-      "url": "https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Sangeet Bangla (720p)",
-      "country": "IN",
-      "group": "Music",
-      "url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8",
-      "reason": "flux terminé (ENDLIST)",
-      "code": 200
-    },
-    {
-      "name": "L'Équipe",
+      "name": "Public Sénat",
       "country": "FR",
       "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/la-chaine-l-equipe-en-direct-dm.m3u8",
-      "reason": "HTTP 404",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
+      "reason": "variante : HTTP 404",
       "code": 404
     },
     {
-      "name": "NTV",
-      "country": "CA",
-      "group": "Canada",
-      "url": "https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Impact Network (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Isibo TV",
-      "country": "RW",
+      "name": "Afroculture TV",
+      "country": "CI",
       "group": "Afrique",
-      "url": "https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8",
+      "url": "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "My TV Channel (720p)",
-      "country": "CM",
+      "name": "La Deux",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "http://41.205.93.154/TIPIK/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "FORT TV (480p)",
+      "country": "UG",
       "group": "Afrique",
-      "url": "http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8",
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "PLEX TV (720p)",
-      "country": "CM",
-      "group": "Afrique",
-      "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "DRTV International",
-      "country": "CG",
-      "group": "Afrique",
-      "url": "https://vps122407.serveur-vps.net/hls/drtv.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "SenJeunes TV (480p)",
-      "country": "SN",
-      "group": "Afrique",
-      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Rai 4",
-      "country": "IT",
-      "group": "Italy",
-      "url": "http://team-tv.co:81/rai4/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "name": "TJK TV (1080p)",
+      "country": "TR",
+      "group": "Sport",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     }
