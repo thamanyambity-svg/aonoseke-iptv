@@ -239,21 +239,6 @@
   },
   {
     "channel": {
-      "name": "TSTV (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/IPTV-org-logo.svg/240px-IPTV-org-logo.svg.png",
-      "url": "https://reflector.watchtstv.com/hls/livestream.m3u8",
-      "source": "iptv-org/us",
-      "restoredAt": "2026-11-20T14:39:29.789Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-28T14:47:51.628Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
       "name": "Sportitalia Solocalcio (1080p)",
       "country": "IT",
       "group": "Sport",
@@ -546,7 +531,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "HTTP 503"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -646,8 +631,8 @@
     },
     "reason": "connexion refusée",
     "since": "2026-12-10T12:14:28.236Z",
-    "okRuns": 1,
-    "lastReason": "connexion refusée"
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -704,7 +689,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-13T10:57:20.814Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -734,8 +719,8 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 1,
-    "lastReason": "réponse qui n'est pas un flux HLS"
+    "okRuns": 0,
+    "lastReason": "CORS refusé pour l'appli Android"
   },
   {
     "channel": {
@@ -827,51 +812,6 @@
   },
   {
     "channel": {
-      "name": "La Deux",
-      "country": "BE",
-      "group": "Belgium",
-      "logo": "",
-      "url": "http://41.205.93.154/TIPIK/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-14T02:58:37.312Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-16T10:40:11.730Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "FORT TV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-14T23:59:06.855Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-16T10:40:11.730Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "TJK TV (1080p)",
-      "country": "TR",
-      "group": "Sport",
-      "logo": "https://i.imgur.com/3zHdkYG.png",
-      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-15T18:51:36.790Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-16T10:40:11.730Z",
-    "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
       "name": "BEK News (720p)",
       "country": "US",
       "group": "USA",
@@ -916,216 +856,6 @@
   },
   {
     "channel": {
-      "name": "AuroraTV (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/g8Q1ASR.png",
-      "url": "https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "City of Fairfield Channel 26 (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/fiqaiUe.png",
-      "url": "https://reflect-fairfield-ca.cablecast.tv/live-8/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "City of Loveland TV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/K9eCdXD.png",
-      "url": "https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "CreaTV Channel 15 (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/Lwzio0H.png",
-      "url": "https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "CreaTV Channel 27 (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/IYuv0RF.png",
-      "url": "https://reflect-creatv.cablecast.tv/live-19/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "CreaTV Channel 28 (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/rvQdzL1.png",
-      "url": "https://reflect-creatv.cablecast.tv/live-14/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "CreaTV Channel 30 (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/O5GXlmE.png",
-      "url": "https://reflect-creatv.cablecast.tv/live-16/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "HKTV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/AYzdlMz.png",
-      "url": "https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "KCAT (1080p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/ZAypRkk.png",
-      "url": "https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "KFON TV (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/MQHYm3V.png",
-      "url": "https://reflect-watchkfon-fontana.cablecast.tv/live-3/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "TBCN (480p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/nNxl3F4.png",
-      "url": "https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "VSCTV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/cn6pAEZ.png",
-      "url": "https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "SF Commons 29 (480p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/aVkJkgm.png",
-      "url": "https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "SF Commons 76 (480p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/7L53Gju.png",
-      "url": "https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "NogoumFMTV (672p)",
-      "country": "EG",
-      "group": "Afrique",
-      "logo": "https://i.imgur.com/krp3kgv.png",
-      "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8",
-      "source": "iptv-org/api-2026-10",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "flux terminé (ENDLIST)",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "Espoir Tv",
       "country": "CD",
       "group": "Afrique",
@@ -1136,7 +866,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -1150,36 +881,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "RL PRO TV (480p)",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-15T18:51:36.790Z"
-    },
-    "reason": "variante : réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-16T10:40:11.730Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -1193,7 +896,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -1223,7 +926,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-17T03:59:44.407Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 500"
   },
   {
     "channel": {
@@ -1236,7 +940,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-17T03:59:44.407Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1250,6 +954,88 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-17T03:59:44.407Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "O'zbekiston Tarixi (1080p)",
+      "country": "UZ",
+      "group": "Documentary",
+      "logo": "https://i.imgur.com/iTTd3Ir.png",
+      "url": "https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8",
+      "source": "iptv-org/api-2026-10-thematique"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-17T12:07:51.471Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "For You TV",
+      "country": "CM",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-17T12:07:51.471Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "MERU TV (720p)",
+      "country": "KE",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-14T23:59:06.855Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-17T12:07:51.471Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Reino Infantil",
+      "country": "MZ",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-16T10:40:11.730Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-17T12:07:51.471Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "NHK World",
+      "country": "JP",
+      "group": "International",
+      "logo": "",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-16T10:40:11.730Z"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-17T12:07:51.471Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "TRT Diyanet Cocuk (720p)",
+      "country": "TR",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/8PmXz9t.png",
+      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique-monde",
+      "restoredAt": "2026-12-16T20:38:07.620Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-17T12:07:51.471Z",
     "okRuns": 0
   }
 ]
