@@ -249,7 +249,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-11-28T14:47:51.628Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -264,7 +264,7 @@
     "reason": "délai dépassé",
     "since": "2026-11-28T23:09:06.052Z",
     "okRuns": 0,
-    "lastReason": "erreur réseau (EHOSTUNREACH)"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -592,21 +592,6 @@
   },
   {
     "channel": {
-      "name": "Chandel TV (720p)",
-      "country": "TG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-05T23:38:39.782Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-08T05:58:19.014Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
       "name": "ERi-TV 1 (576p)",
       "country": "ER",
       "group": "Afrique",
@@ -661,7 +646,7 @@
     },
     "reason": "connexion refusée",
     "since": "2026-12-10T12:14:28.236Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "connexion refusée"
   },
   {
@@ -709,20 +694,6 @@
   },
   {
     "channel": {
-      "name": "K100 (1080p)",
-      "country": "IS",
-      "group": "Music",
-      "logo": "https://i.imgur.com/tv60ogG.png",
-      "url": "https://k100streymi.mbl.is/beint/k100/index.m3u8",
-      "source": "iptv-org/api-2026-10-thematique-monde"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-12T04:51:24.851Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 502"
-  },
-  {
-    "channel": {
       "name": "Esaie 45 Tele",
       "country": "CG",
       "group": "Afrique",
@@ -734,7 +705,7 @@
     "reason": "segment : HTTP 404",
     "since": "2026-12-13T10:57:20.814Z",
     "okRuns": 0,
-    "lastReason": "réponse qui n'est pas un flux HLS"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -763,7 +734,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -779,20 +750,6 @@
     "reason": "HTTP 404",
     "since": "2026-12-14T23:59:06.855Z",
     "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "DI.TV 80 (720p)",
-      "country": "IT",
-      "group": "Italy",
-      "logo": "https://i.imgur.com/2AqKAMy.png",
-      "url": "https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8",
-      "source": "iptv-org/it"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-15T18:51:36.790Z",
-    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -837,7 +794,7 @@
     "reason": "segment : HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
     "okRuns": 0,
-    "lastReason": "erreur réseau (EHOSTUNREACH)"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -852,20 +809,6 @@
     "since": "2026-12-16T10:40:11.730Z",
     "okRuns": 0,
     "lastReason": "domaine introuvable"
-  },
-  {
-    "channel": {
-      "name": "Public Sénat",
-      "country": "FR",
-      "group": "France",
-      "logo": "",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
-      "source": "github.com/Paradise-91/ParaTV",
-      "restoredAt": "2026-12-04T09:24:44.400Z"
-    },
-    "reason": "variante : HTTP 404",
-    "since": "2026-12-16T10:40:11.730Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -894,7 +837,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-16T10:40:11.730Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -909,7 +852,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-16T10:40:11.730Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -924,7 +867,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-16T10:40:11.730Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -938,7 +881,8 @@
     },
     "reason": "HTTP 421",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 421"
   },
   {
     "channel": {
@@ -952,7 +896,8 @@
     },
     "reason": "HTTP 421",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 421"
   },
   {
     "channel": {
@@ -966,7 +911,8 @@
     },
     "reason": "certificat invalide",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "certificat invalide"
   },
   {
     "channel": {
@@ -980,7 +926,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -994,7 +940,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1008,7 +954,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1022,7 +968,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1036,7 +982,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1050,7 +996,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1064,7 +1010,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1078,7 +1024,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1092,7 +1038,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1106,7 +1052,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1120,7 +1066,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1134,7 +1080,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1148,7 +1094,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1162,7 +1108,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1176,7 +1122,7 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1190,7 +1136,7 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1204,7 +1150,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1218,7 +1165,7 @@
     },
     "reason": "variante : réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1232,7 +1179,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1246,7 +1193,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -1260,6 +1208,48 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-16T20:38:07.620Z",
+    "okRuns": 0,
+    "lastReason": "réponse qui n'est pas un flux HLS"
+  },
+  {
+    "channel": {
+      "name": "Sensacion Costa",
+      "country": "CL",
+      "group": "Music",
+      "logo": "https://i.imgur.com/oYQoWAB.png",
+      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-11-23T04:54:48.806Z"
+    },
+    "reason": "CORS refusé pour l'appli Android",
+    "since": "2026-12-17T03:59:44.407Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Benie TV (720p)",
+      "country": "CI",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://tv.voozmedia.fun/benietv/index.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-17T03:59:44.407Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-16T20:38:07.620Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-17T03:59:44.407Z",
     "okRuns": 0
   }
 ]
