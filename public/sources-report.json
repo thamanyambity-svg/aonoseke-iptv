@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T03:21:51.278Z",
+  "generatedAt": "2026-12-18T11:48:19.526Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1280,
-    "ok": 1070,
+    "checked": 1283,
+    "ok": 1068,
     "geoBlocked": 211,
-    "pending": 2,
-    "dead": 4,
+    "pending": 4,
+    "dead": 2,
     "promotedBackups": 0,
-    "restored": 7,
+    "restored": 2,
     "quarantined": 80
   },
   "deadReasons": {
-    "HTTP 404": 1,
-    "segment : HTTP 404": 3
+    "certificat invalide": 1,
+    "HTTP 404": 1
   },
   "geoBlocked": [
     {
@@ -1707,6 +1707,37 @@
   ],
   "pending": [
     {
+      "name": "Télé MB",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Mosaique FM (1080p)",
+      "country": "TN",
+      "group": "Afrique",
+      "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Sensacion Costa",
+      "country": "CL",
+      "group": "Music",
+      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
+      "reason": "HTTP 500",
+      "code": 500
+    },
+    {
+      "name": "NHK World",
+      "country": "JP",
+      "group": "International",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
+      "reason": "délai dépassé"
+    }
+  ],
+  "dead": [
+    {
       "name": "AP TV (720p)",
       "country": "GH",
       "group": "Afrique",
@@ -1714,45 +1745,11 @@
       "reason": "certificat invalide"
     },
     {
-      "name": "America TeVe",
-      "country": "US",
-      "group": "USA",
-      "url": "https://live.gideo.video/americateve2/master.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
-    }
-  ],
-  "dead": [
-    {
-      "name": "Balafon TV",
-      "country": "CM",
+      "name": "NTV (1080p)",
+      "country": "CI",
       "group": "Afrique",
-      "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
+      "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
       "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "FORT TV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "TJK TV (1080p)",
-      "country": "TR",
-      "group": "Sport",
-      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "segment : HTTP 404",
       "code": 404
     }
   ]
