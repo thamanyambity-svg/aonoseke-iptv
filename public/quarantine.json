@@ -531,7 +531,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "HTTP 503"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -632,7 +632,7 @@
     "reason": "connexion refusée",
     "since": "2026-12-10T12:14:28.236Z",
     "okRuns": 0,
-    "lastReason": "connexion refusée"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -647,7 +647,7 @@
     "reason": "connexion refusée",
     "since": "2026-12-10T12:14:28.236Z",
     "okRuns": 0,
-    "lastReason": "connexion refusée"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -690,7 +690,7 @@
     "reason": "segment : HTTP 404",
     "since": "2026-12-13T10:57:20.814Z",
     "okRuns": 0,
-    "lastReason": "CORS refusé pour l'appli Android"
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -841,36 +841,6 @@
   },
   {
     "channel": {
-      "name": "Digital Channel (480p)",
-      "country": "BJ",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-13T10:57:20.814Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Lollywood HD TV",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-16T10:40:11.730Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-16T20:38:07.620Z",
-    "okRuns": 1,
-    "lastReason": "réponse qui n'est pas un flux HLS"
-  },
-  {
-    "channel": {
       "name": "TRT Diyanet Cocuk (720p)",
       "country": "TR",
       "group": "Kids",
@@ -881,7 +851,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-17T12:07:51.471Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -897,7 +867,7 @@
     "reason": "HTTP 404",
     "since": "2026-12-17T21:38:34.982Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -912,21 +882,7 @@
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-17T21:38:34.982Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "Eden TV (540p)",
-      "country": "BJ",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://rtmp.edentv.bj/hls/stream.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
+    "lastReason": "flux terminé (ENDLIST)"
   },
   {
     "channel": {
@@ -940,22 +896,7 @@
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-17T21:38:34.982Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "YOUNIB Media TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-06T04:59:33.645Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
+    "lastReason": "flux terminé (ENDLIST)"
   },
   {
     "channel": {
@@ -974,81 +915,6 @@
   },
   {
     "channel": {
-      "name": "SuperSix Lombardia (720p)",
-      "country": "IT",
-      "group": "Italy",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0a/SuperSix_TV_Logo.png",
-      "url": "https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8",
-      "source": "iptv-org/it",
-      "restoredAt": "2026-12-08T05:58:19.014Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Tele Regency TV (576p)",
-      "country": "NG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-08T05:58:19.014Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Dream Channel (1080p)",
-      "country": "CM",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-16T10:40:11.730Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Chandel TV (720p)",
-      "country": "TG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-17T03:59:44.407Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "RL PRO TV (480p)",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-17T12:07:51.471Z"
-    },
-    "reason": "variante : réponse qui n'est pas un flux HLS",
-    "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
-    "lastReason": "réponse qui n'est pas un flux HLS"
-  },
-  {
-    "channel": {
       "name": "Totalmusic 80s (720p)",
       "country": "GB",
       "group": "Music",
@@ -1059,36 +925,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Balafon TV",
-      "country": "CM",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-18T03:21:51.278Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "FORT TV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-17T12:07:51.471Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-18T03:21:51.278Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -1107,20 +945,6 @@
   },
   {
     "channel": {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-17T21:38:34.982Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-18T03:21:51.278Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "AP TV (720p)",
       "country": "GH",
       "group": "Afrique",
@@ -1130,7 +954,8 @@
     },
     "reason": "certificat invalide",
     "since": "2026-12-18T11:48:19.526Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "certificat invalide"
   },
   {
     "channel": {
@@ -1143,6 +968,132 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-18T11:48:19.526Z",
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
+  },
+  {
+    "channel": {
+      "name": "Cerritos TV3 (360p)",
+      "country": "US",
+      "group": "USA",
+      "logo": "https://i.imgur.com/huCBOIy.png",
+      "url": "https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/cerritos/G0010_002/playlist.m3u8",
+      "source": "iptv-org/api-2026-10-us"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-18T17:09:56.194Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Tooro TV (1080p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-12T21:20:04.365Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-18T17:09:56.194Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "RTB 3",
+      "country": "BF",
+      "group": "Afrique",
+      "logo": "https://i.imgur.com/OFZm8ic.png",
+      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8",
+      "source": "iptv-org/curated-2026-10",
+      "restoredAt": "2026-12-13T10:57:20.814Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-18T17:09:56.194Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Talent TV (480p)",
+      "country": "LK",
+      "group": "Sport",
+      "logo": "https://talenttv.lk/logo-footer.png",
+      "url": "https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-16T10:40:11.730Z"
+    },
+    "reason": "flux terminé (ENDLIST)",
+    "since": "2026-12-18T17:09:56.194Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "SenJeunes TV (480p)",
+      "country": "SN",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-16T20:38:07.620Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-18T17:09:56.194Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Rai 4",
+      "country": "IT",
+      "group": "Italy",
+      "logo": "",
+      "url": "http://team-tv.co:81/rai4/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-16T20:38:07.620Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-18T17:09:56.194Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "La Deux",
+      "country": "BE",
+      "group": "Belgium",
+      "logo": "",
+      "url": "http://41.205.93.154/TIPIK/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-17T12:07:51.471Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-18T17:09:56.194Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Reino Infantil",
+      "country": "MZ",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-18T03:21:51.278Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-18T17:09:56.194Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "NHK World",
+      "country": "JP",
+      "group": "International",
+      "logo": "",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-18T03:21:51.278Z"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-18T17:09:56.194Z",
     "okRuns": 0
   }
 ]

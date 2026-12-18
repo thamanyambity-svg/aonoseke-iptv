@@ -1,19 +1,21 @@
 {
-  "generatedAt": "2026-12-18T11:48:19.526Z",
+  "generatedAt": "2026-12-18T17:09:56.194Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
     "checked": 1283,
-    "ok": 1068,
+    "ok": 1074,
     "geoBlocked": 211,
-    "pending": 4,
-    "dead": 2,
+    "pending": 1,
+    "dead": 9,
     "promotedBackups": 0,
-    "restored": 2,
-    "quarantined": 80
+    "restored": 12,
+    "quarantined": 77
   },
   "deadReasons": {
-    "certificat invalide": 1,
-    "HTTP 404": 1
+    "HTTP 404": 4,
+    "segment : HTTP 404": 3,
+    "flux terminé (ENDLIST)": 1,
+    "délai dépassé": 1
   },
   "geoBlocked": [
     {
@@ -1329,6 +1331,14 @@
       "code": 403
     },
     {
+      "name": "TRT Cocuk (1440p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "France 2",
       "country": "FR",
       "group": "France",
@@ -1537,14 +1547,6 @@
       "code": 403
     },
     {
-      "name": "RTB 3",
-      "country": "BF",
-      "group": "Afrique",
-      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "TV5Monde Info (1080p)",
       "country": "FR",
       "group": "France",
@@ -1707,26 +1709,77 @@
   ],
   "pending": [
     {
-      "name": "Télé MB",
+      "name": "Venus Media (1080p)",
+      "country": "PY",
+      "group": "Music",
+      "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+      "reason": "délai dépassé"
+    }
+  ],
+  "dead": [
+    {
+      "name": "Cerritos TV3 (360p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/cerritos/G0010_002/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Tooro TV (1080p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "RTB 3",
+      "country": "BF",
+      "group": "Afrique",
+      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Talent TV (480p)",
+      "country": "LK",
+      "group": "Sport",
+      "url": "https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8",
+      "reason": "flux terminé (ENDLIST)",
+      "code": 200
+    },
+    {
+      "name": "SenJeunes TV (480p)",
+      "country": "SN",
+      "group": "Afrique",
+      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Rai 4",
+      "country": "IT",
+      "group": "Italy",
+      "url": "http://team-tv.co:81/rai4/index.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "La Deux",
       "country": "BE",
       "group": "Belgium",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
-      "reason": "délai dépassé"
+      "url": "http://41.205.93.154/TIPIK/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
-      "name": "Mosaique FM (1080p)",
-      "country": "TN",
+      "name": "Reino Infantil",
+      "country": "MZ",
       "group": "Afrique",
-      "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Sensacion Costa",
-      "country": "CL",
-      "group": "Music",
-      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
-      "reason": "HTTP 500",
-      "code": 500
+      "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
     },
     {
       "name": "NHK World",
@@ -1734,23 +1787,6 @@
       "group": "International",
       "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
       "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "AP TV (720p)",
-      "country": "GH",
-      "group": "Afrique",
-      "url": "https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8",
-      "reason": "certificat invalide"
-    },
-    {
-      "name": "NTV (1080p)",
-      "country": "CI",
-      "group": "Afrique",
-      "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
     }
   ]
 }
