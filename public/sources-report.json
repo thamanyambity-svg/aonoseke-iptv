@@ -1,21 +1,19 @@
 {
-  "generatedAt": "2026-12-17T21:38:34.982Z",
+  "generatedAt": "2026-12-18T03:21:51.278Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1290,
-    "ok": 1065,
+    "checked": 1280,
+    "ok": 1070,
     "geoBlocked": 211,
-    "pending": 4,
-    "dead": 13,
+    "pending": 2,
+    "dead": 4,
     "promotedBackups": 0,
-    "restored": 3,
-    "quarantined": 83
+    "restored": 7,
+    "quarantined": 80
   },
   "deadReasons": {
-    "HTTP 404": 9,
-    "flux terminé (ENDLIST)": 2,
-    "variante : réponse qui n'est pas un flux HLS": 1,
-    "segment : HTTP 404": 1
+    "HTTP 404": 1,
+    "segment : HTTP 404": 3
   },
   "geoBlocked": [
     {
@@ -1709,136 +1707,51 @@
   ],
   "pending": [
     {
-      "name": "Muz Soyuz (576p)",
-      "country": "RU",
-      "group": "Music",
-      "url": "https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8",
-      "reason": "délai dépassé"
+      "name": "AP TV (720p)",
+      "country": "GH",
+      "group": "Afrique",
+      "url": "https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8",
+      "reason": "certificat invalide"
     },
     {
-      "name": "Le Nouveau Manager TV",
-      "country": "BJ",
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    }
+  ],
+  "dead": [
+    {
+      "name": "Balafon TV",
+      "country": "CM",
       "group": "Afrique",
-      "url": "https://lnmlive.com/live/lnmtv.m3u8",
-      "reason": "délai dépassé"
+      "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
-      "name": "Savane TV",
-      "country": "BF",
+      "name": "FORT TV (480p)",
+      "country": "UG",
       "group": "Afrique",
-      "url": "https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8",
-      "reason": "délai dépassé"
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
     },
     {
       "name": "TJK TV (1080p)",
       "country": "TR",
       "group": "Sport",
       "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "التلفزة التونسية الوطنية 1",
-      "country": "TN",
-      "group": "Afrique",
-      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
-      "reason": "HTTP 404",
+      "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "التلفزة التونسية الوطنية 2",
-      "country": "TN",
-      "group": "Afrique",
-      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
-      "reason": "flux terminé (ENDLIST)",
-      "code": 200
-    },
-    {
-      "name": "Eden TV (540p)",
-      "country": "BJ",
-      "group": "Afrique",
-      "url": "https://rtmp.edentv.bj/hls/stream.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "El Watania 1 (1080p)",
-      "country": "TN",
-      "group": "Afrique",
-      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR",
-      "reason": "flux terminé (ENDLIST)",
-      "code": 200
-    },
-    {
-      "name": "MNB Sport (1080p)",
-      "country": "MN",
-      "group": "Sport",
-      "url": "https://live.mnb.mn/hls/mnb_sport.stream.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "YOUNIB Media TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Lixdof TV (720p)",
-      "country": "GH",
-      "group": "Afrique",
-      "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "SuperSix Lombardia (720p)",
-      "country": "IT",
-      "group": "Italy",
-      "url": "https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Tele Regency TV (576p)",
-      "country": "NG",
-      "group": "Afrique",
-      "url": "https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Dream Channel (1080p)",
-      "country": "CM",
-      "group": "Afrique",
-      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Chandel TV (720p)",
-      "country": "TG",
-      "group": "Afrique",
-      "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "RL PRO TV (480p)",
-      "country": "CD",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
-      "reason": "variante : réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "Totalmusic 80s (720p)",
+      "name": "Totalmusic 2000s (720p)",
       "country": "GB",
       "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     }
