@@ -617,7 +617,7 @@
     "reason": "HTTP 404",
     "since": "2026-12-10T12:14:28.236Z",
     "okRuns": 0,
-    "lastReason": "HTTP 404"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -631,7 +631,7 @@
     },
     "reason": "connexion refusée",
     "since": "2026-12-10T12:14:28.236Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -646,7 +646,7 @@
     },
     "reason": "connexion refusée",
     "since": "2026-12-10T12:14:28.236Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -719,7 +719,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-14T23:59:06.855Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -807,7 +807,7 @@
     "reason": "HTTP 421",
     "since": "2026-12-16T20:38:07.620Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 421"
   },
   {
     "channel": {
@@ -822,7 +822,7 @@
     "reason": "HTTP 421",
     "since": "2026-12-16T20:38:07.620Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 421"
   },
   {
     "channel": {
@@ -838,21 +838,6 @@
     "since": "2026-12-16T20:38:07.620Z",
     "okRuns": 0,
     "lastReason": "certificat invalide"
-  },
-  {
-    "channel": {
-      "name": "TRT Diyanet Cocuk (720p)",
-      "country": "TR",
-      "group": "Kids",
-      "logo": "https://i.imgur.com/8PmXz9t.png",
-      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique-monde",
-      "restoredAt": "2026-12-16T20:38:07.620Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-17T12:07:51.471Z",
-    "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -915,21 +900,6 @@
   },
   {
     "channel": {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-17T12:07:51.471Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
       "name": "TJK TV (1080p)",
       "country": "TR",
       "group": "Sport",
@@ -940,7 +910,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-18T03:21:51.278Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -968,7 +938,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-18T11:48:19.526Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -982,7 +952,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -996,7 +967,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1010,7 +981,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1024,7 +995,8 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "flux terminé (ENDLIST)"
   },
   {
     "channel": {
@@ -1038,7 +1010,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1052,7 +1024,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1066,7 +1038,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1080,7 +1052,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1094,6 +1066,76 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-18T17:09:56.194Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "El Radio 9090 FM (480p)",
+      "country": "EG",
+      "group": "Afrique",
+      "logo": "https://www.9090.fm/images/logo.png",
+      "url": "https://9090video.mobtada.com/hls/stream.m3u8",
+      "source": "iptv-org/api-2026-10",
+      "restoredAt": "2026-12-12T21:20:04.365Z"
+    },
+    "reason": "flux terminé (ENDLIST)",
+    "since": "2026-12-18T21:27:14.897Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Lollywood HD TV",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-18T17:09:56.194Z"
+    },
+    "reason": "réponse qui n'est pas un flux HLS",
+    "since": "2026-12-18T21:27:14.897Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Chandel TV (720p)",
+      "country": "TG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-18T17:09:56.194Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-18T21:27:14.897Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "FORT TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-18T17:09:56.194Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-18T21:27:14.897Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-18T17:09:56.194Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-18T21:27:14.897Z",
     "okRuns": 0
   }
 ]
