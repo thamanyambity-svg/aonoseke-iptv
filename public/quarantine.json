@@ -166,7 +166,7 @@
     "reason": "HTTP 404",
     "since": "2026-12-02T09:50:14.702Z",
     "okRuns": 0,
-    "lastReason": "HTTP 404"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -207,7 +207,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-02T09:50:14.702Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -533,7 +533,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-13T10:57:20.814Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -680,7 +680,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -695,7 +695,7 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "flux terminé (ENDLIST)"
   },
   {
@@ -709,7 +709,7 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "flux terminé (ENDLIST)"
   },
   {
@@ -724,7 +724,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -743,35 +743,6 @@
   },
   {
     "channel": {
-      "name": "Cerritos TV3 (360p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/huCBOIy.png",
-      "url": "https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/cerritos/G0010_002/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-us"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Tooro TV (1080p)",
-      "country": "UG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
       "name": "SenJeunes TV (480p)",
       "country": "SN",
       "group": "Afrique",
@@ -782,7 +753,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -797,38 +768,8 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-18T21:27:14.897Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "réponse qui n'est pas un flux HLS"
-  },
-  {
-    "channel": {
-      "name": "Chandel TV (720p)",
-      "country": "TG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-18T17:09:56.194Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-18T21:27:14.897Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "FORT TV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-18T17:09:56.194Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-18T21:27:14.897Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -842,7 +783,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-19T03:15:52.033Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -857,7 +798,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T03:15:52.033Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -871,7 +813,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -885,7 +827,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -899,7 +841,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -913,7 +856,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -927,6 +871,74 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-19T11:16:04.578Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "Kalac TV (1080p)",
+      "country": "GN",
+      "group": "Afrique",
+      "logo": "https://i.imgur.com/FgKJiHZ.png",
+      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8",
+      "source": "noyau-fr"
+    },
+    "reason": "erreur réseau",
+    "since": "2026-12-19T16:18:05.540Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "K24 (1080p)",
+      "country": "KE",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-19T16:18:05.540Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "RL PRO TV (480p)",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-18T17:09:56.194Z"
+    },
+    "reason": "CORS refusé pour l'appli Android",
+    "since": "2026-12-19T16:18:05.540Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "NHK World",
+      "country": "JP",
+      "group": "International",
+      "logo": "",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-19T03:15:52.033Z"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-19T16:18:05.540Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-19T11:16:04.578Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-19T16:18:05.540Z",
     "okRuns": 0
   }
 ]
