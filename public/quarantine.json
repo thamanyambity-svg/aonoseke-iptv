@@ -166,7 +166,7 @@
     "reason": "HTTP 404",
     "since": "2026-12-02T09:50:14.702Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -194,20 +194,6 @@
     "reason": "HTTP 404",
     "since": "2026-12-02T09:50:14.702Z",
     "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Capuchin TV",
-      "country": "KE",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-02T09:50:14.702Z",
-    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -523,21 +509,6 @@
   },
   {
     "channel": {
-      "name": "Esaie 45 Tele",
-      "country": "CG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-13T10:57:20.814Z",
-    "okRuns": 1,
-    "lastReason": "réponse qui n'est pas un flux HLS"
-  },
-  {
-    "channel": {
       "name": "HMTV (720p)",
       "country": "NG",
       "group": "Afrique",
@@ -670,50 +641,6 @@
   },
   {
     "channel": {
-      "name": "التلفزة التونسية الوطنية 1",
-      "country": "TN",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-11-20T23:30:26.871Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "التلفزة التونسية الوطنية 2",
-      "country": "TN",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-11-20T23:30:26.871Z"
-    },
-    "reason": "flux terminé (ENDLIST)",
-    "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
-    "lastReason": "flux terminé (ENDLIST)"
-  },
-  {
-    "channel": {
-      "name": "El Watania 1 (1080p)",
-      "country": "TN",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "flux terminé (ENDLIST)",
-    "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
-    "lastReason": "flux terminé (ENDLIST)"
-  },
-  {
-    "channel": {
       "name": "Lixdof TV (720p)",
       "country": "GH",
       "group": "Afrique",
@@ -724,7 +651,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "HTTP 404"
   },
   {
@@ -743,21 +670,6 @@
   },
   {
     "channel": {
-      "name": "SenJeunes TV (480p)",
-      "country": "SN",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-16T20:38:07.620Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
       "name": "Lollywood HD TV",
       "country": "CD",
       "group": "Afrique",
@@ -768,23 +680,8 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-18T21:27:14.897Z",
-    "okRuns": 1,
-    "lastReason": "réponse qui n'est pas un flux HLS"
-  },
-  {
-    "channel": {
-      "name": "MERU TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-18T03:21:51.278Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-19T03:15:52.033Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
+    "okRuns": 0,
+    "lastReason": "CORS refusé pour l'appli Android"
   },
   {
     "channel": {
@@ -798,36 +695,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T03:15:52.033Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Afrobeat Tv",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
-      "source": "github.com/bermufine/rdcongo",
-      "restoredAt": "2026-12-13T10:57:20.814Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "AT5",
-      "country": "NL",
-      "group": "Netherlands",
-      "logo": "",
-      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-16T20:38:07.620Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -841,7 +710,7 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -856,22 +725,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "NTV (1080p)",
-      "country": "CI",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-19T03:15:52.033Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -884,7 +739,8 @@
     },
     "reason": "erreur réseau",
     "since": "2026-12-19T16:18:05.540Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "erreur réseau"
   },
   {
     "channel": {
@@ -897,7 +753,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T16:18:05.540Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -911,7 +767,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-19T16:18:05.540Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -925,7 +782,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-19T16:18:05.540Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -939,6 +796,34 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T16:18:05.540Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "Laura Dave Media TV (720p)",
+      "country": "CM",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-17T21:38:34.982Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-19T20:44:34.920Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Reino Infantil",
+      "country": "MZ",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-19T03:15:52.033Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-19T20:44:34.920Z",
     "okRuns": 0
   }
 ]

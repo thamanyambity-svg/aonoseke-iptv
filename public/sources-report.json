@@ -1,21 +1,18 @@
 {
-  "generatedAt": "2026-12-19T16:18:05.540Z",
+  "generatedAt": "2026-12-19T20:44:34.920Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1289,
-    "ok": 1075,
-    "geoBlocked": 211,
-    "pending": 2,
-    "dead": 5,
+    "checked": 1288,
+    "ok": 1081,
+    "geoBlocked": 212,
+    "pending": 3,
+    "dead": 2,
     "promotedBackups": 0,
-    "restored": 4,
-    "quarantined": 66
+    "restored": 10,
+    "quarantined": 58
   },
   "deadReasons": {
-    "erreur réseau": 1,
-    "segment : HTTP 404": 2,
-    "CORS refusé pour l'appli Android": 1,
-    "délai dépassé": 1
+    "segment : HTTP 404": 2
   },
   "geoBlocked": [
     {
@@ -487,6 +484,14 @@
       "country": "FR",
       "group": "France",
       "url": "http://145.239.5.177/148/index.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Pasiones Latin America (1080p)",
+      "country": "US",
+      "group": "Latino",
+      "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1709,57 +1714,43 @@
   ],
   "pending": [
     {
-      "name": "Télé MB",
-      "country": "BE",
-      "group": "Belgium",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
+      "name": "Horoshee Kino (720p)",
+      "country": "RU",
+      "group": "Movies",
+      "url": "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
       "reason": "délai dépassé"
     },
     {
-      "name": "Sensacion Costa",
-      "country": "CL",
-      "group": "Music",
-      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
-      "reason": "HTTP 500",
-      "code": 500
+      "name": "Minika Cocuk (720p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
+      "reason": "HTTP 502",
+      "code": 502
+    },
+    {
+      "name": "Minika Go (720p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
+      "reason": "HTTP 502",
+      "code": 502
     }
   ],
   "dead": [
     {
-      "name": "Kalac TV (1080p)",
-      "country": "GN",
+      "name": "Laura Dave Media TV (720p)",
+      "country": "CM",
       "group": "Afrique",
-      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8",
-      "reason": "erreur réseau"
-    },
-    {
-      "name": "K24 (1080p)",
-      "country": "KE",
-      "group": "Afrique",
-      "url": "https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8",
+      "url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "RL PRO TV (480p)",
-      "country": "CD",
+      "name": "Reino Infantil",
+      "country": "MZ",
       "group": "Afrique",
-      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
-      "reason": "CORS refusé pour l'appli Android",
-      "code": 200
-    },
-    {
-      "name": "NHK World",
-      "country": "JP",
-      "group": "International",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     }
