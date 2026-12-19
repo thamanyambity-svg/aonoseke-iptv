@@ -1,76 +1,6 @@
 [
   {
     "channel": {
-      "name": "The Johnny Carson Show (720p)",
-      "country": "US",
-      "group": "Series",
-      "logo": "https://i.imgur.com/KBTqpJ7.png",
-      "url": "https://aegis-cloudfront-1.tubi.video/475550ae-8708-46a5-a7c3-54acb3d91480/playlist.m3u8",
-      "source": "iptv-org"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-19T05:13:09.599Z",
-    "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "ABC News Live (720p)",
-      "country": "US",
-      "group": "News",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
-      "url": "https://aegis-cloudfront-1.tubi.video/d6cbb0de-68e4-4f3b-82f9-bf5d526e0bde/index.m3u8",
-      "source": "iptv-org/curated-2026-10"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-19T05:13:09.599Z",
-    "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Gordon Ramsay's Hell's Kitchen (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/WgN4T18.png",
-      "url": "https://aegis-cloudfront-1.tubi.video/c8364f36-c60b-4a39-8d86-0b92db4611c0/index.m3u8",
-      "source": "iptv-org/api-2026-10"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-19T05:13:09.599Z",
-    "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Wanted: Dead or Alive (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/vaSXaFp.png",
-      "url": "https://aegis-cloudfront-1.tubi.video/d5171dc7-f8c6-469c-81eb-e1ffaaed5721/playlist.m3u8",
-      "source": "iptv-org/api-2026-10"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-19T05:13:09.599Z",
-    "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Buzzr (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/122019/buzzr-01.png?XpxREagj3UuXaSkmg8dIrgARuDpSggra&itok=lEDMDvuS",
-      "url": "https://aegis-cloudfront-1.tubi.video/d4038326-a3e3-4aba-b1f1-f0526c912c74/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-us"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-11-19T05:13:09.599Z",
-    "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
       "name": "CRTV",
       "country": "CM",
       "group": "Afrique",
@@ -418,7 +348,7 @@
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "flux terminé (ENDLIST)"
+    "lastReason": "variante : HTTP 504"
   },
   {
     "channel": {
@@ -604,7 +534,7 @@
     "reason": "segment : HTTP 404",
     "since": "2026-12-13T10:57:20.814Z",
     "okRuns": 0,
-    "lastReason": "segment : HTTP 404"
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -822,7 +752,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -837,23 +767,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-18T17:09:56.194Z",
-    "okRuns": 0,
-    "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Talent TV (480p)",
-      "country": "LK",
-      "group": "Sport",
-      "logo": "https://talenttv.lk/logo-footer.png",
-      "url": "https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-16T10:40:11.730Z"
-    },
-    "reason": "flux terminé (ENDLIST)",
-    "since": "2026-12-18T17:09:56.194Z",
     "okRuns": 1,
-    "lastReason": "flux terminé (ENDLIST)"
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -872,20 +787,6 @@
   },
   {
     "channel": {
-      "name": "El Radio 9090 FM (480p)",
-      "country": "EG",
-      "group": "Afrique",
-      "logo": "https://www.9090.fm/images/logo.png",
-      "url": "https://9090video.mobtada.com/hls/stream.m3u8",
-      "source": "iptv-org/api-2026-10",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "flux terminé (ENDLIST)",
-    "since": "2026-12-18T21:27:14.897Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "Lollywood HD TV",
       "country": "CD",
       "group": "Afrique",
@@ -896,7 +797,8 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-18T21:27:14.897Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -910,7 +812,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-18T21:27:14.897Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -925,22 +827,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-18T21:27:14.897Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-18T17:09:56.194Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-18T21:27:14.897Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -954,7 +842,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-19T03:15:52.033Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -968,6 +857,76 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T03:15:52.033Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "Afrobeat Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
+      "source": "github.com/bermufine/rdcongo",
+      "restoredAt": "2026-12-13T10:57:20.814Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-19T11:16:04.578Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "AT5",
+      "country": "NL",
+      "group": "Netherlands",
+      "logo": "",
+      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-16T20:38:07.620Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-19T11:16:04.578Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Espoir Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
+      "source": "github.com/bermufine/rdcongo",
+      "restoredAt": "2026-12-18T03:21:51.278Z"
+    },
+    "reason": "CORS refusé pour l'appli Android",
+    "since": "2026-12-19T11:16:04.578Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "TJK TV (1080p)",
+      "country": "TR",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/3zHdkYG.png",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-19T03:15:52.033Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-19T11:16:04.578Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "NTV (1080p)",
+      "country": "CI",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-19T03:15:52.033Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-19T11:16:04.578Z",
     "okRuns": 0
   }
 ]

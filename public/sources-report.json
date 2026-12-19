@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-19T03:15:52.033Z",
+  "generatedAt": "2026-12-19T11:16:04.578Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1283,
-    "ok": 1076,
-    "geoBlocked": 212,
+    "checked": 1291,
+    "ok": 1077,
+    "geoBlocked": 209,
     "pending": 3,
-    "dead": 2,
+    "dead": 5,
     "promotedBackups": 0,
-    "restored": 10,
-    "quarantined": 68
+    "restored": 3,
+    "quarantined": 65
   },
   "deadReasons": {
-    "HTTP 404": 1,
-    "segment : HTTP 404": 1
+    "segment : HTTP 404": 3,
+    "CORS refusé pour l'appli Android": 1,
+    "HTTP 404": 1
   },
   "geoBlocked": [
     {
@@ -1169,22 +1170,6 @@
       "code": 403
     },
     {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Venus Media (1080p)",
-      "country": "PY",
-      "group": "Music",
-      "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1457,26 +1442,10 @@
       "code": 403
     },
     {
-      "name": "CNA (360p)",
-      "country": "DZ",
-      "group": "Afrique",
-      "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "France 4 (1080p)",
       "country": "FR",
       "group": "France",
       "url": "https://sv1.data-stream.top/8c0a287e56a6e1843143904778be3775b4d3edd4fba4ffcc3f72638c7a71d4d4/hls/francetv4.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "ILTV (720p)",
-      "country": "FR",
-      "group": "France",
-      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1711,46 +1680,79 @@
       "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
+    },
+    {
+      "name": "RTB 3",
+      "country": "BF",
+      "group": "Afrique",
+      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
     }
   ],
   "pending": [
     {
-      "name": "Dream TV (480p)",
-      "country": "UG",
+      "name": "Kalac TV (1080p)",
+      "country": "GN",
       "group": "Afrique",
-      "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
-      "reason": "délai dépassé"
+      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8",
+      "reason": "erreur réseau"
     },
     {
-      "name": "Alpha Digital (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
-      "reason": "délai dépassé"
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "variante : HTTP 503",
+      "code": 503
     },
     {
-      "name": "BTV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "name": "NHK World",
+      "country": "JP",
+      "group": "International",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
       "reason": "délai dépassé"
     }
   ],
   "dead": [
     {
-      "name": "MERU TV (720p)",
-      "country": "KE",
+      "name": "Afrobeat Tv",
+      "country": "CD",
       "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
-      "reason": "HTTP 404",
+      "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
+      "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "name": "AT5",
+      "country": "NL",
+      "group": "Netherlands",
+      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
       "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Espoir Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
+      "reason": "CORS refusé pour l'appli Android",
+      "code": 200
+    },
+    {
+      "name": "TJK TV (1080p)",
+      "country": "TR",
+      "group": "Sport",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "NTV (1080p)",
+      "country": "CI",
+      "group": "Afrique",
+      "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     }
   ]
