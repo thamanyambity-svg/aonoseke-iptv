@@ -1,20 +1,18 @@
 {
-  "generatedAt": "2026-12-18T21:27:14.897Z",
+  "generatedAt": "2026-12-19T03:15:52.033Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1286,
-    "ok": 1071,
-    "geoBlocked": 210,
-    "pending": 2,
-    "dead": 5,
+    "checked": 1283,
+    "ok": 1076,
+    "geoBlocked": 212,
+    "pending": 3,
+    "dead": 2,
     "promotedBackups": 0,
-    "restored": 2,
-    "quarantined": 80
+    "restored": 10,
+    "quarantined": 68
   },
   "deadReasons": {
-    "flux terminé (ENDLIST)": 1,
-    "réponse qui n'est pas un flux HLS": 1,
-    "HTTP 404": 2,
+    "HTTP 404": 1,
     "segment : HTTP 404": 1
   },
   "geoBlocked": [
@@ -1171,6 +1169,14 @@
       "code": 403
     },
     {
+      "name": "TVI Ficcao (720p)",
+      "country": "PT",
+      "group": "Series",
+      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Venus Media (1080p)",
       "country": "PY",
       "group": "Music",
@@ -1435,14 +1441,6 @@
       "code": 403
     },
     {
-      "name": "ABC WWAY 3",
-      "country": "US",
-      "group": "News",
-      "url": "https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8",
-      "reason": "segment refusé (HTTP 403)",
-      "code": 403
-    },
-    {
       "name": "Newsy (1080p)",
       "country": "US",
       "group": "News",
@@ -1459,10 +1457,26 @@
       "code": 403
     },
     {
+      "name": "CNA (360p)",
+      "country": "DZ",
+      "group": "Afrique",
+      "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "France 4 (1080p)",
       "country": "FR",
       "group": "France",
       "url": "https://sv1.data-stream.top/8c0a287e56a6e1843143904778be3775b4d3edd4fba4ffcc3f72638c7a71d4d4/hls/francetv4.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "ILTV (720p)",
+      "country": "FR",
+      "group": "France",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1701,59 +1715,41 @@
   ],
   "pending": [
     {
-      "name": "TalkTV",
-      "country": "GB",
-      "group": "News",
-      "url": "https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8",
-      "reason": "variante : HTTP 504",
-      "code": 504
+      "name": "Dream TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "reason": "délai dépassé"
     },
     {
-      "name": "RL PRO TV (480p)",
-      "country": "CD",
+      "name": "Alpha Digital (480p)",
+      "country": "UG",
       "group": "Afrique",
-      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
+      "url": "https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "BTV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
       "reason": "délai dépassé"
     }
   ],
   "dead": [
     {
-      "name": "El Radio 9090 FM (480p)",
-      "country": "EG",
+      "name": "MERU TV (720p)",
+      "country": "KE",
       "group": "Afrique",
-      "url": "https://9090video.mobtada.com/hls/stream.m3u8",
-      "reason": "flux terminé (ENDLIST)",
-      "code": 200
-    },
-    {
-      "name": "Lollywood HD TV",
-      "country": "CD",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "Chandel TV (720p)",
-      "country": "TG",
-      "group": "Afrique",
-      "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
+      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "FORT TV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Totalmusic 2000s (720p)",
+      "name": "Totalmusic 80s (720p)",
       "country": "GB",
       "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     }
