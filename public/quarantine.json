@@ -409,20 +409,6 @@
   },
   {
     "channel": {
-      "name": "MCI Television (1080p)",
-      "country": "CO",
-      "group": "Movies",
-      "logo": "https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg",
-      "url": "https://video.ejeserver.com/live/mcitelevision.m3u8",
-      "source": "iptv-org/api-2026-10-thematique"
-    },
-    "reason": "certificat invalide",
-    "since": "2026-12-06T14:55:53.748Z",
-    "okRuns": 1,
-    "lastReason": "certificat invalide"
-  },
-  {
-    "channel": {
       "name": "Mix Hollywood (1080p)",
       "country": "EG",
       "group": "Afrique",
@@ -651,7 +637,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-17T21:38:34.982Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -670,21 +656,6 @@
   },
   {
     "channel": {
-      "name": "Lollywood HD TV",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-18T17:09:56.194Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-18T21:27:14.897Z",
-    "okRuns": 1,
-    "lastReason": "CORS refusé pour l'appli Android"
-  },
-  {
-    "channel": {
       "name": "Espoir Tv",
       "country": "CD",
       "group": "Afrique",
@@ -696,7 +667,7 @@
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-19T11:16:04.578Z",
     "okRuns": 0,
-    "lastReason": "réponse qui n'est pas un flux HLS"
+    "lastReason": "CORS refusé pour l'appli Android"
   },
   {
     "channel": {
@@ -711,21 +682,6 @@
     "since": "2026-12-19T16:18:05.540Z",
     "okRuns": 0,
     "lastReason": "erreur réseau"
-  },
-  {
-    "channel": {
-      "name": "RL PRO TV (480p)",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-18T17:09:56.194Z"
-    },
-    "reason": "CORS refusé pour l'appli Android",
-    "since": "2026-12-19T16:18:05.540Z",
-    "okRuns": 1,
-    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -754,7 +710,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T20:44:34.920Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -768,7 +724,7 @@
     },
     "reason": "variante : HTTP 404",
     "since": "2026-12-20T02:57:52.885Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -782,7 +738,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-20T02:57:52.885Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -796,7 +752,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-20T02:57:52.885Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -810,7 +767,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-20T02:57:52.885Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -824,6 +781,186 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-20T02:57:52.885Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "Kayhan TV (720p)",
+      "country": "AF",
+      "group": "Music",
+      "logo": "https://i.imgur.com/2MDjU7x.png",
+      "url": "https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8",
+      "source": "iptv-org/api-2026-10-thematique-monde"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Ivoire Channel (720p)",
+      "country": "CI",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "PBC Tapesh TV (720p)",
+      "country": "US",
+      "group": "USA",
+      "logo": "https://i.imgur.com/50JzsmH.png",
+      "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
+      "source": "iptv-org/api-2026-10-us",
+      "restoredAt": "2026-12-04T09:24:44.400Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "La Une",
+      "country": "BE",
+      "group": "Belgium",
+      "logo": "",
+      "url": "http://41.205.93.154/LA-UNE/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-11T08:46:12.732Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Afrik Info TV",
+      "country": "GN",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://kali.vdopanel.com:3119/hybrid/play.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-12T21:20:04.365Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "RTB (360p)",
+      "country": "BF",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-14T02:58:37.312Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Seneweb TV",
+      "country": "SN",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-16T10:40:11.730Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Sportitalia Solocalcio (1080p)",
+      "country": "IT",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/hu56Ya5.png",
+      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
+      "source": "iptv-org",
+      "restoredAt": "2026-12-19T03:15:52.033Z"
+    },
+    "reason": "CORS refusé pour l'appli Android",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Champion TV",
+      "country": "CI",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-19T03:15:52.033Z"
+    },
+    "reason": "réponse qui n'est pas un flux HLS",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "La Deux",
+      "country": "BE",
+      "group": "Belgium",
+      "logo": "",
+      "url": "http://41.205.93.154/TIPIK/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-19T03:15:52.033Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 80s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-20T02:57:52.885Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "TJK TV (1080p)",
+      "country": "TR",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/3zHdkYG.png",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-20T02:57:52.885Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-20T11:25:18.503Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-20T02:57:52.885Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-20T11:25:18.503Z",
     "okRuns": 0
   }
 ]

@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-20T02:57:52.885Z",
+  "generatedAt": "2026-12-20T11:25:18.503Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
     "checked": 1296,
-    "ok": 1081,
+    "ok": 1070,
     "geoBlocked": 211,
-    "pending": 4,
-    "dead": 5,
+    "pending": 5,
+    "dead": 13,
     "promotedBackups": 0,
-    "restored": 5,
-    "quarantined": 58
+    "restored": 3,
+    "quarantined": 68
   },
   "deadReasons": {
-    "variante : HTTP 404": 1,
-    "HTTP 404": 2,
-    "segment : HTTP 404": 1,
+    "segment : HTTP 404": 5,
+    "HTTP 404": 6,
+    "CORS refusé pour l'appli Android": 1,
     "réponse qui n'est pas un flux HLS": 1
   },
   "geoBlocked": [
@@ -1171,22 +1171,6 @@
       "code": 403
     },
     {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Venus Media (1080p)",
-      "country": "PY",
-      "group": "Music",
-      "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1347,6 +1331,14 @@
       "code": 403
     },
     {
+      "name": "TRT Cocuk (1440p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "France 2",
       "country": "FR",
       "group": "France",
@@ -1459,10 +1451,26 @@
       "code": 403
     },
     {
+      "name": "CNA (360p)",
+      "country": "DZ",
+      "group": "Afrique",
+      "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "France 4 (1080p)",
       "country": "FR",
       "group": "France",
       "url": "https://sv1.data-stream.top/8c0a287e56a6e1843143904778be3775b4d3edd4fba4ffcc3f72638c7a71d4d4/hls/francetv4.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "ILTV (720p)",
+      "country": "FR",
+      "group": "France",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1559,14 +1567,6 @@
       "country": "CA",
       "group": "Canada",
       "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "RTB (360p)",
-      "country": "BF",
-      "group": "Afrique",
-      "url": "https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1709,74 +1709,146 @@
   ],
   "pending": [
     {
-      "name": "CMC-USA Country Music Channel (720p)",
+      "name": "Wipeout Xtra (1080p)",
       "country": "US",
       "group": "USA",
-      "url": "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8",
-      "reason": "HTTP 503",
+      "url": "https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Aqlvoy",
+      "country": "UZ",
+      "group": "Kids",
+      "url": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "variante : HTTP 503",
       "code": 503
     },
     {
-      "name": "Rwanda TV (480p)",
-      "country": "RW",
+      "name": "Balafon TV",
+      "country": "CM",
       "group": "Afrique",
-      "url": "http://197.243.19.131:1935/rtv25/rtv/chunklist.m3u8",
-      "reason": "délai dépassé"
+      "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
+      "reason": "HTTP 502",
+      "code": 502
     },
     {
-      "name": "KC2 (720p)",
-      "country": "RW",
-      "group": "Afrique",
-      "url": "http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Isibo TV",
-      "country": "RW",
-      "group": "Afrique",
-      "url": "https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8",
+      "name": "NHK World",
+      "country": "JP",
+      "group": "International",
+      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
       "reason": "délai dépassé"
     }
   ],
   "dead": [
     {
-      "name": "Morning Cloud TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "url": "https://livecdn.live247stream.com/mc/tv/playlist.m3u8",
-      "reason": "variante : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Dream Channel (1080p)",
-      "country": "CM",
-      "group": "Afrique",
-      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "TRT Diyanet Cocuk (720p)",
-      "country": "TR",
-      "group": "Kids",
-      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
+      "name": "Kayhan TV (720p)",
+      "country": "AF",
+      "group": "Music",
+      "url": "https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Esaie 45 Tele",
-      "country": "CG",
+      "name": "Ivoire Channel (720p)",
+      "country": "CI",
       "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
+      "url": "https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "PBC Tapesh TV (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "La Une",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "http://41.205.93.154/LA-UNE/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Afrik Info TV",
+      "country": "GN",
+      "group": "Afrique",
+      "url": "https://kali.vdopanel.com:3119/hybrid/play.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "RTB (360p)",
+      "country": "BF",
+      "group": "Afrique",
+      "url": "https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Seneweb TV",
+      "country": "SN",
+      "group": "Afrique",
+      "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Sportitalia Solocalcio (1080p)",
+      "country": "IT",
+      "group": "Sport",
+      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
+      "reason": "CORS refusé pour l'appli Android",
+      "code": 200
+    },
+    {
+      "name": "Champion TV",
+      "country": "CI",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
       "reason": "réponse qui n'est pas un flux HLS",
       "code": 200
     },
     {
-      "name": "SenJeunes TV (480p)",
-      "country": "SN",
-      "group": "Afrique",
-      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+      "name": "La Deux",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "http://41.205.93.154/TIPIK/index.m3u8",
       "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Totalmusic 80s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "TJK TV (1080p)",
+      "country": "TR",
+      "group": "Sport",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "reason": "segment : HTTP 404",
       "code": 404
     }
   ]
