@@ -1,18 +1,21 @@
 {
-  "generatedAt": "2026-12-19T20:44:34.920Z",
+  "generatedAt": "2026-12-20T02:57:52.885Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1288,
+    "checked": 1296,
     "ok": 1081,
-    "geoBlocked": 212,
-    "pending": 3,
-    "dead": 2,
+    "geoBlocked": 211,
+    "pending": 4,
+    "dead": 5,
     "promotedBackups": 0,
-    "restored": 10,
+    "restored": 5,
     "quarantined": 58
   },
   "deadReasons": {
-    "segment : HTTP 404": 2
+    "variante : HTTP 404": 1,
+    "HTTP 404": 2,
+    "segment : HTTP 404": 1,
+    "réponse qui n'est pas un flux HLS": 1
   },
   "geoBlocked": [
     {
@@ -484,14 +487,6 @@
       "country": "FR",
       "group": "France",
       "url": "http://145.239.5.177/148/index.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Pasiones Latin America (1080p)",
-      "country": "US",
-      "group": "Latino",
-      "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1008,6 +1003,14 @@
       "code": 403
     },
     {
+      "name": "Esport3 (1080p)",
+      "country": "ES",
+      "group": "Sport",
+      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+      "reason": "segment refusé (HTTP 403)",
+      "code": 403
+    },
+    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1165,6 +1168,14 @@
       "group": "Kids",
       "url": "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
       "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "TVI Ficcao (720p)",
+      "country": "PT",
+      "group": "Series",
+      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
     {
@@ -1448,26 +1459,10 @@
       "code": 403
     },
     {
-      "name": "CNA (360p)",
-      "country": "DZ",
-      "group": "Afrique",
-      "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "France 4 (1080p)",
       "country": "FR",
       "group": "France",
       "url": "https://sv1.data-stream.top/8c0a287e56a6e1843143904778be3775b4d3edd4fba4ffcc3f72638c7a71d4d4/hls/francetv4.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "ILTV (720p)",
-      "country": "FR",
-      "group": "France",
-      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1714,44 +1709,74 @@
   ],
   "pending": [
     {
-      "name": "Horoshee Kino (720p)",
-      "country": "RU",
-      "group": "Movies",
-      "url": "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
+      "name": "CMC-USA Country Music Channel (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    },
+    {
+      "name": "Rwanda TV (480p)",
+      "country": "RW",
+      "group": "Afrique",
+      "url": "http://197.243.19.131:1935/rtv25/rtv/chunklist.m3u8",
       "reason": "délai dépassé"
     },
     {
-      "name": "Minika Cocuk (720p)",
-      "country": "TR",
-      "group": "Kids",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
+      "name": "KC2 (720p)",
+      "country": "RW",
+      "group": "Afrique",
+      "url": "http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8",
+      "reason": "délai dépassé"
     },
     {
-      "name": "Minika Go (720p)",
-      "country": "TR",
-      "group": "Kids",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
+      "name": "Isibo TV",
+      "country": "RW",
+      "group": "Afrique",
+      "url": "https://5c46fa289c89f.streamlock.net/pub2live/myStream/playlist.m3u8",
+      "reason": "délai dépassé"
     }
   ],
   "dead": [
     {
-      "name": "Laura Dave Media TV (720p)",
+      "name": "Morning Cloud TV (720p)",
+      "country": "KE",
+      "group": "Afrique",
+      "url": "https://livecdn.live247stream.com/mc/tv/playlist.m3u8",
+      "reason": "variante : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Dream Channel (1080p)",
       "country": "CM",
       "group": "Afrique",
-      "url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
+      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "TRT Diyanet Cocuk (720p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Reino Infantil",
-      "country": "MZ",
+      "name": "Esaie 45 Tele",
+      "country": "CG",
       "group": "Afrique",
-      "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
-      "reason": "segment : HTTP 404",
+      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
+      "reason": "réponse qui n'est pas un flux HLS",
+      "code": 200
+    },
+    {
+      "name": "SenJeunes TV (480p)",
+      "country": "SN",
+      "group": "Afrique",
+      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     }
   ]

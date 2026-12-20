@@ -391,7 +391,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 503"
   },
   {
     "channel": {
@@ -418,7 +418,7 @@
     },
     "reason": "certificat invalide",
     "since": "2026-12-06T14:55:53.748Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "certificat invalide"
   },
   {
@@ -680,23 +680,8 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-18T21:27:14.897Z",
-    "okRuns": 0,
-    "lastReason": "CORS refusé pour l'appli Android"
-  },
-  {
-    "channel": {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-18T21:27:14.897Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-19T03:15:52.033Z",
     "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
+    "lastReason": "CORS refusé pour l'appli Android"
   },
   {
     "channel": {
@@ -710,23 +695,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
-  },
-  {
-    "channel": {
-      "name": "TJK TV (1080p)",
-      "country": "TR",
-      "group": "Sport",
-      "logo": "https://i.imgur.com/3zHdkYG.png",
-      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-19T03:15:52.033Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -744,19 +714,6 @@
   },
   {
     "channel": {
-      "name": "K24 (1080p)",
-      "country": "KE",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-19T16:18:05.540Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "RL PRO TV (480p)",
       "country": "CD",
       "group": "Afrique",
@@ -767,36 +724,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-19T16:18:05.540Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "réponse qui n'est pas un flux HLS"
-  },
-  {
-    "channel": {
-      "name": "NHK World",
-      "country": "JP",
-      "group": "International",
-      "logo": "",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-19T03:15:52.033Z"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-19T16:18:05.540Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-19T11:16:04.578Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-19T16:18:05.540Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -810,7 +739,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T20:44:34.920Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -824,6 +754,76 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T20:44:34.920Z",
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
+  },
+  {
+    "channel": {
+      "name": "Morning Cloud TV (720p)",
+      "country": "KE",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://livecdn.live247stream.com/mc/tv/playlist.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "variante : HTTP 404",
+    "since": "2026-12-20T02:57:52.885Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Dream Channel (1080p)",
+      "country": "CM",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-18T17:09:56.194Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-20T02:57:52.885Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "TRT Diyanet Cocuk (720p)",
+      "country": "TR",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/8PmXz9t.png",
+      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique-monde",
+      "restoredAt": "2026-12-18T21:27:14.897Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-20T02:57:52.885Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Esaie 45 Tele",
+      "country": "CG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-19T20:44:34.920Z"
+    },
+    "reason": "réponse qui n'est pas un flux HLS",
+    "since": "2026-12-20T02:57:52.885Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "SenJeunes TV (480p)",
+      "country": "SN",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-19T20:44:34.920Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-20T02:57:52.885Z",
     "okRuns": 0
   }
 ]
