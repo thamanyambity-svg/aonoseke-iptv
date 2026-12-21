@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-12-20T20:56:35.616Z",
+  "generatedAt": "2026-12-21T03:18:22.554Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1269,
-    "ok": 1076,
+    "checked": 1271,
+    "ok": 1091,
     "geoBlocked": 192,
-    "pending": 3,
-    "dead": 5,
+    "pending": 2,
+    "dead": 8,
     "promotedBackups": 0,
-    "restored": 7,
-    "quarantined": 82
+    "restored": 22,
+    "quarantined": 68
   },
   "deadReasons": {
-    "HTTP 404": 4,
-    "segment : HTTP 404": 1
+    "HTTP 404": 3,
+    "segment : HTTP 404": 4,
+    "délai dépassé": 1
   },
   "geoBlocked": [
     {
@@ -1555,18 +1556,46 @@
   ],
   "pending": [
     {
-      "name": "El Watania 1 (1080p)",
-      "country": "TN",
+      "name": "RL PRO TV (480p)",
+      "country": "CD",
       "group": "Afrique",
-      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR",
-      "reason": "délai dépassé"
+      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
+      "reason": "HTTP 502",
+      "code": 502
     },
     {
-      "name": "K24 (1080p)",
-      "country": "KE",
+      "name": "Esaie 45 Tele",
+      "country": "CG",
       "group": "Afrique",
-      "url": "https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8",
-      "reason": "délai dépassé"
+      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
+      "reason": "HTTP 502",
+      "code": 502
+    }
+  ],
+  "dead": [
+    {
+      "name": "Télé MB",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Outdoor Channel (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Tayari West TV (1080p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://stream.hydeinnovations.com/tarari-west/index.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
     },
     {
       "name": "NHK World",
@@ -1574,47 +1603,37 @@
       "group": "International",
       "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
       "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "ACTV (504p)",
-      "country": "BE",
-      "group": "France",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
     },
     {
-      "name": "Telesambre (504p)",
-      "country": "BE",
-      "group": "France",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Whiplash (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://cdn.whiplash.cc/whiplash/index.m3u8",
+      "name": "TRT Diyanet Cocuk (720p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Reino Infantil",
-      "country": "MZ",
-      "group": "Afrique",
-      "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+      "name": "La Une",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "http://41.205.93.154/LA-UNE/index.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "SenJeunes TV (480p)",
-      "country": "SN",
-      "group": "Afrique",
-      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
-      "reason": "HTTP 404",
+      "name": "Totalmusic 80s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "reason": "segment : HTTP 404",
       "code": 404
     }
   ]
