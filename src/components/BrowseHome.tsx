@@ -214,9 +214,9 @@ export function BrowseHome({ channels, isLoading, onSelect, onPlayFilm }: Browse
     onKeyDownRef.current = onKeyDown;
   });
   useEffect(() => {
-    const h = (e: KeyboardEvent): void => onKeyDownRef.current(e);
+    const h = (e: KeyboardEvent): void => { onKeyDownRef.current(e); };
     document.addEventListener('keydown', h);
-    return () => document.removeEventListener('keydown', h);
+    return () => { document.removeEventListener('keydown', h); };
   }, []);
 
   const goTo = (id: string): void => {
