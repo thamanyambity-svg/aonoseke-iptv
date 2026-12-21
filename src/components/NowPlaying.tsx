@@ -29,7 +29,7 @@ export function ProgramBar({ name }: { name: string }): JSX.Element | null {
       <button
         type="button"
         className="epg-pill"
-        onClick={() => setOpen((v) => !v)}
+        onClick={() => { setOpen((v) => !v); }}
         aria-expanded={open}
         aria-label={open ? 'Fermer le guide des programmes' : 'Ouvrir le guide des programmes'}
       >
@@ -49,7 +49,7 @@ export function ProgramBar({ name }: { name: string }): JSX.Element | null {
         <div className="epg-panel" role="region" aria-label="Guide des programmes">
           <div className="epg-panel-head">
             <span>Programme</span>
-            <button type="button" className="epg-close" onClick={() => setOpen(false)} aria-label="Fermer le guide"><X size={14} /></button>
+            <button type="button" className="epg-close" onClick={() => { setOpen(false); }} aria-label="Fermer le guide"><X size={14} /></button>
           </div>
           <ul className="epg-list">
             {list.map((p, i) => (

@@ -45,6 +45,6 @@ export function useMediaRemote(getVideo: () => HTMLVideoElement | null | undefin
       if (opt.arrowsSeek && (e.key === 'ArrowRight' || e.keyCode === 39)) { seek(SEEK_SECONDS); e.preventDefault(); }
     };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    return () => { window.removeEventListener('keydown', onKey); };
   }, []);
 }

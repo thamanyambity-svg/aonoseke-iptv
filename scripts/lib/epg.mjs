@@ -75,5 +75,6 @@ export function parseXmltv(xml, fromMs, toMs, wanted) {
 export function filesForCountry(country, available) {
   const cc = String(country ?? '').toUpperCase();
   const alias = cc === 'GB' ? 'UK' : cc;
-  return available.filter((f) => new RegExp(`^${alias}\\d+$`).test(f));
+  const digits = /^\d+$/;
+  return available.filter((f) => f.startsWith(alias) && digits.test(f.slice(alias.length)));
 }

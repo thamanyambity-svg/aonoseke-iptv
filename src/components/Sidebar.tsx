@@ -166,13 +166,13 @@ export function Sidebar({
       if (isPageKey(e) && !document.documentElement.classList.contains('tv-mode')) return;
       const { list, active, select, enabled } = zapRef.current;
       if (!enabled || !active || !list.length) return;
-      const i = active ? list.findIndex((c) => c.url === active.url && c.name === active.name) : -1;
+      const i = list.findIndex((c) => c.url === active.url && c.name === active.name);
       const step = action === 'channelUp' ? 1 : -1;
       const next = list[i < 0 ? (step === 1 ? 0 : list.length - 1) : (i + step + list.length) % list.length];
       if (next) { e.preventDefault(); select(next); }
     };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    return () => { window.removeEventListener('keydown', onKey); };
   }, []);
 
   const handleListKeyDown = useCallback((e: React.KeyboardEvent<HTMLDivElement>): void => {

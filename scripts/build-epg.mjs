@@ -13,6 +13,8 @@ const MAX_GZ = 60 * 1024 * 1024;
 const MAX_XML = 400 * 1024 * 1024; // taille maximale après décompression
 
 async function get(url, binary) {
+  // Garde-fou : on ne contacte que le serveur du guide (les noms de fichiers viennent de sa page d'index).
+  if (!url.startsWith(BASE)) throw new Error(`URL hors ${BASE}`);
   const res = await fetch(url, { signal: AbortSignal.timeout(120000), headers: { 'user-agent': 'aonoseke-epg/1.0' } });
   if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
   return binary ? Buffer.from(await res.arrayBuffer()) : res.text();
