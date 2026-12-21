@@ -1,19 +1,23 @@
 {
-  "generatedAt": "2026-12-21T13:52:56.989Z",
+  "generatedAt": "2026-12-21T23:55:51.044Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1285,
-    "ok": 1068,
-    "geoBlocked": 211,
-    "pending": 5,
-    "dead": 5,
+    "checked": 1284,
+    "ok": 1066,
+    "geoBlocked": 212,
+    "pending": 4,
+    "dead": 10,
     "promotedBackups": 0,
-    "restored": 4,
-    "quarantined": 69
+    "restored": 8,
+    "quarantined": 71
   },
   "deadReasons": {
-    "HTTP 404": 3,
-    "HTTP 502": 2
+    "domaine introuvable": 1,
+    "HTTP 502": 1,
+    "délai dépassé": 2,
+    "variante : HTTP 404": 1,
+    "segment : HTTP 404": 2,
+    "HTTP 404": 3
   },
   "geoBlocked": [
     {
@@ -477,14 +481,6 @@
       "country": "FR",
       "group": "France",
       "url": "http://145.239.5.177/148/index.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Pasiones Latin America (1080p)",
-      "country": "US",
-      "group": "Latino",
-      "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1137,6 +1133,14 @@
       "code": 403
     },
     {
+      "name": "TVI Ficcao (720p)",
+      "country": "PT",
+      "group": "Series",
+      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Venus Media (1080p)",
       "country": "PY",
       "group": "Music",
@@ -1703,9 +1707,48 @@
       "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
+    },
+    {
+      "name": "RTB (360p)",
+      "country": "BF",
+      "group": "Afrique",
+      "url": "https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
     }
   ],
   "pending": [
+    {
+      "name": "CNBC-e",
+      "country": "TR",
+      "group": "Business",
+      "url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
+      "reason": "erreur réseau (UND_ERR_SOCKET)"
+    },
+    {
+      "name": "Alhayat TV",
+      "country": "EG",
+      "group": "Afrique",
+      "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "BTV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "America TeVe",
+      "country": "US",
+      "group": "USA",
+      "url": "https://live.gideo.video/americateve2/master.m3u8",
+      "reason": "variante : HTTP 503",
+      "code": 503
+    }
+  ],
+  "dead": [
     {
       "name": "Harbin Movie Channel",
       "country": "CN",
@@ -1736,54 +1779,52 @@
       "reason": "délai dépassé"
     },
     {
-      "name": "Sensacion Costa",
-      "country": "CL",
-      "group": "Music",
-      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
-      "reason": "variante : HTTP 500",
-      "code": 500
-    }
-  ],
-  "dead": [
-    {
-      "name": "Cine Hispano (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
-      "reason": "HTTP 404",
+      "name": "Real Madrid TV (726p)",
+      "country": "ES",
+      "group": "Sport",
+      "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
+      "reason": "variante : HTTP 404",
       "code": 404
     },
     {
-      "name": "Cine Familiar (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
-      "reason": "HTTP 404",
+      "name": "Le Nouveau Manager TV",
+      "country": "BJ",
+      "group": "Afrique",
+      "url": "https://lnmlive.com/live/lnmtv.m3u8",
+      "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Ark TV (1080p)",
+      "name": "KRC TV",
       "country": "UG",
       "group": "Afrique",
-      "url": "https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8",
+      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "RL PRO TV (480p)",
-      "country": "CD",
+      "name": "Savane TV",
+      "country": "BF",
       "group": "Afrique",
-      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
+      "url": "https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
-      "name": "Esaie 45 Tele",
-      "country": "CG",
+      "name": "Chandel TV (720p)",
+      "country": "TG",
       "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
+      "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "AT5",
+      "country": "NL",
+      "group": "Netherlands",
+      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+      "reason": "segment : HTTP 404",
+      "code": 404
     }
   ]
 }
