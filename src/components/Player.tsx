@@ -10,6 +10,8 @@ import { logger } from '../utils/logger.ts';
 import { ErrorMessages } from '../utils/errors.ts';
 import { useAdMatrix } from '../hooks/useAdMatrix.ts';
 import type { JSX } from 'react';
+import { ProgramBar } from './NowPlaying.tsx';
+import { useMediaRemote } from '../hooks/useMediaRemote.ts';
 
 // Lazy load AdBanner component (non-critical)
 const AdBanner = lazy(() => import('./AdBanner.tsx').then(m => ({ default: m.AdBanner })));
@@ -25,9 +27,11 @@ function writeSubtitlePref(lang: string): void {
   try { localStorage.setItem(SUBTITLE_PREF_KEY, lang); } catch { /* mode privé */ }
 }
 
-export const Player: React.FC<PlayerProps> = ({ url, backups, onError }): JSX.Element => {
+export const Player: React.FC<PlayerProps> = ({ url, backups, channelName, remoteActive = true, onError }): JSX.Element => {
   const videoRef = useRef<HTMLVideoElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
+  // Télécommande : touches lecture/pause du direct (la liste de chaînes gère chaîne +/-).
+  useMediaRemote(() => videoRef.current, { enabled: remoteActive });
   const hlsRef = useRef<Hls | null>(null);
   // onError est lu via une ref : une fonction recréée à chaque rendu du parent
   // ne doit pas relancer la lecture (l'effet HLS ne dépend que de `url`).
@@ -280,6 +284,8 @@ export const Player: React.FC<PlayerProps> = ({ url, backups, onError }): JSX.El
         playsInline
         style={{ width: '100%', height: '100%', display: 'block' }}
       />
+
+      {channelName && <ProgramBar name={channelName} />}
 
       {isLoading && (
         <div className="loading-overlay">

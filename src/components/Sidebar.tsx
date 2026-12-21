@@ -13,6 +13,9 @@ import { countryFlag, COUNTRY_NAMES } from '../utils/appHelpers.ts';
 import { useFavoritesStore } from '../stores/favoritesStore.ts';
 import { usePlayerStore } from '../stores/playerStore.ts';
 import type { JSX } from 'react';
+import { NowLine } from './NowPlaying.tsx';
+import { epgKey } from '../lib/epg.ts';
+import { isPageKey, keyToDir, mediaKeyAction } from '../utils/spatialNav.ts';
 
 export { countryFlag } from '../utils/appHelpers.ts';
 
@@ -43,13 +46,15 @@ interface SidebarProps {
   error: string | null;
   banners: AdItem[];
   adsEnabled: boolean;
+  /** Les touches Chaîne +/− ne zappent que si une chaîne est en lecture au premier plan. */
+  zapEnabled?: boolean;
 }
 
 export function Sidebar({
   user, activeChannel, sidebarOpen, onToggleSidebar,
   onSelectChannel, onOpenProfile,
   channels, isLoading, loadError, onRetry,
-  banners, adsEnabled,
+  banners, adsEnabled, zapEnabled = false,
 }: SidebarProps): JSX.Element {
   const { favorites, toggleFavorite } = useFavoritesStore();
   const {
@@ -130,16 +135,18 @@ export function Sidebar({
   }, [groups, selectedGroup, setSelectedGroup]);
 
   const handleCountryKeyDown = useCallback((e: React.KeyboardEvent<HTMLDivElement>): void => {
-    if (e.key === 'ArrowLeft') { e.preventDefault(); prevCountry(); }
-    if (e.key === 'ArrowRight') { e.preventDefault(); nextCountry(); }
-    if (e.key === 'ArrowDown') { e.preventDefault(); categorySliderRef.current?.focus(); }
+    const dir = keyToDir(e.key, e.keyCode);
+    if (dir === 'left') { e.preventDefault(); prevCountry(); }
+    if (dir === 'right') { e.preventDefault(); nextCountry(); }
+    if (dir === 'down') { e.preventDefault(); categorySliderRef.current?.focus(); }
   }, [prevCountry, nextCountry]);
 
   const handleCategoryKeyDown = useCallback((e: React.KeyboardEvent<HTMLDivElement>): void => {
-    if (e.key === 'ArrowLeft') { e.preventDefault(); prevGroup(); }
-    if (e.key === 'ArrowRight') { e.preventDefault(); nextGroup(); }
-    if (e.key === 'ArrowUp') { e.preventDefault(); countrySliderRef.current?.focus(); }
-    if (e.key === 'ArrowDown') {
+    const dir = keyToDir(e.key, e.keyCode);
+    if (dir === 'left') { e.preventDefault(); prevGroup(); }
+    if (dir === 'right') { e.preventDefault(); nextGroup(); }
+    if (dir === 'up') { e.preventDefault(); countrySliderRef.current?.focus(); }
+    if (dir === 'down') {
       e.preventDefault();
       listRef.current?.focus();
       setFocusedIdx(0);
@@ -147,16 +154,38 @@ export function Sidebar({
     }
   }, [prevGroup, nextGroup]);
 
+  // Télécommande : touches Chaîne + / Chaîne − (ou Page haut/bas) zappent dans la liste affichée.
+  const zapRef = useRef({ list: filteredChannels, active: activeChannel, select: onSelectChannel, enabled: zapEnabled });
+  useEffect(() => { zapRef.current = { list: filteredChannels, active: activeChannel, select: onSelectChannel, enabled: zapEnabled }; });
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent): void => {
+      const action = mediaKeyAction(e);
+      if (action !== 'channelUp' && action !== 'channelDown') return;
+      if (e.target instanceof HTMLElement && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+      // Page haut/bas servent à défiler : ce ne sont des touches Chaîne que sur un téléviseur.
+      if (isPageKey(e) && !document.documentElement.classList.contains('tv-mode')) return;
+      const { list, active, select, enabled } = zapRef.current;
+      if (!enabled || !active || !list.length) return;
+      const i = list.findIndex((c) => c.url === active.url && c.name === active.name);
+      const step = action === 'channelUp' ? 1 : -1;
+      const next = list[i < 0 ? (step === 1 ? 0 : list.length - 1) : (i + step + list.length) % list.length];
+      if (next) { e.preventDefault(); select(next); }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => { window.removeEventListener('keydown', onKey); };
+  }, []);
+
   const handleListKeyDown = useCallback((e: React.KeyboardEvent<HTMLDivElement>): void => {
     if (!filteredChannels.length) return;
-    if (e.key === 'ArrowDown') {
+    const dir = keyToDir(e.key, e.keyCode);
+    if (dir === 'down') {
       e.preventDefault();
       setFocusedIdx((i) => {
         const next = Math.min(i + 1, filteredChannels.length - 1);
         itemRefs.current[next]?.scrollIntoView({ block: 'nearest' });
         return next;
       });
-    } else if (e.key === 'ArrowUp') {
+    } else if (dir === 'up') {
       e.preventDefault();
       setFocusedIdx((i) => {
         if (i <= 0) { categorySliderRef.current?.focus(); return -1; }
@@ -164,7 +193,7 @@ export function Sidebar({
         itemRefs.current[next]?.scrollIntoView({ block: 'nearest' });
         return next;
       });
-    } else if (e.key === 'Enter' && focusedIdx >= 0) {
+    } else if ((e.key === 'Enter' || e.keyCode === 13) && focusedIdx >= 0) {
       const picked = filteredChannels[focusedIdx];
       if (picked) onSelectChannel(picked);
     }
@@ -314,6 +343,7 @@ export function Sidebar({
                           </span>
                         )}
                       </div>
+                      <NowLine name={epgKey(channel)} />
                     </div>
                     <button className={`fav-btn${favorites.has(channel.url) ? ' favorited' : ''}`}
                       onClick={(e) => { e.stopPropagation(); toggleFavorite(channel.url); }}

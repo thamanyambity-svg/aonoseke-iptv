@@ -15,6 +15,10 @@ export interface Channel {
 export interface PlayerProps {
   url: string;
   backups?: string[] | undefined;
+  /** Nom de la chaîne en lecture (sert à retrouver son guide des programmes). */
+  channelName?: string | undefined;
+  /** false quand un film, le profil… est au premier plan : le lecteur ignore alors la télécommande. */
+  remoteActive?: boolean;
   onError?: (message: string) => void;
 }
 

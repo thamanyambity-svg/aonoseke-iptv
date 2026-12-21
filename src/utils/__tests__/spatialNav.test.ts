@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { moveInGrid, keyToDir, isBackKey } from '../spatialNav';
+import { moveInGrid, keyToDir, isBackKey, mediaKeyAction } from '../spatialNav';
 
 const rows = [1, 24, 8, 0, 5]; // bannière, 3 rangées, une rangée vide, une dernière
 
@@ -28,5 +28,31 @@ describe('touches', () => {
     expect(isBackKey({ key: 'Escape' })).toBe(true);
     expect(isBackKey({ key: 'Unidentified', keyCode: 10009 })).toBe(true);
     expect(isBackKey({ key: 'a' })).toBe(false);
+  });
+});
+
+describe('télécommandes : VIDAA / Hisense et autres', () => {
+  it('reconnaît la touche Retour de VIDAA (Backspace, code 8)', () => {
+    expect(isBackKey({ key: 'Backspace', keyCode: 8 })).toBe(true);
+    expect(isBackKey({ key: 'Unidentified', keyCode: 8 })).toBe(true);
+    expect(isBackKey({ key: 'XF86Back' })).toBe(true);
+    expect(isBackKey({ key: 'Unidentified', keyCode: 461 })).toBe(true);
+  });
+  it('retombe sur le code de touche quand `key` est absent', () => {
+    expect(keyToDir('Unidentified', 37)).toBe('left');
+    expect(keyToDir('Unidentified', 38)).toBe('up');
+    expect(keyToDir('Unidentified', 39)).toBe('right');
+    expect(keyToDir('Unidentified', 40)).toBe('down');
+    expect(keyToDir('Unidentified', 13)).toBeNull();
+  });
+  it('reconnaît lecture, pause, avance/retour rapide et chaînes', () => {
+    expect(mediaKeyAction({ key: 'Unidentified', keyCode: 415 })).toBe('play');
+    expect(mediaKeyAction({ key: 'Unidentified', keyCode: 19 })).toBe('pause');
+    expect(mediaKeyAction({ key: 'MediaPlayPause' })).toBe('toggle');
+    expect(mediaKeyAction({ key: 'Unidentified', keyCode: 417 })).toBe('seekForward');
+    expect(mediaKeyAction({ key: 'Unidentified', keyCode: 412 })).toBe('seekBack');
+    expect(mediaKeyAction({ key: 'Unidentified', keyCode: 427 })).toBe('channelUp');
+    expect(mediaKeyAction({ key: 'ChannelDown' })).toBe('channelDown');
+    expect(mediaKeyAction({ key: 'a', keyCode: 65 })).toBeNull();
   });
 });

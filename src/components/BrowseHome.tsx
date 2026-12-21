@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight, Play } from 'lucide-react';
 import { CinematicBg } from './CinematicBg.tsx';
 import { fetchPosters } from '../lib/posters.ts';
 import { fetchFilms } from '../lib/films.ts';
+import { epgKey } from '../lib/epg.ts';
 import { FilmsRow, FILMS_ID } from './FilmsRow.tsx';
 import type { Film } from '../lib/films.ts';
 import type { Poster } from '../lib/posters.ts';
@@ -12,6 +13,7 @@ import { buildHomeRows, pickFeatured } from '../utils/homeRows.ts';
 import { displayName, monogram } from '../utils/displayName.ts';
 import { keyToDir, moveInGrid } from '../utils/spatialNav.ts';
 import { countryFlag } from './Sidebar.tsx';
+import { NowLine } from './NowPlaying.tsx';
 import './BrowseHome.css';
 
 interface BrowseHomeProps {
@@ -56,6 +58,7 @@ function Poster({ channel, onSelect }: { channel: Channel; onSelect: (c: Channel
       </span>
       <span className="bh-card-name">{title}</span>
       <span className="bh-card-sub">{countryFlag(channel.country)} {channel.group}</span>
+      <NowLine name={epgKey(channel)} className="bh-card-now" />
     </button>
   );
 }
@@ -183,7 +186,7 @@ export function BrowseHome({ channels, isLoading, onSelect, onPlayFilm }: Browse
   }, [featured]);
 
   const onKeyDown = (e: KeyboardEvent): void => {
-    const dir = keyToDir(e.key);
+    const dir = keyToDir(e.key, e.keyCode);
     if (!dir || e.defaultPrevented) return;
     // Sans focus (corps de page), l'évènement ne passe pas par la page d'accueil : on l'écoute sur le document,
     // mais on ne touche pas aux touches venant d'ailleurs (fenêtre de film, lecteur, etc.).

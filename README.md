@@ -408,3 +408,14 @@ La rangée « Films libres » de l'accueil propose des films gratuits et légaux
 - Seuls les liens HTTPS vers archive.org sont acceptés (`src/lib/films.ts`).
 - Les licences CC BY imposent un crédit : il s'affiche sur la fiche du film.
 - Pour ajouter un film : vérifier sa licence ou son statut de domaine public, l'ajouter au fichier de sélection, relancer le script. Ne pas ajouter de film dont les droits sont incertains dans le pays visé (ex. Chaplin, Keaton ou _Metropolis_ sont protégés dans de nombreux pays).
+
+## Guide des programmes (EPG)
+
+`scripts/build-epg.mjs` construit `public/epg.json` (programmes des ~30 prochaines heures) à partir des guides XMLTV communautaires d'epgshare01.online, par pays, en associant les chaînes de `public/playlist.json` par leur nom (`scripts/lib/epg.mjs`). Le workflow « Guide des programmes » le relance deux fois par jour. Seules les chaînes dont le nom correspond ont un guide (environ 20 %) ; les autres n'affichent rien. L'interface montre « en ce moment » et une barre d'avancement sur les cartes et dans la liste, et un bandeau « maintenant / ensuite » avec la suite du programme dans le lecteur.
+
+## Télécommandes (VIDAA / Hisense, Tizen, webOS, Android TV)
+
+- Flèches (par `key` ou, à défaut, code 37-40), OK = Entrée.
+- Retour : Échap, **Backspace / code 8 (VIDAA)**, 461 (webOS/VIDAA), 10009 (Tizen), GoBack/BrowserBack (Android TV).
+- Lecture / pause (codes 415, 19, 179), avance/retour rapide ±10 s dans les films (417, 412), Chaîne + / − (427, 428, Page haut/bas) pour zapper dans la liste.
+- En mode TV, le repère de focus utilise `:focus` : les navigateurs d'avant Chrome 86 ne connaissent pas `:focus-visible` et abandonnaient toute la règle.
