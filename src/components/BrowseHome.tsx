@@ -185,9 +185,13 @@ export function BrowseHome({ channels, isLoading, onSelect, onPlayFilm }: Browse
     root.current?.querySelector<HTMLElement>('.bh-play')?.focus({ preventScroll: true });
   }, [featured]);
 
-  const onKeyDown = (e: React.KeyboardEvent<HTMLDivElement>): void => {
+  const onKeyDown = (e: KeyboardEvent): void => {
     const dir = keyToDir(e.key, e.keyCode);
-    if (!dir) return;
+    if (!dir || e.defaultPrevented) return;
+    // Sans focus (corps de page), l'évènement ne passe pas par la page d'accueil : on l'écoute sur le document,
+    // mais on ne touche pas aux touches venant d'ailleurs (fenêtre de film, lecteur, etc.).
+    const t = e.target as Node | null;
+    if (t && t !== document.body && t !== document.documentElement && !root.current?.contains(t)) return;
     // Dans le champ de recherche, gauche/droite déplacent le curseur : on ne les détourne pas.
     if ((dir === 'left' || dir === 'right') && e.target instanceof HTMLInputElement) return;
     const lines = grid();
@@ -208,6 +212,16 @@ export function BrowseHome({ channels, isLoading, onSelect, onPlayFilm }: Browse
     }
   };
 
+  const onKeyDownRef = useRef(onKeyDown);
+  useEffect(() => {
+    onKeyDownRef.current = onKeyDown;
+  });
+  useEffect(() => {
+    const h = (e: KeyboardEvent): void => { onKeyDownRef.current(e); };
+    document.addEventListener('keydown', h);
+    return () => { document.removeEventListener('keydown', h); };
+  }, []);
+
   const goTo = (id: string): void => {
     setActive(id);
     const host = root.current;
@@ -224,7 +238,7 @@ export function BrowseHome({ channels, isLoading, onSelect, onPlayFilm }: Browse
   const hero = featured ? displayName(featured.name) : null;
 
   return (
-    <div className="browse-home" ref={root} onKeyDown={onKeyDown}>
+    <div className="browse-home" ref={root}>
       <nav className="bh-topbar" aria-label="Catégories">
         <div className="bh-brand" aria-hidden="true"><span className="bh-brand-a">A</span>AONOSEKE</div>
         <div className="bh-chips">
