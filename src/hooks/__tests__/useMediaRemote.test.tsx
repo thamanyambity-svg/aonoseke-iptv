@@ -31,6 +31,13 @@ describe('useMediaRemote', () => {
     fireEvent.keyDown(window, { key: 'Unidentified', keyCode: 19 });
     expect(pause).toHaveBeenCalled();
   });
+  it('ignore la télécommande quand le lecteur n’est pas au premier plan', () => {
+    const { play, pause } = setup({ enabled: false });
+    fireEvent.keyDown(window, { key: 'Unidentified', keyCode: 415 });
+    fireEvent.keyDown(window, { key: 'Unidentified', keyCode: 19 });
+    expect(play).not.toHaveBeenCalled();
+    expect(pause).not.toHaveBeenCalled();
+  });
   it('direct : l’avance rapide ne saute pas dans la vidéo', () => {
     const { v } = setup();
     fireEvent.keyDown(window, { key: 'Unidentified', keyCode: 417 });

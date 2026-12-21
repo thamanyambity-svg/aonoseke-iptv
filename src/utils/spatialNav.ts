@@ -33,6 +33,10 @@ export function isBackKey(e: { key: string; keyCode?: number }): boolean {
 export type MediaKeyAction = 'toggle' | 'play' | 'pause' | 'seekBack' | 'seekForward' | 'channelUp' | 'channelDown';
 
 /** Touches multimédia et chaînes des télécommandes (VIDAA, Tizen, webOS, Android TV). */
+/** Page haut / Page bas (clavier ou télécommande). */
+export const isPageKey = (e: Pick<KeyboardEvent, 'key' | 'keyCode'>): boolean =>
+  e.key === 'PageUp' || e.key === 'PageDown' || e.keyCode === 33 || e.keyCode === 34;
+
 export function mediaKeyAction(e: { key: string; keyCode?: number }): MediaKeyAction | null {
   switch (e.key) {
     case 'MediaPlayPause': return 'toggle';

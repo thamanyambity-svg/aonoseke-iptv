@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-21T14:55:11.284Z",
+  "generatedAt": "2026-12-21T15:11:16.526Z",
   "channels": {
-    "One America News Network (720p)": [
-      [1797854400, 1797858000, "OAN News"],
+    "US|One America News Network (720p)": [
       [1797858000, 1797861600, "OAN News"],
       [1797861600, 1797865200, "OAN News"],
       [1797865200, 1797868800, "OAN News"],
@@ -34,10 +33,10 @@
       [1797958800, 1797962400, "OAN News"],
       [1797962400, 1797966000, "OAN News"],
       [1797966000, 1797969600, "OAN News"],
-      [1797969600, 1797973200, "OAN News 3pm ET / 12 pm PT"]
+      [1797969600, 1797973200, "OAN News 3pm ET / 12 pm PT"],
+      [1797973200, 1797976800, "OAN News"]
     ],
-    "Law & Crime (720p)": [
-      [1797854400, 1797858000, "Most Outrageous Crimes"],
+    "US|Law & Crime (720p)": [
       [1797858000, 1797861600, "Most Outrageous Crimes"],
       [1797861600, 1797863400, "Jail"],
       [1797863400, 1797865200, "Jail"],
@@ -79,10 +78,10 @@
       [1797960600, 1797962400, "Cops Reloaded"],
       [1797962400, 1797966000, "BodyCam by Law&Crime"],
       [1797966000, 1797969600, "BodyCam by Law&Crime"],
-      [1797969600, 1797973200, "BodyCam by Law&Crime"]
+      [1797969600, 1797973200, "BodyCam by Law&Crime"],
+      [1797973200, 1797976800, "Most Outrageous Crimes"]
     ],
-    "Newsy (1080p)": [
-      [1797854400, 1797858000, "Live: Morning Rush"],
+    "US|Newsy (1080p)": [
       [1797858000, 1797861600, "Live: Morning Rush"],
       [1797861600, 1797865200, "Live: Morning Rush"],
       [1797865200, 1797868800, "Live: Morning Rush"],
@@ -116,10 +115,10 @@
       [1797958800, 1797962400, "Live: Scripps News On The Scene"],
       [1797962400, 1797966000, "Live: Scripps News On The Scene"],
       [1797966000, 1797969600, "Live: Scripps News On The Scene"],
-      [1797969600, 1797973200, "Live: Scripps News On The Scene"]
+      [1797969600, 1797973200, "Live: Scripps News On The Scene"],
+      [1797973200, 1797976800, "Live: Scripps News On The Scene"]
     ],
-    "PBS Kids (720p)": [
-      [1797856200, 1797858000, "Curious George"],
+    "US|PBS Kids (720p)": [
       [1797858000, 1797859800, "Sesame Street"],
       [1797859800, 1797861600, "Phoebe & Jay"],
       [1797861600, 1797863400, "Work It Out Wombats!"],
@@ -178,10 +177,10 @@
       [1797964200, 1797966000, "Rosie's Rules"],
       [1797966000, 1797967800, "Phoebe & Jay"],
       [1797967800, 1797969600, "Xavier Riddle and the Secret Museum"],
-      [1797969600, 1797973200, "Wild Kratts: A Creature Christmas"]
+      [1797969600, 1797973200, "Wild Kratts: A Creature Christmas"],
+      [1797973200, 1797975000, "Alma's Way"]
     ],
-    "Comet (1080p)": [
-      [1797856200, 1797858000, "Paid Programming"],
+    "US|Comet (1080p)": [
       [1797858000, 1797859800, "Paid Programming"],
       [1797859800, 1797861600, "Tales From the Darkside"],
       [1797861600, 1797868800, "Gargoyles"],
@@ -216,10 +215,10 @@
       [1797958800, 1797962400, "Stargate SG-1"],
       [1797962400, 1797966000, "The Librarians"],
       [1797966000, 1797969600, "The Librarians"],
-      [1797969600, 1797973200, "Grimm"]
+      [1797969600, 1797973200, "Grimm"],
+      [1797973200, 1797976800, "Grimm"]
     ],
-    "Charge! (1080p)": [
-      [1797856200, 1797858000, "Paid Programming"],
+    "US|Charge! (1080p)": [
       [1797858000, 1797859800, "National News Desk"],
       [1797859800, 1797861600, "National News Desk"],
       [1797861600, 1797865200, "The District"],
@@ -255,10 +254,10 @@
       [1797958800, 1797962400, "CSI: NY"],
       [1797962400, 1797966000, "CSI: NY"],
       [1797966000, 1797969600, "CSI: Miami"],
-      [1797969600, 1797973200, "CSI: Miami"]
+      [1797969600, 1797973200, "CSI: Miami"],
+      [1797973200, 1797976800, "CSI: Miami"]
     ],
-    "UniMas (720p)": [
-      [1797856200, 1797858000, "El Chavo Animado"],
+    "US|UniMas (720p)": [
       [1797858000, 1797859800, "Vecinos"],
       [1797859800, 1797861600, "Vecinos"],
       [1797861600, 1797863400, "El Chapulín Colorado"],
@@ -300,8 +299,7 @@
       [1797962400, 1797969600, "Me atrevo a amarte"],
       [1797969600, 1797976800, "Qué bonito amor"]
     ],
-    "Ace TV (720p)": [
-      [1797854400, 1797858000, "Stoney Burke"],
+    "US|Ace TV (720p)": [
       [1797858000, 1797861600, "Heartland"],
       [1797861600, 1797865200, "Heartland"],
       [1797865200, 1797868800, "The Commish"],
@@ -334,10 +332,10 @@
       [1797958800, 1797962400, "The Listener"],
       [1797962400, 1797966000, "Heartland"],
       [1797966000, 1797969600, "Heartland"],
-      [1797969600, 1797973200, "Forensic Factor"]
+      [1797969600, 1797973200, "Forensic Factor"],
+      [1797973200, 1797976800, "The Listener"]
     ],
-    "World Channel (1080p)": [
-      [1797856980, 1797858000, "Short Program"],
+    "US|World Channel (1080p)": [
       [1797858000, 1797861600, "Nature"],
       [1797861600, 1797865200, "Finding Your Roots With Henry Louis Gates, Jr."],
       [1797865200, 1797872400, "Crime and Punishment in America"],
@@ -378,9 +376,10 @@
       [1797962400, 1797964200, "Compass Points From PBS News"],
       [1797964200, 1797966000, "Asia Insight"],
       [1797966000, 1797969600, "Craft in America"],
-      [1797969600, 1797973200, "Craft in America"]
+      [1797969600, 1797973200, "Craft in America"],
+      [1797973200, 1797976800, "Craft in America"]
     ],
-    "Nosey (1080p)": [
+    "US|Nosey (1080p)": [
       [1797850800, 1797865200, "Channel No Longer Available"],
       [1797865200, 1797879600, "Channel No Longer Available"],
       [1797879600, 1797894000, "Channel No Longer Available"],
@@ -391,8 +390,7 @@
       [1797951600, 1797966000, "Channel No Longer Available"],
       [1797966000, 1797980400, "Channel No Longer Available"]
     ],
-    "Vevo Pop (1080p)": [
-      [1797850800, 1797858000, "Coffee & Chill"],
+    "US|Vevo Pop (1080p)": [
       [1797858000, 1797861600, "Good Vibes"],
       [1797861600, 1797868800, "Today's Hits"],
       [1797868800, 1797872400, "DSCVR Artists to Watch 2027"],
@@ -419,10 +417,10 @@
       [1797958800, 1797962400, "Viral Hits"],
       [1797962400, 1797966000, "Hot New Hits"],
       [1797966000, 1797969600, "Best of 2026: Pop"],
-      [1797969600, 1797973200, "Today's Hits"]
+      [1797969600, 1797973200, "Today's Hits"],
+      [1797973200, 1797976800, "Love It Live: Pop"]
     ],
-    "Vevo R&B (1080p)": [
-      [1797854400, 1797858000, "R&B's Next New Wave"],
+    "US|Vevo R&B (1080p)": [
       [1797858000, 1797861600, "R&B Jams"],
       [1797861600, 1797865200, "Pure R&B"],
       [1797865200, 1797868800, "Alt R&B"],
@@ -453,10 +451,10 @@
       [1797958800, 1797962400, "Fresh Finds"],
       [1797962400, 1797966000, "R&B Replay"],
       [1797966000, 1797969600, "R&B Hits"],
-      [1797969600, 1797973200, "Viral Trends"]
+      [1797969600, 1797973200, "Viral Trends"],
+      [1797973200, 1797976800, "DSCVR R&B"]
     ],
-    "Vevo Hip Hop (1080p)": [
-      [1797854400, 1797858000, "West Coast Ride"],
+    "US|Vevo Hip Hop (1080p)": [
       [1797858000, 1797861600, "Trending Now"],
       [1797861600, 1797865200, "Fresh Raps"],
       [1797865200, 1797868800, "Focus Flow"],
@@ -489,10 +487,10 @@
       [1797962400, 1797964200, "Artist Spotlight: Public Enemy"],
       [1797964200, 1797966000, "Focus Flow"],
       [1797966000, 1797969600, "Hottest New Hip-Hop"],
-      [1797969600, 1797973200, "Hottest New Hip-Hop"]
+      [1797969600, 1797973200, "Hottest New Hip-Hop"],
+      [1797973200, 1797976800, "Love It Live Hip-Hop"]
     ],
-    "Vevo Latino (1080p)": [
-      [1797850800, 1797858000, "Café con Leche"],
+    "US|Vevo Latino (1080p)": [
       [1797858000, 1797861600, "DSCVR Latin"],
       [1797861600, 1797868800, "Today's Hits"],
       [1797868800, 1797872400, "Zona Tropical"],
@@ -516,10 +514,10 @@
       [1797955200, 1797958800, "Zona Tropical"],
       [1797958800, 1797966000, "Today's Latin Hits"],
       [1797966000, 1797969600, "New Latino Heat"],
-      [1797969600, 1797973200, "Trending Latino"]
+      [1797969600, 1797973200, "Trending Latino"],
+      [1797973200, 1797976800, "Love it Live: Latino"]
     ],
-    "Vevo Country (1080p)": [
-      [1797854400, 1797858000, "Love It Live: Country"],
+    "US|Vevo Country (1080p)": [
       [1797858000, 1797861600, "Mellow Mix"],
       [1797861600, 1797868800, "Top Country Hits"],
       [1797868800, 1797872400, "DSCVR Country"],
@@ -544,10 +542,10 @@
       [1797955200, 1797958800, "DSCVR Country"],
       [1797958800, 1797962400, "Feel Good Tunes"],
       [1797962400, 1797966000, "Country Rewind"],
-      [1797966000, 1797973200, "Top Country Hits"]
+      [1797966000, 1797973200, "Top Country Hits"],
+      [1797973200, 1797976800, "New & Approved"]
     ],
-    "Vevo '70s (1080p)": [
-      [1797854400, 1797858000, "Mellow and Melodic"],
+    "US|Vevo '70s (1080p)": [
       [1797858000, 1797865200, "Chartbusters!"],
       [1797865200, 1797868800, "'60s on '70s"],
       [1797868800, 1797876000, "Sounds of the Seventies"],
@@ -570,8 +568,7 @@
       [1797962400, 1797969600, "70s Reverb"],
       [1797969600, 1797976800, "Chartbusters!"]
     ],
-    "Vevo '80s (1080p)": [
-      [1797854400, 1797858000, "Relax and Rewind"],
+    "US|Vevo '80s (1080p)": [
       [1797858000, 1797865200, "Totally Hits"],
       [1797865200, 1797868800, "Ladies of the '80s"],
       [1797868800, 1797872400, "Live From the '80s"],
@@ -594,10 +591,10 @@
       [1797951600, 1797955200, "Ladies of the '80s"],
       [1797955200, 1797958800, "Live From the '80s"],
       [1797958800, 1797966000, "80s Strike Back"],
-      [1797966000, 1797973200, "Awesome Pop"]
+      [1797966000, 1797973200, "Awesome Pop"],
+      [1797973200, 1797976800, "Totally Hits"]
     ],
-    "Vevo '90s (1080p)": [
-      [1797850800, 1797858000, "90s Chill Morning"],
+    "US|Vevo '90s (1080p)": [
       [1797858000, 1797861600, "90s Country Classics"],
       [1797861600, 1797868800, "All-Out '90s"],
       [1797868800, 1797872400, "Left Of The Dial"],
@@ -624,8 +621,7 @@
       [1797966000, 1797969600, "'90s Rock/Alt Blend"],
       [1797969600, 1797976800, "Smash Hits!"]
     ],
-    "Vevo 2K (1080p)": [
-      [1797850800, 1797858000, "Morning Coffee"],
+    "US|Vevo 2K (1080p)": [
       [1797858000, 1797861600, "R&B Jams"],
       [1797861600, 1797865200, "2K Country"],
       [1797865200, 1797872400, "Hot 2K Videos"],
@@ -651,10 +647,10 @@
       [1797958800, 1797962400, "Alt to Rock"],
       [1797962400, 1797966000, "Top Hits"],
       [1797966000, 1797969600, "2K Boy Bands"],
-      [1797969600, 1797973200, "Live From the 2000s"]
+      [1797969600, 1797973200, "Live From the 2000s"],
+      [1797973200, 1797976800, "The Year In Music: 2006"]
     ],
-    "Real America's Voice (720p)": [
-      [1797850800, 1797858000, "Live: Daybreak"],
+    "US|Real America's Voice (720p)": [
       [1797858000, 1797865200, "Live: American Sunrise"],
       [1797865200, 1797872400, "Live: The War Room"],
       [1797872400, 1797879600, "Live: The Charlie Kirk Show"],
@@ -677,9 +673,10 @@
       [1797951600, 1797958800, "Live: The War Room"],
       [1797958800, 1797966000, "Live: The Charlie Kirk Show"],
       [1797966000, 1797969600, "Live: Human Events Daily"],
-      [1797969600, 1797973200, "Live: America's Voice Live"]
+      [1797969600, 1797973200, "Live: America's Voice Live"],
+      [1797973200, 1797976800, "Live: Bolling!"]
     ],
-    "Salem News Channel (1080p)": [
+    "US|Salem News Channel (1080p)": [
       [1797850800, 1797861600, "Hugh Hewitt Show"],
       [1797861600, 1797872400, "The Mike Gallagher Show"],
       [1797872400, 1797883200, "The Dennis Prager Show"],
@@ -700,8 +697,7 @@
       [1797958800, 1797969600, "The Dennis Prager Show"],
       [1797969600, 1797976800, "America First: Sebastian Gorka"]
     ],
-    "The Nest": [
-      [1797856200, 1797858000, "Paid Programming"],
+    "US|The Nest": [
       [1797858000, 1797859800, "Paid Programming"],
       [1797859800, 1797861600, "Paid Programming"],
       [1797861600, 1797865200, "Hoarders"],
@@ -743,10 +739,10 @@
       [1797962400, 1797964200, "Cajun Pawn Stars"],
       [1797964200, 1797966000, "Cajun Pawn Stars"],
       [1797966000, 1797969600, "Ice Road Truckers"],
-      [1797969600, 1797973200, "Ice Road Truckers"]
+      [1797969600, 1797973200, "Ice Road Truckers"],
+      [1797973200, 1797976800, "Ice Road Truckers"]
     ],
-    "Create (1080p)": [
-      [1797856200, 1797858000, "Fons & Porter's Love of Quilting"],
+    "US|Create (1080p)": [
       [1797858000, 1797859800, "This Old House"],
       [1797859800, 1797861600, "Ask This Old House"],
       [1797861600, 1797863400, "Dining With the Chef"],
@@ -810,10 +806,10 @@
       [1797966000, 1797967800, "The Garage With Steve Butler"],
       [1797967800, 1797969600, "J Schwanke's Life in Bloom"],
       [1797969600, 1797971400, "100 Days, Drinks, Dishes & Destinations"],
-      [1797971400, 1797973200, "Cook's Country"]
+      [1797971400, 1797973200, "Cook's Country"],
+      [1797973200, 1797975000, "Pati's Mexican Table"]
     ],
-    "Rev'n": [
-      [1797856200, 1797858000, "Hooked on Dirt"],
+    "US|Rev'n": [
       [1797858000, 1797859800, "Superlift's Off-Road Adventures"],
       [1797859800, 1797861600, "Dream Car Garage"],
       [1797861600, 1797863400, "Motorhead Garage"],
@@ -868,9 +864,10 @@
       [1797964200, 1797966000, "Laura McKenzie's Traveler"],
       [1797966000, 1797967800, "Let's Take It Outside With Misty Wells"],
       [1797967800, 1797969600, "Road Trip Masters"],
-      [1797969600, 1797973200, "Wiseguy"]
+      [1797969600, 1797973200, "Wiseguy"],
+      [1797973200, 1797975000, "Operation Repo"]
     ],
-    "Movies!": [
+    "US|Movies!": [
       [1797851400, 1797862800, "Doctor Dolittle"],
       [1797862800, 1797870600, "Top Hat"],
       [1797870600, 1797878700, "In the Good Old Summertime"],
@@ -887,8 +884,7 @@
       [1797963900, 1797971400, "Good News"],
       [1797971400, 1797979500, "Easter Parade"]
     ],
-    "Biz TV (1080p)": [
-      [1797856200, 1797858000, "Daily Flash"],
+    "US|Biz TV (1080p)": [
       [1797858000, 1797859800, "Coffee With America"],
       [1797859800, 1797861600, "BTV: Business Television"],
       [1797861600, 1797865200, "Financial Issues"],
@@ -932,10 +928,10 @@
       [1797957000, 1797958800, "The Tech Show"],
       [1797958800, 1797966000, "Financial Exchange"],
       [1797966000, 1797969600, "The Ramsey Show"],
-      [1797969600, 1797973200, "Financial Issues"]
+      [1797969600, 1797973200, "Financial Issues"],
+      [1797973200, 1797976800, "Sportswrap"]
     ],
-    "Right Now TV (720p)": [
-      [1797856200, 1797858000, "Screen Chatter"],
+    "US|Right Now TV (720p)": [
       [1797858000, 1797859800, "The Outdoorsman"],
       [1797859800, 1797861600, "Whitetail Diaries"],
       [1797861600, 1797863400, "1Standard Fishing"],
@@ -993,7 +989,7 @@
       [1797969600, 1797971400, "World Poker Tour"],
       [1797971400, 1797975000, "United Fight Alliance"]
     ],
-    "DangerTV (720p)": [
+    "US|DangerTV (720p)": [
       [1797857460, 1797859320, "Outback Rangers"],
       [1797859320, 1797861240, "Outback Rangers"],
       [1797861240, 1797863040, "Fight to Survive"],
@@ -1042,7 +1038,7 @@
       [1797967560, 1797971340, "Human Prey"],
       [1797971340, 1797975000, "Emergency Rescue: Air, Land and Sea"]
     ],
-    "ESPN8: The Ocho (1080p)": [
+    "US|ESPN8: The Ocho (1080p)": [
       [1797855660, 1797861300, "Great American Events"],
       [1797861300, 1797863040, "The Story of Spikeball"],
       [1797863040, 1797869820, "World Axe Throwing League"],
@@ -1080,8 +1076,7 @@
       [1797968580, 1797972900, "Great American Events"],
       [1797972900, 1797976440, "Great American Events"]
     ],
-    "Billiard TV (1080p)": [
-      [1797849000, 1797858000, "Pro Billiards Series"],
+    "US|Billiard TV (1080p)": [
       [1797858000, 1797865200, "2026 Predator Pro Billiard Series: Rome"],
       [1797865200, 1797868800, "Mosconi Cup Highlights"],
       [1797868800, 1797872400, "Mosconi Cup Highlights"],
@@ -1104,7 +1099,7 @@
       [1797966000, 1797971400, "Vietnam Open Billiards"],
       [1797971400, 1797976800, "Vietnam Open Billiards"]
     ],
-    "Tastemade Travel (1080p)": [
+    "US|Tastemade Travel (1080p)": [
       [1797850800, 1797897600, "Gordon Ramsay's Road Trip"],
       [1797897600, 1797901200, "Gordon Ramsay's Road Trip"],
       [1797901200, 1797904800, "Gordon Ramsay's Road Trip"],
@@ -1118,8 +1113,7 @@
       [1797930000, 1797933600, "Gordon Ramsay's Road Trip"],
       [1797933600, 1797980400, "Gordon Ramsay's Road Trip"]
     ],
-    "AMG TV (1080p)": [
-      [1797854400, 1797858000, "Daytime"],
+    "US|AMG TV (1080p)": [
       [1797858000, 1797861600, "Bloom"],
       [1797861600, 1797865200, "Life.Style.Live!"],
       [1797865200, 1797868800, "Daily Flash"],
@@ -1160,9 +1154,10 @@
       [1797966000, 1797967800, "Small Town Big Deal"],
       [1797967800, 1797969600, "Street Magic"],
       [1797969600, 1797971400, "Business First With Angela Miles"],
-      [1797971400, 1797973200, "Daily Flash"]
+      [1797971400, 1797973200, "Daily Flash"],
+      [1797973200, 1797975000, "Elizabeth Stanton's Great Big World"]
     ],
-    "NBC Sports NOW (1080p)": [
+    "US|NBC Sports NOW (1080p)": [
       [1797854400, 1797861600, "Live: PFT Live"],
       [1797861600, 1797872400, "Live: The Dan Patrick Show"],
       [1797872400, 1797876000, "Live: Not So Fast With Pabst & Perloff"],
@@ -1185,10 +1180,10 @@
       [1797948000, 1797958800, "Live: The Dan Patrick Show"],
       [1797958800, 1797962400, "Live: Not So Fast With Pabst & Perloff"],
       [1797962400, 1797969600, "PFT Live"],
-      [1797969600, 1797973200, "Fanta in 60"]
+      [1797969600, 1797973200, "Fanta in 60"],
+      [1797973200, 1797976800, "Chris Simms Unbuttoned"]
     ],
-    "AWE Plus (720p)": [
-      [1797856200, 1797858000, "Private Islands"],
+    "US|AWE Plus (720p)": [
       [1797858000, 1797861600, "Road Less Traveled"],
       [1797861600, 1797863400, "Distant Shores"],
       [1797863400, 1797865200, "Top Travel"],
@@ -1236,10 +1231,10 @@
       [1797964200, 1797966000, "Global Passport"],
       [1797966000, 1797969600, "5 Star Getaways"],
       [1797969600, 1797971400, "Travel Thru History"],
-      [1797971400, 1797973200, "Selling Yachts"]
+      [1797971400, 1797973200, "Selling Yachts"],
+      [1797973200, 1797976800, "Road Less Traveled"]
     ],
-    "DraftKings Network (1080p)": [
-      [1797854400, 1797858000, "South Beach Sessions With Dan Le Batard"],
+    "US|DraftKings Network (1080p)": [
       [1797858000, 1797865200, "Nothing Personal with David Samson"],
       [1797865200, 1797868800, "South Beach Sessions With Dan Le Batard"],
       [1797868800, 1797879600, "The Dan Le Batard Show"],
@@ -1262,10 +1257,10 @@
       [1797955200, 1797966000, "The Dan Le Batard Show"],
       [1797966000, 1797969600, "Football America"],
       [1797969600, 1797971400, "Ross Tucker Football Podcast"],
-      [1797971400, 1797973200, "Ross Tucker Even Money"]
+      [1797971400, 1797973200, "Ross Tucker Even Money"],
+      [1797973200, 1797984000, "The Dan Le Batard Show"]
     ],
-    "NBC Comedy Vault (1080p)": [
-      [1797857280, 1797858660, "Will & Grace"],
+    "US|NBC Comedy Vault (1080p)": [
       [1797858660, 1797860100, "Will & Grace"],
       [1797860100, 1797861480, "Will & Grace"],
       [1797861480, 1797862860, "Will & Grace"],
@@ -1347,9 +1342,10 @@
       [1797967500, 1797968940, "Will & Grace"],
       [1797968940, 1797970320, "Will & Grace"],
       [1797970320, 1797971700, "Will & Grace"],
-      [1797971700, 1797973140, "Will & Grace"]
+      [1797971700, 1797973140, "Will & Grace"],
+      [1797973140, 1797974520, "Will & Grace"]
     ],
-    "Universal Crime (1080p)": [
+    "US|Universal Crime (1080p)": [
       [1797854640, 1797859560, "Columbo"],
       [1797859560, 1797866100, "Columbo"],
       [1797866100, 1797872820, "Columbo"],
@@ -1372,7 +1368,7 @@
       [1797965520, 1797971760, "Columbo"],
       [1797971760, 1797976620, "Columbo"]
     ],
-    "Stories by AMC": [
+    "US|Stories by AMC": [
       [1797856200, 1797859260, "True Crime Story: Citizen Detective"],
       [1797859260, 1797862440, "True Crime Story: Citizen Detective"],
       [1797862440, 1797865560, "True Crime Story: Citizen Detective"],
@@ -1415,9 +1411,10 @@
       [1797961020, 1797964200, "Ministry of Evil: The Twisted Cult of Tony Alamo"],
       [1797964200, 1797967320, "Ministry of Evil: The Twisted Cult of Tony Alamo"],
       [1797967320, 1797970560, "Ministry of Evil: The Twisted Cult of Tony Alamo"],
-      [1797970560, 1797973620, "Stuck With You"]
+      [1797970560, 1797973620, "Stuck With You"],
+      [1797973620, 1797976620, "Stuck With You"]
     ],
-    "MagellanTV Now (1080p)": [
+    "US|MagellanTV Now (1080p)": [
       [1797857100, 1797860940, "Baboon Bandits"],
       [1797860940, 1797864780, "Animal Doctors"],
       [1797864780, 1797868620, "Antarctica"],
@@ -1477,7 +1474,7 @@
       [1797966540, 1797970380, "Animal Doctors"],
       [1797970380, 1797974220, "Antarctica"]
     ],
-    "MovieSphere Gold (1080p)": [
+    "US|MovieSphere Gold (1080p)": [
       [1797854400, 1797862500, "Frank and Jesse"],
       [1797862500, 1797869820, "Jericho"],
       [1797869820, 1797878160, "The Duel"],
@@ -1497,8 +1494,7 @@
       [1797963180, 1797971520, "Conan the Barbarian"],
       [1797971520, 1797980220, "Gods of Egypt"]
     ],
-    "ACC Digital Network (1080p)": [
-      [1797850800, 1797858000, "Basketball Replay"],
+    "US|ACC Digital Network (1080p)": [
       [1797858000, 1797863400, "Basketball Replay"],
       [1797863400, 1797870600, "Basketball Replay"],
       [1797870600, 1797877800, "Basketball Replay"],
@@ -1519,10 +1515,14 @@
         "2022 Women's Lacrosse Championship -- Boston College vs. North Carolina"
       ],
       [1797953340, 1797962340, "2022 Men's Lacrosse Championship -- Virginia vs. Syracuse"],
-      [1797962340, 1797973140, "2022 Softball Championship -- Clemson vs. Florida State"]
+      [1797962340, 1797973140, "2022 Softball Championship -- Clemson vs. Florida State"],
+      [
+        1797973140,
+        1797982140,
+        "2022 Women's Lacrosse Championship -- Boston College vs. North Carolina"
+      ]
     ],
-    "CBS Sports Golazo Network (720p)": [
-      [1797854400, 1797858000, "CBS Sports Golazo Matchday"],
+    "US|CBS Sports Golazo Network (720p)": [
       [1797858000, 1797865200, "Morning Footy"],
       [1797865200, 1797872400, "Morning Footy"],
       [1797872400, 1797874200, "Golazo Network Update"],
@@ -1555,9 +1555,10 @@
       [1797958800, 1797960600, "Golazo Network Update"],
       [1797960600, 1797962400, "Golazo Network Update"],
       [1797962400, 1797969600, "Morning Footy"],
-      [1797969600, 1797973200, "90 in 60"]
+      [1797969600, 1797973200, "90 in 60"],
+      [1797973200, 1797976800, "90 in 60"]
     ],
-    "CBS Sports HQ (1080p)": [
+    "US|CBS Sports HQ (1080p)": [
       [1797829200, 1797861600, "Scoreboard Final"],
       [1797861600, 1797868800, "Live: Morning Boxscore"],
       [1797868800, 1797872400, "Live: What 2 Watch"],
@@ -1572,9 +1573,10 @@
       [1797948000, 1797955200, "Live: Morning Boxscore"],
       [1797955200, 1797958800, "Live: What 2 Watch"],
       [1797958800, 1797969600, "Live: Just Football"],
-      [1797969600, 1797973200, "Live: This Just In"]
+      [1797969600, 1797973200, "Live: This Just In"],
+      [1797973200, 1797980400, "Live: CBS Sports HQ Spotlight"]
     ],
-    "Kartoon Channel! (1080p)": [
+    "US|Kartoon Channel! (1080p)": [
       [1797857700, 1797859200, "Rainbow Rangers"],
       [1797859200, 1797861300, "Thomas Edison's Secret Lab"],
       [1797861300, 1797863100, "Shaq's Garage"],
@@ -1662,8 +1664,7 @@
       [1797972000, 1797972600, "The Twisted Tales of Felix the Cat"],
       [1797972600, 1797975000, "Kid's Planet"]
     ],
-    "News12+ Long Island (1080p)": [
-      [1797856200, 1797858000, "News 12 Long Island"],
+    "US|News12+ Long Island (1080p)": [
       [1797858000, 1797859800, "News 12 Long Island"],
       [1797859800, 1797861600, "News 12 Long Island"],
       [1797861600, 1797863400, "News 12 Long Island"],
@@ -1727,9 +1728,10 @@
       [1797966000, 1797967800, "News 12 Long Island"],
       [1797967800, 1797969600, "News 12 Long Island"],
       [1797969600, 1797971400, "News 12 Long Island"],
-      [1797971400, 1797973200, "News 12 Long Island"]
+      [1797971400, 1797973200, "News 12 Long Island"],
+      [1797973200, 1797975000, "News 12 Long Island"]
     ],
-    "The Archive (1080p)": [
+    "US|The Archive (1080p)": [
       [1797857340, 1797864300, "The Inventor"],
       [1797864300, 1797871320, "My Zoe"],
       [1797871320, 1797877200, "Jane"],
@@ -1749,8 +1751,7 @@
       [1797965760, 1797972480, "The Last Fling"],
       [1797972480, 1797979140, "The Seduction of Gina"]
     ],
-    "America's Test Kitchen (1080p)": [
-      [1797856020, 1797857760, "America's Test Kitchen"],
+    "US|America's Test Kitchen (1080p)": [
       [1797857760, 1797859920, "America's Test Kitchen"],
       [1797859920, 1797861660, "America's Test Kitchen"],
       [1797861660, 1797863340, "America's Test Kitchen"],
@@ -1814,8 +1815,7 @@
       [1797970500, 1797972240, "America's Test Kitchen"],
       [1797972240, 1797973980, "America's Test Kitchen Presents"]
     ],
-    "Estrella News (1080p)": [
-      [1797856200, 1797858000, "Cierre de edición"],
+    "US|Estrella News (1080p)": [
       [1797858000, 1797859800, "En vivo"],
       [1797859800, 1797861600, "24 horas"],
       [1797861600, 1797863400, "Buenas noticias"],
@@ -1878,10 +1878,10 @@
       [1797966000, 1797967800, "Live: 24 horas"],
       [1797967800, 1797969600, "24 horas"],
       [1797969600, 1797971400, "Live: Noticias 62 Los Ángeles"],
-      [1797971400, 1797973200, "En vivo"]
+      [1797971400, 1797973200, "En vivo"],
+      [1797973200, 1797975000, "Live: 24 horas"]
     ],
-    "MBC America (1080p)": [
-      [1797853500, 1797858000, "Music Core"],
+    "US|MBC America (1080p)": [
       [1797858000, 1797860400, "Blessing of the Sea"],
       [1797860400, 1797863100, "The Second Husband"],
       [1797863100, 1797865500, "Family Register"],
@@ -1916,10 +1916,10 @@
       [1797958200, 1797961500, "Good Day"],
       [1797961500, 1797962400, "Filler 'Everyday Evenings'"],
       [1797962400, 1797968100, "MSTOREBUY Home Shopping"],
-      [1797968100, 1797973200, "Music Core"]
+      [1797968100, 1797973200, "Music Core"],
+      [1797973200, 1797974700, "Reel Talk"]
     ],
-    "Positiv TV (1080p)": [
-      [1797856200, 1797858000, "Paid Programming"],
+    "US|Positiv TV (1080p)": [
       [1797858000, 1797859800, "CSN Mint - 2027 Silver Eagles MS70 Early Release Presale"],
       [1797859800, 1797861600, "The Aging Brain"],
       [1797861600, 1797863400, "The Gospel with Michael Kotch"],
@@ -1947,8 +1947,7 @@
       [1797960600, 1797969600, "The Mighty Macs"],
       [1797969600, 1797978600, "Christmas Oranges"]
     ],
-    "Scripps News (1080p)": [
-      [1797854400, 1797858000, "Live: Morning Rush"],
+    "US|Scripps News (1080p)": [
       [1797858000, 1797861600, "Live: Morning Rush"],
       [1797861600, 1797865200, "Live: Morning Rush"],
       [1797865200, 1797868800, "Live: Morning Rush"],
@@ -1982,10 +1981,10 @@
       [1797958800, 1797962400, "Live: Scripps News On The Scene"],
       [1797962400, 1797966000, "Live: Scripps News On The Scene"],
       [1797966000, 1797969600, "Live: Scripps News On The Scene"],
-      [1797969600, 1797973200, "Live: Scripps News On The Scene"]
+      [1797969600, 1797973200, "Live: Scripps News On The Scene"],
+      [1797973200, 1797976800, "Live: Scripps News On The Scene"]
     ],
-    "Court TV (1080p)": [
-      [1797854400, 1797858000, "Accomplice to Murder, With Vinnie Politan"],
+    "US|Court TV (1080p)": [
       [1797858000, 1797861600, "VPI: Vinnie Politan Investigates"],
       [1797861600, 1797865200, "Sidebar With Jesse Weber"],
       [1797865200, 1797868800, "BodyCam by Law&Crime"],
@@ -2017,10 +2016,10 @@
       [1797958800, 1797962400, "Killer Cases"],
       [1797962400, 1797966000, "Killer Cases"],
       [1797966000, 1797969600, "Killer Cases"],
-      [1797969600, 1797973200, "48 Hours"]
+      [1797969600, 1797973200, "48 Hours"],
+      [1797973200, 1797976800, "48 Hours"]
     ],
-    "ABC News Live (720p)": [
-      [1797856200, 1797858000, "Good Morning America First Look"],
+    "US|ABC News Live (720p)": [
       [1797858000, 1797863400, "ABC News Live First"],
       [1797863400, 1797865200, "ABC News Live First"],
       [1797865200, 1797867000, "ABC News Live First"],
@@ -2072,10 +2071,10 @@
       [1797966000, 1797967800, "ABC News Live"],
       [1797967800, 1797969600, "ABC News Live"],
       [1797969600, 1797971400, "ABC News Live"],
-      [1797971400, 1797973200, "ABC News Live"]
+      [1797971400, 1797973200, "ABC News Live"],
+      [1797973200, 1797975000, "ABC News Live Reports"]
     ],
-    "Great Entertainment Television (720p)": [
-      [1797856200, 1797858000, "Joseph Prince"],
+    "US|Great Entertainment Television (720p)": [
       [1797858000, 1797859800, "Through the Bible With Les Feldick"],
       [1797859800, 1797861600, "Discovering the Jewish Jesus With Rabbi Kirt Schneider"],
       [1797861600, 1797865200, "Psych"],
@@ -2113,10 +2112,10 @@
       [1797958800, 1797962400, "The Rockford Files"],
       [1797962400, 1797966000, "Walker, Texas Ranger"],
       [1797966000, 1797969600, "Walker, Texas Ranger"],
-      [1797969600, 1797973200, "Walker, Texas Ranger"]
+      [1797969600, 1797973200, "Walker, Texas Ranger"],
+      [1797973200, 1797976800, "Walker, Texas Ranger"]
     ],
-    "CNN (1080p)": [
-      [1797854400, 1797858000, "Live: CNN News Central"],
+    "US|CNN (1080p)": [
       [1797858000, 1797861600, "Live: CNN News Central"],
       [1797861600, 1797865200, "Live: CNN News Central"],
       [1797865200, 1797868800, "Live: The Situation Room"],
@@ -2148,10 +2147,10 @@
       [1797958800, 1797962400, "Live: Inside Politics With Dana Bash"],
       [1797962400, 1797966000, "Live: CNN News Central"],
       [1797966000, 1797969600, "Live: CNN News Central"],
-      [1797969600, 1797973200, "Live: CNN News Central"]
+      [1797969600, 1797973200, "Live: CNN News Central"],
+      [1797973200, 1797976800, "Live: The Arena With Kasie Hunt"]
     ],
-    "Racer Network (1080p)": [
-      [1797854400, 1797858000, "2026 Best of GAA Classic Car Auctions"],
+    "US|Racer Network (1080p)": [
       [1797858000, 1797859800, "Joy of Racing With Robb Holland"],
       [1797859800, 1797861600, "Fix It With Ms. A"],
       [1797861600, 1797863400, "Sam's Garage"],
@@ -2207,10 +2206,10 @@
       [1797958800, 1797962400, "Vicari Auction Show"],
       [1797962400, 1797966000, "Vicari Auction Show"],
       [1797966000, 1797969600, "Vicari Auction Show"],
-      [1797969600, 1797973200, "Vicari Auction Show"]
+      [1797969600, 1797973200, "Vicari Auction Show"],
+      [1797973200, 1797976800, "Vicari Auction Show"]
     ],
-    "NBA TV (1080p)": [
-      [1797856200, 1797858000, "Full Court"],
+    "US|NBA TV (1080p)": [
       [1797858000, 1797859800, "Full Court"],
       [1797859800, 1797861600, "Full Court"],
       [1797861600, 1797863400, "Full Court"],
@@ -2247,9 +2246,10 @@
       [1797955200, 1797962400, "Live: NBA G League Basketball"],
       [1797962400, 1797964200, "Inside Practice"],
       [1797964200, 1797971400, "Live: NBA G League Basketball"],
-      [1797971400, 1797973200, "Inside Practice"]
+      [1797971400, 1797973200, "Inside Practice"],
+      [1797973200, 1797980400, "Live: NBA G League Basketball"]
     ],
-    "Tennis Channel (1080p)": [
+    "US|Tennis Channel (1080p)": [
       [1797850800, 1797859800, "Australian Open Encore"],
       [1797859800, 1797872400, "Australian Open Encore"],
       [1797872400, 1797890400, "Australian Open Encore"],
@@ -2265,8 +2265,7 @@
       [1797958800, 1797967800, "Australian Open Encore"],
       [1797967800, 1797984000, "Australian Open Encore"]
     ],
-    "Game Show Network (720p)": [
-      [1797856200, 1797858000, "Chain Reaction"],
+    "US|Game Show Network (720p)": [
       [1797858000, 1797859800, "Catch 21"],
       [1797859800, 1797861600, "Catch 21"],
       [1797861600, 1797863400, "Cash Cab"],
@@ -2322,10 +2321,10 @@
       [1797966000, 1797967800, "Wheel of Fortune"],
       [1797967800, 1797969600, "Wheel of Fortune"],
       [1797969600, 1797971400, "Jeopardy!"],
-      [1797971400, 1797973200, "Jeopardy!"]
+      [1797971400, 1797973200, "Jeopardy!"],
+      [1797973200, 1797975000, "Master Minds"]
     ],
-    "Tastemade (1080p)": [
-      [1797854400, 1797858000, "Jamie Oliver Cooks the Mediterranean"],
+    "US|Tastemade (1080p)": [
       [1797858000, 1797861600, "Jamie Oliver Cooks the Mediterranean"],
       [1797861600, 1797865200, "Jamie Oliver Cooks the Mediterranean"],
       [1797865200, 1797865920, "Struggle Meals"],
@@ -2388,10 +2387,10 @@
       [1797966000, 1797967800, "Barbecue: Smoke Out"],
       [1797967800, 1797969600, "Barbecue: Smoke Out"],
       [1797969600, 1797971400, "Barbecue: Smoke Out"],
-      [1797971400, 1797973200, "Barbecue: Smoke Out"]
+      [1797971400, 1797973200, "Barbecue: Smoke Out"],
+      [1797973200, 1797975000, "Barbecue: Smoke Out"]
     ],
-    "Free Speech TV (720p)": [
-      [1797854400, 1797858000, "Gay USA"],
+    "US|Free Speech TV (720p)": [
       [1797858000, 1797861600, "Democracy Now!"],
       [1797861600, 1797863400, "ResisterHood: Dr. Jean"],
       [1797863400, 1797865200, "ResisterHood: Margaret Morrison"],
@@ -2436,9 +2435,10 @@
       [1797964200, 1797966000, "Al Jazeera Presents: Sense of Community"],
       [1797966000, 1797967800, "Al Jazeera Presents: All Hail the Planet"],
       [1797967800, 1797969600, "Al Jazeera Presents: All Hail the Planet"],
-      [1797969600, 1797973200, "The Rick Smith Show"]
+      [1797969600, 1797973200, "The Rick Smith Show"],
+      [1797973200, 1797975000, "Rising up for Justice With Sonali"]
     ],
-    "Newsmax TV (720p)": [
+    "US|Newsmax TV (720p)": [
       [1797854400, 1797861600, "Live: Wake Up America"],
       [1797861600, 1797872400, "Live: National Report"],
       [1797872400, 1797879600, "Live: Bianca Across the Nation"],
@@ -2462,9 +2462,10 @@
       [1797940800, 1797948000, "Live: Wake Up America"],
       [1797948000, 1797958800, "Live: National Report"],
       [1797958800, 1797966000, "Live: Bianca Across the Nation"],
-      [1797966000, 1797973200, "Live: American Agenda"]
+      [1797966000, 1797973200, "Live: American Agenda"],
+      [1797973200, 1797976800, "Live: The Record With Greta Van Susteren"]
     ],
-    "Bloomberg": [
+    "US|Bloomberg": [
       [1797850800, 1797861600, "Live: Bloomberg Surveillance"],
       [1797861600, 1797872400, "Live: Bloomberg Markets"],
       [1797872400, 1797879600, "Live: Bloomberg: Balance of Power"],
@@ -2486,8 +2487,7 @@
       [1797958800, 1797966000, "Live: Bloomberg: Balance of Power"],
       [1797966000, 1797976800, "Live: Bloomberg Markets"]
     ],
-    "The Word Network (1080p)": [
-      [1797854400, 1797858000, "Your Health With Dr. Richard and Cindy Becker"],
+    "US|The Word Network (1080p)": [
       [1797858000, 1797859800, "Lawson Perdue"],
       [1797859800, 1797861600, "Neuro Q"],
       [1797861600, 1797863400, "Joseph Prince"],
@@ -2547,10 +2547,10 @@
       [1797964200, 1797966000, "Elevation Church with Steven Furtick"],
       [1797966000, 1797969600, "Campmeeting"],
       [1797969600, 1797971400, "Through the Bible With Les Feldick"],
-      [1797971400, 1797973200, "Sonoran Secret"]
+      [1797971400, 1797973200, "Sonoran Secret"],
+      [1797973200, 1797975000, "Water for Life"]
     ],
-    "BYU TV (1080p)": [
-      [1797856080, 1797858000, "BYU Devotional Address"],
+    "US|BYU TV (1080p)": [
       [1797858000, 1797861600, "The Fixers"],
       [1797861600, 1797864600, "Highway to Heaven"],
       [1797864600, 1797866160, "Holly Hobbie"],
@@ -2592,8 +2592,7 @@
       [1797966000, 1797969600, "Lark Rise to Candleford"],
       [1797969600, 1797975780, "The Christmas Candle"]
     ],
-    "Impact Network (720p)": [
-      [1797856200, 1797858000, "Operation Smile"],
+    "US|Impact Network (720p)": [
       [1797858000, 1797859800, "The Potter's Touch Classics With Bishop T.D. Jakes"],
       [1797859800, 1797861600, "Enjoying Everyday Life With Joyce Meyer"],
       [1797861600, 1797863400, "Discovering the Jewish Jesus"],
@@ -2652,10 +2651,10 @@
       [1797964200, 1797966000, "International Fellowship of Christians & Jews"],
       [1797966000, 1797969600, "Inspiration Ministries Campmeeting"],
       [1797969600, 1797971400, "Wiley Jackson"],
-      [1797971400, 1797973200, "International Fellowship of Christians & Jews"]
+      [1797971400, 1797973200, "International Fellowship of Christians & Jews"],
+      [1797973200, 1797975000, "Newton Media: Get Involved"]
     ],
-    "Mega TV (1080p)": [
-      [1797854400, 1797858000, "De buena fuente"],
+    "US|Mega TV (1080p)": [
       [1797858000, 1797861600, "Sánchez Grass en América"],
       [1797861600, 1797865200, "Primetime"],
       [1797865200, 1797868800, "Al Ritmo de Esta Noche tu Night"],
@@ -2687,10 +2686,10 @@
       [1797958800, 1797962400, "Bayly"],
       [1797962400, 1797966000, "Al borde del abismo"],
       [1797966000, 1797969600, "Teresa"],
-      [1797969600, 1797973200, "Al Ritmo de Esta Noche tu Night"]
+      [1797969600, 1797973200, "Al Ritmo de Esta Noche tu Night"],
+      [1797973200, 1797976800, "Vecinos"]
     ],
-    "Estrella TV (1080p)": [
-      [1797854400, 1797858000, "Retofamosos"],
+    "US|Estrella TV (1080p)": [
       [1797858000, 1797865200, "¡Cómo hay gente sinvergüenza!"],
       [1797865200, 1797876000, "Don Cheto al aire"],
       [1797876000, 1797883200, "Inspiración"],
@@ -2723,10 +2722,10 @@
       [1797944400, 1797951600, "Juana Gallo"],
       [1797951600, 1797962400, "Don Cheto al aire"],
       [1797962400, 1797969600, "Juego de héroes"],
-      [1797969600, 1797973200, "Mi sueño es bailar"]
+      [1797969600, 1797973200, "Mi sueño es bailar"],
+      [1797973200, 1797976800, "Rica, famosa, latina"]
     ],
-    "TUDN (1080p)": [
-      [1797854400, 1797858000, "Liga MX en 60"],
+    "US|TUDN (1080p)": [
       [1797858000, 1797861600, "La jugada"],
       [1797861600, 1797865200, "Liga MX Femenil en 60"],
       [1797865200, 1797868800, "La jugada"],
@@ -2758,11 +2757,10 @@
       [1797958800, 1797962400, "UEFA Champions League en 60"],
       [1797962400, 1797966000, "Línea de cuatro"],
       [1797966000, 1797969600, "Contacto deportivo"],
-      [1797969600, 1797973200, "Liga MX en 60"]
+      [1797969600, 1797973200, "Liga MX en 60"],
+      [1797973200, 1797976800, "Liga MX en 60"]
     ],
-    "Das Erste (1080p)": [
-      [1797850800, 1797858000, "ARD-Mittagsmagazin"],
-      [1797858000, 1797858180, "Tagesschau"],
+    "DE|Das Erste (1080p)": [
       [1797858180, 1797863400, "Oh Tannenbaum"],
       [1797863400, 1797868800, "Weihnachten ... ohne mich, mein Schatz!"],
       [1797868800, 1797869700, "Tagesschau"],
@@ -2810,7 +2808,7 @@
       [1797969600, 1797972300, "Charité 1831"],
       [1797972300, 1797975000, "Charité 1831"]
     ],
-    "Dokusat (1080p)": [
+    "DE|Dokusat (1080p)": [
       [1797829200, 1797866100, "Teleshopping"],
       [1797866100, 1797870000, "Tiere vor der Kamera – Die Nächte der Tasmanischen Teufel"],
       [1797870000, 1797874200, "Tiere vor der Kamera – Keas – Spaßvögel in Neuseeland"],
@@ -2835,10 +2833,10 @@
       [1797964800, 1797966900, "Teleshopping"],
       [1797966900, 1797968700, "Münzengalerie Reppa"],
       [1797968700, 1797971400, "Malcolm Douglas – Wege in die Einsamkeit"],
-      [1797971400, 1797973500, "Münzengalerie Reppa"]
+      [1797971400, 1797973500, "Münzengalerie Reppa"],
+      [1797973500, 1797977700, "Teleshopping"]
     ],
-    "KiKA (1080p)": [
-      [1797856800, 1797858600, "Die Regeln von Floor"],
+    "DE|KiKA (1080p)": [
       [1797858600, 1797861600, "Schloss Einstein – Erfurt"],
       [1797861600, 1797864600, "Der Wächter des Zauberwaldes"],
       [1797864600, 1797866100, "Lassie"],
@@ -2905,8 +2903,7 @@
       [1797966600, 1797969600, "Die WG – Girls am Gletscher"],
       [1797969600, 1798002000, "Sendepause"]
     ],
-    "RiC (1080p)": [
-      [1797856200, 1797858000, "Landmaus und Stadtmaus auf Reisen"],
+    "DE|RiC (1080p)": [
       [1797858000, 1797859800, "@dventurers – Mission Zeitreise"],
       [1797859800, 1797861600, "Crocadoo – Die coolen Krokos kommen"],
       [1797861600, 1797863400, "Ivanhoe"],
@@ -2955,10 +2952,10 @@
       [1797960600, 1797962400, "Cosmo & Wanda – Wenn Elfen helfen"],
       [1797962400, 1797966000, "Infomercial"],
       [1797966000, 1797969600, "Infomercial"],
-      [1797969600, 1797973200, "Infomercial"]
+      [1797969600, 1797973200, "Infomercial"],
+      [1797973200, 1797976800, "Infomercial"]
     ],
-    "Tagesschau24": [
-      [1797850800, 1797858000, "ARD-Mittagsmagazin"],
+    "DE|Tagesschau24": [
       [1797858000, 1797876000, "Tagesschau-Nachrichten"],
       [1797876000, 1797876480, "Tagesschau in Einfacher Sprache"],
       [1797876480, 1797879600, "Tagesschau-Nachrichten"],
@@ -2995,10 +2992,10 @@
       [1797966900, 1797967800, "tagesschau24 TOP-THEMA"],
       [1797967800, 1797970500, "ARD Jahresrückblick 2026"],
       [1797970500, 1797970620, "Tagesschau"],
-      [1797970620, 1797973320, "Polarlichter über Deutschland"]
+      [1797970620, 1797973320, "Polarlichter über Deutschland"],
+      [1797973320, 1797975000, "Das Gipfeltreffen – Best of 2025"]
     ],
-    "WELT": [
-      [1797856200, 1797858000, "WELT-Spezial"],
+    "DE|WELT": [
       [1797858000, 1797859200, "WELT Newsroom"],
       [1797859200, 1797859800, "WELT Newsroom"],
       [1797859800, 1797861600, "WELT Newsroom"],
@@ -3094,9 +3091,10 @@
       [1797965100, 1797966600, "Die Welt am Abend"],
       [1797966600, 1797966900, "Meine WELT – Meine Meinung zum Tag"],
       [1797966900, 1797970200, "Spacetime"],
-      [1797970200, 1797973500, "Spacetime: Simulierte Welten – Die Berechnung der Wirklichkeit"]
+      [1797970200, 1797973500, "Spacetime: Simulierte Welten – Die Berechnung der Wirklichkeit"],
+      [1797973500, 1797976800, "Artemis II – Zum Mond und zurück"]
     ],
-    "DMF (1080p)": [
+    "DE|DMF (1080p)": [
       [1797857100, 1797864000, "Die Försterchristel"],
       [1797864000, 1797872100, "Teleshopping"],
       [1797872100, 1797878700, "Unsere tollen Tanten"],
@@ -3120,11 +3118,10 @@
       [1797950400, 1797958800, "Teleshopping"],
       [1797958800, 1797965100, "Die tollen Tanten schlagen zu"],
       [1797965100, 1797966900, "Teleshopping"],
-      [1797966900, 1797973500, "Tante Trude aus Buxtehude"]
+      [1797966900, 1797973500, "Tante Trude aus Buxtehude"],
+      [1797973500, 1797978900, "Teleshopping"]
     ],
-    "AT5": [
-      [1797857580, 1797858000, "Het Verkeer"],
-      [1797858000, 1797858660, "AT5 Nieuws"],
+    "NL|AT5": [
       [1797858660, 1797859740, "Het Gesprek met de Burgemeester"],
       [1797859740, 1797860220, "Special"],
       [1797860220, 1797860640, "Het Verkeer"],
@@ -3268,9 +3265,10 @@
       [1797970500, 1797972060, "Straten van Amsterdam"],
       [1797972060, 1797972300, "Het Verkeer"],
       [1797972300, 1797972720, "Amsterdam Informeert"],
-      [1797972720, 1797973200, "AT5-panel"]
+      [1797972720, 1797973200, "AT5-panel"],
+      [1797973200, 1797974160, "AT5 Nieuws"]
     ],
-    "Dance Television (1080p)": [
+    "NL|Dance Television (1080p)": [
       [1797856320, 1797859860, "Dave Winnel - Armada Invites - Amsterdam"],
       [1797859860, 1797863100, "Sebastien Leger: Elrow Ibiza (Spain)"],
       [1797863100, 1797866880, "BLOND:ISH B2B YokoO"],
@@ -3309,9 +3307,10 @@
       ],
       [1797958560, 1797962580, "Thomas Schumacher: Ritter Butzke on Tour"],
       [1797962580, 1797966120, "Nastia"],
-      [1797966120, 1797973500, "Adam Beyer: Loveland Festival - Amsterdam (Netherlands)"]
+      [1797966120, 1797973500, "Adam Beyer: Loveland Festival - Amsterdam (Netherlands)"],
+      [1797973500, 1797977160, "Nastia"]
     ],
-    "Esport3 (1080p)": [
+    "ES|Esport3 (1080p)": [
       [1797852300, 1797858900, "Lliga Prime Futsal"],
       [1797858900, 1797862200, "Billar a 3 bandes"],
       [1797862200, 1797863100, "Temps de neu"],
@@ -3354,7 +3353,7 @@
       [1797969300, 1797971400, "La frontal"],
       [1797971400, 1797976800, "Tot Costa"]
     ],
-    "Real Madrid TV (726p)": [
+    "ES|Real Madrid TV (726p)": [
       [1797857700, 1797867000, "Hoy jugamos"],
       [1797867000, 1797872400, "Cazador blanco"],
       [1797872400, 1797879600, "Hoy jugamos"],
@@ -3376,8 +3375,7 @@
       [1797964200, 1797971400, "Real Madrid conecta"],
       [1797971400, 1797977400, "El patrullero"]
     ],
-    "WildEarth (1080p)": [
-      [1797856200, 1797858000, "Safari+"],
+    "ZA|WildEarth (1080p)": [
       [1797858000, 1797861600, "KenyaLIVE Afternoon"],
       [1797861600, 1797872400, "SafariLIVE Sunset"],
       [1797872400, 1797874200, "Safari+"],
@@ -3402,8 +3400,7 @@
       [1797962400, 1797964200, "Safari+"],
       [1797964200, 1797975000, "SafariLIVE Sunrise"]
     ],
-    "SABC 1 (720p)": [
-      [1797856140, 1797857940, "Get Real"],
+    "ZA|SABC 1 (720p)": [
       [1797857940, 1797859740, "Trace Your Roots"],
       [1797859740, 1797861540, "Deal Or No Deal SA"],
       [1797861540, 1797863340, "She is DJ"],
@@ -3457,7 +3454,7 @@
       [1797967920, 1797971400, "Top Billing"],
       [1797971400, 1797978600, "The Social Network"]
     ],
-    "SABC 2": [
+    "ZA|SABC 2": [
       [1797840000, 1797868740, "Test Series"],
       [1797868740, 1797870600, "Cricket South Africa Vs England..."],
       [1797870600, 1797872340, "Nuus"],
@@ -3500,8 +3497,7 @@
       [1797967800, 1797969600, "Leihlo La Sechaba"],
       [1797969600, 1797976800, "Something Borrowed"]
     ],
-    "SABC 3 (576i)": [
-      [1797854400, 1797858000, "It's Topical"],
+    "ZA|SABC 3 (576i)": [
       [1797858000, 1797859800, "Ghostwriter"],
       [1797859800, 1797863400, "The Insider SA"],
       [1797863400, 1797867000, "Crazy About You"],
@@ -3532,9 +3528,10 @@
       [1797962340, 1797964200, "News @ 20:00"],
       [1797964200, 1797967800, "Father Brown"],
       [1797967800, 1797971400, "Top Gear: The Worst Car in History"],
-      [1797971400, 1797973200, "AfriMaxx"]
+      [1797971400, 1797973200, "AfriMaxx"],
+      [1797973200, 1797976800, "LFCTV"]
     ],
-    "Soweto TV (576p)": [
+    "ZA|Soweto TV (576p)": [
       [1797854400, 1797865200, "Just Music"],
       [1797865200, 1797867000, "Dlala Nge Ringas"],
       [1797867000, 1797868800, "Lumumba's Africa"],
@@ -3577,10 +3574,10 @@
       [1797962400, 1797966000, "Apostle Ebenezer Ndlovu"],
       [1797966000, 1797967800, "Eliny'Ithuba"],
       [1797967800, 1797969600, "SA Inc"],
-      [1797969600, 1797973200, "Apostle Mohlala"]
+      [1797969600, 1797973200, "Apostle Mohlala"],
+      [1797973200, 1797976800, "Ezakithi"]
     ],
-    "Tshwane TV (576p)": [
-      [1797850800, 1797858000, "TUT Radio- Soshanguve"],
+    "ZA|Tshwane TV (576p)": [
       [1797858000, 1797865200, "TUT-Tshwane FM Live"],
       [1797865200, 1797867000, "Cosmological Arguments"],
       [1797867000, 1797870600, "UBN"],
@@ -3606,10 +3603,10 @@
       [1797960600, 1797962400, "Gospel Songs"],
       [1797962400, 1797966000, "Apostle Ebenezer Ndlovu"],
       [1797966000, 1797969600, "UNISA Radio Live Broadcast"],
-      [1797969600, 1797973200, "UBN"]
+      [1797969600, 1797973200, "UBN"],
+      [1797973200, 1797976800, "Filler"]
     ],
-    "Cape Town TV (576p)": [
-      [1797856200, 1797858000, "Prefects"],
+    "ZA|Cape Town TV (576p)": [
       [1797858000, 1797859800, "TED Talks"],
       [1797859800, 1797861600, "The Crash Course"],
       [1797861600, 1797865200, "Homegrown"],
@@ -3624,7 +3621,7 @@
       [1797886800, 1797890400, "Democracy Now"],
       [1797971400, 1797978600, "Human Resources: Social..."]
     ],
-    "SABC News": [
+    "ZA|SABC News": [
       [1797854400, 1797865200, "SA Today"],
       [1797865200, 1797879600, "The Full View"],
       [1797879600, 1797886800, "The Late Edition"],
@@ -3638,9 +3635,10 @@
       [1797937200, 1797940800, "The Business Agenda"],
       [1797940800, 1797951600, "SA Today"],
       [1797951600, 1797966000, "The Full View"],
-      [1797966000, 1797973200, "The Late Edition"]
+      [1797966000, 1797973200, "The Late Edition"],
+      [1797973200, 1797976800, "The Full View"]
     ],
-    "BBC Four (720p)": [
+    "UK|BBC Four (720p)": [
       [1797852600, 1797874200, "..programmes start at 7.00pm"],
       [1797874200, 1797879480, "..programmes start at 7.00pm"],
       [1797879480, 1797879600, "This is BBC Four"],
@@ -3664,7 +3662,7 @@
       [1797969600, 1797972600, "One Foot in the Grave: The Man in the Long Black Coat"],
       [1797972600, 1797975600, "Victoria Wood's All Day Breakfast"]
     ],
-    "NOW 90s00s (1080p)": [
+    "UK|NOW 90s00s (1080p)": [
       [1797847200, 1797861000, "It Spent HOW Long At No.1 ?!"],
       [1797861000, 1797861600, "A Million Love Songs!"],
       [1797861600, 1797895800, "NOW 100 Hits : Power Ballads!"],
@@ -3684,7 +3682,7 @@
       [1797967800, 1797969600, "Don't Stop Movin!"],
       [1797969600, 1797980700, "00s No 1 Dance with Robin Banks"]
     ],
-    "France 4 (1080p)": [
+    "FR|France 4 (1080p)": [
       [1797856200, 1797860340, "La nuit avant Noël au pays des merveilles"],
       [1797860340, 1797861360, "Grizzy et les lemmings"],
       [1797861360, 1797861900, "Grizzy et les lemmings"],
@@ -3800,7 +3798,7 @@
       [1797966000, 1797972000, "La folle aventure de Louis de Funès"],
       [1797972000, 1797980700, "Charlie Chaplin, le génie de la liberté"]
     ],
-    "France 5 (720p)": [
+    "FR|France 5 (720p)": [
       [1797856500, 1797860400, "Documentaire histoire"],
       [1797860400, 1797866700, "Rendez-vous en terre inconnue"],
       [1797866700, 1797867600, "C dans l'air l'invité"],
@@ -3882,7 +3880,7 @@
       [1797966300, 1797972600, "Rendez-vous en terre inconnue"],
       [1797972600, 1797975900, "Science grand format"]
     ],
-    "TFX (720p)": [
+    "FR|TFX (720p)": [
       [1797855600, 1797858900, "Les frères Scott"],
       [1797858900, 1797862200, "Les frères Scott"],
       [1797862200, 1797865500, "Les frères Scott"],
@@ -3917,8 +3915,7 @@
       [1797969900, 1797970200, "Petits plats en équilibre"],
       [1797970200, 1797978900, "Love Actually"]
     ],
-    "TF1 Séries Films": [
-      [1797857700, 1797858000, "Petits plats en équilibre"],
+    "FR|TF1 Séries Films": [
       [1797858000, 1797861000, "Beverly Hills"],
       [1797861000, 1797864000, "Beverly Hills"],
       [1797864000, 1797867000, "Beverly Hills"],
@@ -3956,10 +3953,10 @@
       [1797962700, 1797966000, "Beverly Hills"],
       [1797966000, 1797969900, "Beverly Hills"],
       [1797969900, 1797970200, "Petits plats en équilibre"],
-      [1797970200, 1797973500, "Camping Paradis"]
+      [1797970200, 1797973500, "Camping Paradis"],
+      [1797973500, 1797976800, "Camping Paradis"]
     ],
-    "Equidia (1080p)": [
-      [1797857700, 1797858600, "Le live du Quinté+"],
+    "FR|Equidia (1080p)": [
       [1797858600, 1797882900, "Le grand direct"],
       [1797882900, 1797892800, "LGD 100% Internet"],
       [1797892800, 1797898800, "Au Coeur Des Courses"],
@@ -3974,8 +3971,7 @@
       [1797933600, 1797969600, "Le grand direct"],
       [1797969600, 1797979200, "LGD 100% Internet"]
     ],
-    "Nollywood TV (720p)": [
-      [1797856200, 1797858120, "Les Hommes de Lagos : Nouvelle génération"],
+    "FR|Nollywood TV (720p)": [
       [1797858120, 1797865260, "Soeur porteuse"],
       [1797865260, 1797870540, "Le lien du sang"],
       [1797870540, 1797870720, "Nollywoodtv Clips"],
@@ -4049,7 +4045,7 @@
       [1797967860, 1797969900, "Les Hommes de Lagos : Nouvelle génération"],
       [1797969900, 1797975540, "Un incroyable Noël"]
     ],
-    "France 2": [
+    "FR|France 2": [
       [1797857400, 1797866100, "Casino Royale"],
       [1797866100, 1797869700, "Affaire conclue, tout le monde a quelque chose à vendre"],
       [1797869700, 1797872160, "Affaire conclue, tout le monde a quelque chose à vendre"],
@@ -4101,7 +4097,7 @@
       [1797969840, 1797970200, "Basique, l'essentiel de la musique"],
       [1797970200, 1797978000, "Prodiges"]
     ],
-    "TMC": [
+    "FR|TMC": [
       [1797852600, 1797858900, "Trois frères, Noël et une maison"],
       [1797858900, 1797859200, "Petits plats en équilibre"],
       [1797859200, 1797862200, "Le big bêtisier"],
@@ -4130,7 +4126,7 @@
       [1797966600, 1797968700, "Quotidien, deuxième partie"],
       [1797968700, 1797971100, "Quotidien"]
     ],
-    "Trace Latina (1080p)": [
+    "FR|Trace Latina (1080p)": [
       [1797849900, 1797861600, "Fuego play"],
       [1797861600, 1797864300, "Top 10 Caliente"],
       [1797864300, 1797865200, "Hits Non Stop"],
@@ -4159,9 +4155,10 @@
       [1797962400, 1797966000, "Hits Non Stop"],
       [1797966000, 1797969600, "Novedades"],
       [1797969600, 1797972300, "Stream it"],
-      [1797972300, 1797973200, "Hits Non Stop"]
+      [1797972300, 1797973200, "Hits Non Stop"],
+      [1797973200, 1797976800, "Hits Non Stop"]
     ],
-    "Cannes Lerins TV (1080p)": [
+    "FR|Cannes Lerins TV (1080p)": [
       [1797854400, 1797868800, "Lérins Pédagogie"],
       [1797868800, 1797879600, "Direct Lérins"],
       [1797879600, 1797894000, "Rétro Lérins"],
@@ -4172,7 +4169,7 @@
       [1797955200, 1797966000, "Direct Lérins"],
       [1797966000, 1797980400, "Rétro Lérins"]
     ],
-    "viàMaTélé": [
+    "FR|viàMaTélé": [
       [
         1797854400,
         1797862200,
@@ -4234,11 +4231,10 @@
       [1797966000, 1797968100, "Le journal"],
       [1797968100, 1797969600, "Showcase"],
       [1797969600, 1797971700, "Le journal"],
-      [1797971700, 1797973200, "Showcase"]
+      [1797971700, 1797973200, "Showcase"],
+      [1797973200, 1797975300, "Le journal"]
     ],
-    "TF1": [
-      [1797857700, 1797858000, "Au coeur des Restos du coeur"],
-      [1797858000, 1797858300, "Météo"],
+    "FR|TF1": [
       [1797858300, 1797863700, "Moi, moche et méchant"],
       [1797863700, 1797870600, "Moi, moche et méchant 2"],
       [1797870600, 1797874200, "Star Academy, la quotidienne"],
@@ -4278,7 +4274,7 @@
       [1797969600, 1797970200, "Petits plats en équilibre"],
       [1797970200, 1797982500, "Avengers: Endgame (Extended)"]
     ],
-    "Serie Club (720p)": [
+    "FR|Serie Club (720p)": [
       [1797852300, 1797858900, "Julie Lescaut"],
       [1797858900, 1797861600, "Blue Bloods"],
       [1797861600, 1797864300, "Blue Bloods"],
@@ -4313,8 +4309,7 @@
       [1797969600, 1797972300, "Blacklist"],
       [1797972300, 1797975000, "Blacklist"]
     ],
-    "BFM Business (576p)": [
-      [1797854400, 1797858000, "Les experts"],
+    "FR|BFM Business (576p)": [
       [1797858000, 1797859800, "Air&Défense"],
       [1797859800, 1797863400, "De quoi je me mail"],
       [1797863400, 1797865200, "USA Today"],
@@ -4352,8 +4347,7 @@
       [1797967800, 1797971400, "BFM Business"],
       [1797971400, 1797975000, "Tech&Co Business"]
     ],
-    "Euronews": [
-      [1797856920, 1797858000, "News"],
+    "FR|Euronews": [
       [1797858000, 1797858720, "Euronews La Quotidienne"],
       [1797858720, 1797859800, "News"],
       [1797859800, 1797860520, "Euronews La Quotidienne"],
@@ -4485,10 +4479,10 @@
       [1797969600, 1797970320, "Europe le debrief"],
       [1797970320, 1797971400, "News"],
       [1797971400, 1797972420, "Europe le debrief"],
-      [1797972420, 1797973200, "Focus"]
+      [1797972420, 1797973200, "Focus"],
+      [1797973200, 1797973920, "Europe le debrief"]
     ],
-    "AB1 (720p)": [
-      [1797855000, 1797858240, "Sous le soleil"],
+    "FR|AB1 (720p)": [
       [1797858240, 1797861960, "Sous le soleil"],
       [1797861960, 1797863220, "La fête à la maison"],
       [1797863220, 1797864720, "La fête à la maison"],
@@ -4537,7 +4531,7 @@
       [1797969300, 1797972000, "Mistletoe Murders"],
       [1797972000, 1797975000, "Mistletoe Murders"]
     ],
-    "6ter (1080p)": [
+    "FR|6ter (1080p)": [
       [1797856200, 1797859800, "La petite maison dans la prairie"],
       [1797856200, 1797859800, "La petite maison dans la prairie"],
       [1797859800, 1797863400, "La petite maison dans la prairie"],
@@ -4603,7 +4597,7 @@
       [1797970200, 1797978000, "Kong : Skull Island"],
       [1797970200, 1797978000, "Kong : Skull Island"]
     ],
-    "Puissance TV": [
+    "FR|Puissance TV": [
       [1797850800, 1797876000, "Vivons l'info"],
       [1797876000, 1797876900, "L'Info"],
       [1797876900, 1797877800, "Vivons l'info"],
@@ -4639,9 +4633,10 @@
       [1797969600, 1797970500, "L'Info"],
       [1797970500, 1797971400, "Vivons l'info"],
       [1797971400, 1797972300, "L'Info"],
-      [1797972300, 1797973200, "Vivons l'info"]
+      [1797972300, 1797973200, "Vivons l'info"],
+      [1797973200, 1797974100, "L'Info"]
     ],
-    "Teva (1080p)": [
+    "FR|Teva (1080p)": [
       [1797856500, 1797859500, "Charmed"],
       [1797856500, 1797859500, "Charmed"],
       [1797859500, 1797862500, "Charmed"],
@@ -4708,7 +4703,7 @@
       [1797972300, 1797975000, "Rizzoli & Isles"],
       [1797972300, 1797975000, "Rizzoli & Isles"]
     ],
-    "Trace Toca (1080p)": [
+    "FR|Trace Toca (1080p)": [
       [1797857100, 1797873300, "Playlist"],
       [1797873300, 1797875700, "Hit 10"],
       [1797875700, 1797876000, "Playlist"],
@@ -4737,7 +4732,7 @@
       [1797969600, 1797972300, "Top 10 kizomba"],
       [1797972300, 1797976800, "Playlist"]
     ],
-    "France 3": [
+    "FR|France 3": [
       [1797857700, 1797859200, "Météo à la carte (la suite)"],
       [1797857700, 1797859200, "Météo à la carte (la suite)"],
       [1797859200, 1797864000, "L'homme orchestre"],
@@ -4883,9 +4878,11 @@
       [1797968700, 1797970200, "Un si grand soleil"],
       [1797968700, 1797970200, "Un si grand soleil"],
       [1797970200, 1797973200, "Tom et Lola"],
-      [1797970200, 1797973200, "Tom et Lola"]
+      [1797970200, 1797973200, "Tom et Lola"],
+      [1797973200, 1797976200, "Tom et Lola"],
+      [1797973200, 1797976200, "Tom et Lola"]
     ],
-    "W9 (1080p)": [
+    "FR|W9 (1080p)": [
       [1797857400, 1797860400, "NCIS"],
       [1797860400, 1797864000, "NCIS"],
       [1797864000, 1797867000, "NCIS"],
@@ -4917,8 +4914,7 @@
       [1797969600, 1797971100, "TBT9"],
       [1797971100, 1797978000, "Un Noël en famille"]
     ],
-    "KTO (504p)": [
-      [1797852600, 1797858300, "L'esprit des lettres"],
+    "FR|KTO (504p)": [
       [1797858300, 1797863400, "Jordi Savall, le Concert des Nations : Beethoven, Missa Solemnis"],
       [1797863400, 1797865320, "Chapelet à Lourdes"],
       [1797865320, 1797868800, "Lumière intérieure"],
@@ -4981,7 +4977,7 @@
         "Noël Baroque dans un monastère Bénédictin - L'abbaye de Seitenstetten en Autriche"
       ]
     ],
-    "Trace Caribbean (1080p)": [
+    "FR|Trace Caribbean (1080p)": [
       [1797854400, 1797860700, "Hit 30"],
       [1797860700, 1797861600, "Caribbean Vibes"],
       [1797861600, 1797872400, "Caribbean Vibes"],
@@ -4996,11 +4992,10 @@
       [1797929100, 1797962400, "Caribbean Vibes"],
       [1797962400, 1797965100, "Hit 10"],
       [1797965100, 1797966000, "Caribbean Vibes"],
-      [1797966000, 1797973200, "Caribbean Vibes"]
+      [1797966000, 1797973200, "Caribbean Vibes"],
+      [1797973200, 1797976800, "Focus"]
     ],
-    "Gulli": [
-      [1797856200, 1797858000, "Notre belle famille"],
-      [1797856200, 1797858000, "Notre belle famille"],
+    "FR|Gulli": [
       [1797858000, 1797859800, "Notre belle famille"],
       [1797858000, 1797859800, "Notre belle famille"],
       [1797859800, 1797861600, "Notre belle famille"],
@@ -5061,8 +5056,7 @@
       [1797969900, 1797975600, "Le Grinch"],
       [1797969900, 1797975600, "Le Grinch"]
     ],
-    "Trace Africa (1080p)": [
-      [1797857100, 1797858000, "Hits non stop Africa"],
+    "FR|Trace Africa (1080p)": [
       [1797858000, 1797861600, "Ton good mood !"],
       [1797861600, 1797865200, "Focus"],
       [1797865200, 1797867900, "Urban Hit 10 Africa"],
@@ -5088,10 +5082,10 @@
       [1797955200, 1797958800, "Hits & Lyrics Africa"],
       [1797958800, 1797966000, "Afro vibes"],
       [1797966000, 1797969600, "Sounds of 237"],
-      [1797969600, 1797973200, "Trace Video Mix by VJ BDK"]
+      [1797969600, 1797973200, "Trace Video Mix by VJ BDK"],
+      [1797973200, 1797980400, "Sounds of Africa"]
     ],
-    "Trace Urban (1080p)": [
-      [1797854400, 1797858000, "Maghreb Vibes"],
+    "FR|Trace Urban (1080p)": [
       [1797858000, 1797861600, "Lamal Live Show Music"],
       [1797861600, 1797876000, "Urban Vibes"],
       [1797876000, 1797878700, "Hit 10"],
@@ -5115,11 +5109,10 @@
       [1797962400, 1797965100, "Hit 10"],
       [1797965100, 1797969600, "Urban Vibes"],
       [1797969600, 1797972300, "Global hits"],
-      [1797972300, 1797973200, "Urban Vibes"]
+      [1797972300, 1797973200, "Urban Vibes"],
+      [1797973200, 1797976800, "Rap Contenders"]
     ],
-    "Sport en France": [
-      [1797857700, 1797858000, "La Boulangère Wonderligue"],
-      [1797858000, 1797858600, "Président.e.s"],
+    "FR|Sport en France": [
       [1797858600, 1797859500, "Président.e.s"],
       [1797861000, 1797861300, "Ce jour-là"],
       [1797861300, 1797868800, "Basket-ball : La Boulangère Wonderligue"],
@@ -5143,7 +5136,7 @@
       [1797962400, 1797966000, "On s'enflamme"],
       [1797966000, 1798012800, "Volley-ball : Saforelle VOLSTAR"]
     ],
-    "BFM TV (576p)": [
+    "FR|BFM TV (576p)": [
       [1797850800, 1797858900, "Midi BFM"],
       [1797858900, 1797868800, "BFM Non Stop"],
       [1797868800, 1797875100, "Marschall Truchot BFM Story"],
@@ -5161,7 +5154,7 @@
       [1797961500, 1797969600, "100% Mabrouk"],
       [1797969600, 1797980400, "BFM Grand Soir"]
     ],
-    "Trace Gospel (1080p)": [
+    "FR|Trace Gospel (1080p)": [
       [1797857100, 1797861600, "New Gospel"],
       [1797861600, 1797864300, "US Hit"],
       [1797864300, 1797868800, "Hits non stop Gospel"],
@@ -5183,9 +5176,10 @@
       [1797955200, 1797958800, "Naija Gospel"],
       [1797958800, 1797961500, "Hit 10 Gospel"],
       [1797961500, 1797969600, "Hits non stop Gospel"],
-      [1797969600, 1797973200, "Sounds of Africa"]
+      [1797969600, 1797973200, "Sounds of Africa"],
+      [1797973200, 1797984000, "Gospel by night"]
     ],
-    "TV Breizh (1080p)": [
+    "FR|TV Breizh (1080p)": [
       [1797857100, 1797859800, "Les experts"],
       [1797859800, 1797862800, "Les experts"],
       [1797862800, 1797865800, "Les experts : Manhattan"],
@@ -5226,7 +5220,7 @@
       [1797969180, 1797969300, "Au coeur des Restos du coeur"],
       [1797969300, 1797975300, "Meurtres à..."]
     ],
-    "ILTV (720p)": [
+    "FR|ILTV (720p)": [
       [1797854400, 1797865200, "La télé de l'agglo' Hénin-Carvin"],
       [1797865200, 1797876000, "La télé de l'agglo' Hénin-Carvin"],
       [1797876000, 1797886800, "La télé de l'agglo' Hénin-Carvin"],
@@ -5236,9 +5230,10 @@
       [1797930000, 1797940800, "La télé de l'agglo' Hénin-Carvin"],
       [1797940800, 1797951600, "La télé de l'agglo' Hénin-Carvin"],
       [1797951600, 1797962400, "La télé de l'agglo' Hénin-Carvin"],
-      [1797962400, 1797973200, "La télé de l'agglo' Hénin-Carvin"]
+      [1797962400, 1797973200, "La télé de l'agglo' Hénin-Carvin"],
+      [1797973200, 1797984000, "La télé de l'agglo' Hénin-Carvin"]
     ],
-    "CNEWS": [
+    "FR|CNEWS": [
       [1797854340, 1797859620, "Police Justice 24H en France"],
       [1797859620, 1797861360, "Météo"],
       [1797861360, 1797861420, "C'est fait en France"],
@@ -5323,7 +5318,7 @@
       [1797969780, 1797972000, "Argent public - le grand gâchis"],
       [1797972000, 1797976740, "100% Politique"]
     ],
-    "Africa 24 (1080p)": [
+    "FR|Africa 24 (1080p)": [
       [1797854400, 1797865200, "La 1re chaîne panafricaine d'info"],
       [1797865200, 1797876000, "La 1re chaîne panafricaine d'info"],
       [1797876000, 1797886800, "La 1re chaîne panafricaine d'info"],
@@ -5333,10 +5328,10 @@
       [1797930000, 1797940800, "La 1re chaîne panafricaine d'info"],
       [1797940800, 1797951600, "La 1re chaîne panafricaine d'info"],
       [1797951600, 1797962400, "La 1re chaîne panafricaine d'info"],
-      [1797962400, 1797973200, "La 1re chaîne panafricaine d'info"]
+      [1797962400, 1797973200, "La 1re chaîne panafricaine d'info"],
+      [1797973200, 1797984000, "La 1re chaîne panafricaine d'info"]
     ],
-    "Vosges TV (576p)": [
-      [1797856200, 1797858000, "Le grand journal des territoires"],
+    "FR|Vosges TV (576p)": [
       [1797858000, 1797859500, "1, 2, 3 musette"],
       [1797859500, 1797859800, "Un dernier regard"],
       [1797859800, 1797861300, "1, 2, 3 dansez"],
@@ -5403,7 +5398,7 @@
       [1797966000, 1797969600, "Journal / Météo / Films à l'affiche / L'atelier du jardin"],
       [1797969600, 1797975000, "Concert"]
     ],
-    "BFM Lyon (576p)": [
+    "FR|BFM Lyon (576p)": [
       [1797850800, 1797868800, "Le 12-17"],
       [1797868800, 1797871500, "Bonsoir Lyon"],
       [1797871500, 1797876000, "Tous Terrains"],
@@ -5415,8 +5410,7 @@
       [1797955200, 1797962400, "Bonsoir Lyon"],
       [1797962400, 1798003800, "Bonsoir Lyon"]
     ],
-    "France 24 (1080p)": [
-      [1797856200, 1797858000, "Paris direct : le journal"],
+    "FR|France 24 (1080p)": [
       [1797858000, 1797858900, "Paris direct : le journal"],
       [1797858900, 1797859800, "Reporters France 24"],
       [1797859800, 1797861600, "Aux avant-postes"],
@@ -5535,9 +5529,10 @@
       [1797969600, 1797970500, "L'essentiel : le journal"],
       [1797970500, 1797971400, "ENTR"],
       [1797971400, 1797972420, "L'essentiel : le journal"],
-      [1797972420, 1797973200, "Le journal de l'Afrique"]
+      [1797972420, 1797973200, "Le journal de l'Afrique"],
+      [1797973200, 1797974100, "L'essentiel : le journal"]
     ],
-    "TV Monaco (1080p)": [
+    "FR|TV Monaco (1080p)": [
       [1797857700, 1797859500, "Culture Azur"],
       [1797859500, 1797862800, "Ça va l'faire !"],
       [1797862800, 1797867900, "L'oeil du radar"],
@@ -5593,8 +5588,7 @@
       [1797969000, 1797970800, "Plastiques, la fable du recyclage"],
       [1797970800, 1797974100, "Mozzarella, une vaste bufflonnerie ?"]
     ],
-    "talkSPORT (1080p)": [
-      [1797847200, 1797858000, "White & Jordan with Sam Matterface"],
+    "GB|talkSPORT (1080p)": [
       [1797858000, 1797868800, "Hawksbee & Jacobs"],
       [1797868800, 1797879600, "talkSPORT Drive"],
       [1797879600, 1797892200, "Kick Off - Chelsea v Aston Villa"],
@@ -5607,8 +5601,7 @@
       [1797955200, 1797966000, "talkSPORT Drive with Ade Oladipo & Rory Jennings"],
       [1797966000, 1797976800, "Kick Off with Natalie Sawyer"]
     ],
-    "BBC News": [
-      [1797856200, 1797858000, "BBC News Now"],
+    "GB|BBC News": [
       [1797858000, 1797861600, "Signed: BBC News at One"],
       [1797861600, 1797863400, "BBC News Now"],
       [1797863400, 1797864300, "Business Today - NYSE Opening Bell"],
@@ -5677,10 +5670,10 @@
       [1797966000, 1797967800, "The World Today with Maryam Moshiri"],
       [1797967800, 1797969600, "The World Today with Maryam Moshiri"],
       [1797969600, 1797971400, "The Context USA"],
-      [1797971400, 1797973200, "The Context USA"]
+      [1797971400, 1797973200, "The Context USA"],
+      [1797973200, 1797975000, "The Context"]
     ],
-    "CBBC (720p)": [
-      [1797857100, 1797858300, "Gladiators: Epic Pranks"],
+    "GB|CBBC (720p)": [
       [1797858300, 1797859200, "Bro's in Control"],
       [1797859200, 1797860400, "Cooking Buddies"],
       [1797860400, 1797861900, "Stage Stars"],
@@ -5734,9 +5727,7 @@
       [1797965400, 1797965880, "Blue Peter Challenges"],
       [1797965880, 1797987480, ".programmes start at 7.00am"]
     ],
-    "CBeebies (720p)": [
-      [1797857100, 1797858000, "Waffle's After School Club"],
-      [1797858000, 1797858600, "Puffin Rock"],
+    "GB|CBeebies (720p)": [
       [1797858600, 1797858900, "Yukee"],
       [1797858900, 1797859500, "Lu & the Bally Bunch"],
       [1797859500, 1797860100, "Piggy Builders"],
@@ -5838,8 +5829,7 @@
       [1797965400, 1797965880, "CBeebies Bedtime Stories"],
       [1797965880, 1797987480, "..programmes start at 6.00am"]
     ],
-    "True Crime (1080p)": [
-      [1797856200, 1797858000, "Judge Judy"],
+    "GB|True Crime (1080p)": [
       [1797858000, 1797859800, "Judge Judy"],
       [1797859800, 1797861600, "Judge Judy"],
       [1797861600, 1797863400, "Judge Judy"],
@@ -5889,9 +5879,10 @@
       [1797962400, 1797964200, "Judge Judy"],
       [1797964200, 1797966000, "Judge Judy"],
       [1797966000, 1797969600, "Bloodline Detectives"],
-      [1797969600, 1797973200, "Bloodline Detectives"]
+      [1797969600, 1797973200, "Bloodline Detectives"],
+      [1797973200, 1797976800, "Bloodline Detectives"]
     ],
-    "GREAT! movies (1080p)": [
+    "GB|GREAT! movies (1080p)": [
       [1797854400, 1797861000, "Murder, She Baked: A Plum Pudding Mystery"],
       [1797861000, 1797861600, "Good News on GREAT! Extra"],
       [1797861600, 1797865200, "Castle"],
@@ -5929,9 +5920,11 @@
       [1797958800, 1797962400, "Murder, She Wrote"],
       [1797962400, 1797966000, "Murder, She Wrote"],
       [1797966000, 1797969600, "Castle"],
-      [1797969600, 1797972960, "Jesse Stone: Benefit Of The Doubt"]
+      [1797969600, 1797972960, "Jesse Stone: Benefit Of The Doubt"],
+      [1797972960, 1797973260, "Good News on GREAT!"],
+      [1797973260, 1797976800, "Jesse Stone: Benefit Of The Doubt"]
     ],
-    "GREAT! romance (1080p)": [
+    "GB|GREAT! romance (1080p)": [
       [1797855300, 1797861900, "A Majestic Christmas"],
       [1797861900, 1797865200, "The Royal Nanny"],
       [1797865200, 1797865500, "Good News on GREAT!"],
@@ -5978,10 +5971,10 @@
       [1797965700, 1797969000, "Christmas Under the Stars"],
       [1797969000, 1797969600, "Good News on GREAT! Extra"],
       [1797969600, 1797972900, "The Christmas Bow"],
-      [1797972900, 1797973200, "Good News on GREAT!"]
+      [1797972900, 1797973200, "Good News on GREAT!"],
+      [1797973200, 1797976500, "The Christmas Bow"]
     ],
-    "FUEL TV (1080p)": [
-      [1797853800, 1797858000, "Mutiny"],
+    "PT|FUEL TV (1080p)": [
       [1797858000, 1797859800, "The Standard Snowboard Show"],
       [1797859800, 1797861600, "The Standard Snowboard Show"],
       [1797861600, 1797863400, "The Adventures of Danny & The Dingo"],
@@ -6023,8 +6016,7 @@
       [1797939000, 1797960600, "Rockstar Energy Open"],
       [1797960600, 1797977700, "Rockstar Energy Open"]
     ],
-    "Porto Canal (720p)": [
-      [1797843600, 1797858000, "Manhã Desportiva"],
+    "PT|Porto Canal (720p)": [
       [1797858000, 1797861600, "Vencedores Como Sempre"],
       [1797861600, 1797868800, "Tarde Desportiva"],
       [1797868800, 1797876000, "Universo Porto Entrevista"],
@@ -6045,8 +6037,7 @@
       [1797971700, 1797972900, "Entrevista Revista Dragões"],
       [1797972900, 1797980400, "Desporto Em Direto"]
     ],
-    "Record News (720p)": [
-      [1797854400, 1797858000, "Fala Brasil"],
+    "BR|Record News (720p)": [
       [1797858000, 1797865200, "Alerta Brasil"],
       [1797865200, 1797867000, "Alerta Brasil"],
       [1797867000, 1797872400, "Conexão Record News"],
@@ -6082,9 +6073,10 @@
       [1797953400, 1797958800, "Conexão Record News"],
       [1797958800, 1797964200, "Conexão Record News"],
       [1797964200, 1797966600, "Zapping"],
-      [1797966600, 1797973200, "Link News"]
+      [1797966600, 1797973200, "Link News"],
+      [1797973200, 1797975900, "Link News"]
     ],
-    "SuperTennis (1080p)": [
+    "IT|SuperTennis (1080p)": [
       [
         1797857700,
         1797864600,
@@ -6121,8 +6113,7 @@
       [1797937200, 1797958800, "News"],
       [1797958800, 1797980400, "News"]
     ],
-    "Horse TV (720p)": [
-      [1797854400, 1797858000, "Jumping International La Baule 2019"],
+    "IT|Horse TV (720p)": [
       [1797858000, 1797861600, "Event Rider Masters 2019"],
       [1797861600, 1797865200, "Horse Academy Pro 1"],
       [1797865200, 1797867000, "FEI Equestrian World 1"],
@@ -6168,9 +6159,10 @@
       [1797962400, 1797966000, "Rixforder High Goal Cup  2020"],
       [1797966000, 1797967800, "The Polo Show 2020   2021"],
       [1797967800, 1797969600, "CHIO Aachen 2019"],
-      [1797969600, 1797973200, "Knokke Hippique Highlights 2019"]
+      [1797969600, 1797973200, "Knokke Hippique Highlights 2019"],
+      [1797973200, 1797976800, "Event Rider Masters 2019"]
     ],
-    "ACI Sport TV (1080p)": [
+    "IT|ACI Sport TV (1080p)": [
       [1797854852, 1797860115, "IMOLA - CI GT CUP - G1"],
       [1797860115, 1797860990, "Magazine CRZ"],
       [1797860990, 1797862092, "Speciale CIK"],
@@ -6201,7 +6193,7 @@
       [1797969801, 1797972641, "CIAR - Targa Florio - PS10"],
       [1797972641, 1797977273, "GT CUP - Paul Ricard - G2"]
     ],
-    "Inter TV (1080p)": [
+    "IT|Inter TV (1080p)": [
       [1797854400, 1797876000, "Inter Tv"],
       [1797876000, 1797897600, "Inter Tv"],
       [1797897600, 1797919200, "Inter Tv"],
@@ -6221,7 +6213,7 @@
       [1797969000, 1797969600, "Immagini E Musica"],
       [1797969600, 1797976500, "Radiocronaca - Inter-Lazio Supercoppa"]
     ],
-    "Value 24 TV": [
+    "IT|Value 24 TV": [
       [1797856812, 1797860909, "Business Leader Summit Roma 2024"],
       [1797860909, 1797861539, "PMI STORIES"],
       [1797861539, 1797861636, "Previsioni meteo"],
@@ -6319,10 +6311,11 @@
       [1797970170, 1797970266, "Previsioni meteo"],
       [1797970266, 1797970362, "Previsioni Meteo"],
       [1797970362, 1797971962, "Business Show"],
-      [1797971962, 1797972921, "B2B Digital Insight"]
+      [1797971962, 1797972921, "B2B Digital Insight"],
+      [1797972921, 1797973484, "PMI STORIES"],
+      [1797973484, 1797974452, "Carte in Tavola"]
     ],
-    "Radiofreccia (1080p)": [
-      [1797843600, 1797858000, "Good vibrations"],
+    "IT|Radiofreccia (1080p)": [
       [1797858000, 1797868800, "Electric Ladyland"],
       [1797868800, 1797872400, "Terra di nessuno"],
       [1797872400, 1797883200, "Rebel Yell"],
@@ -6335,7 +6328,7 @@
       [1797958800, 1797969600, "Rebel Yell"],
       [1797969600, 1797980400, "L'ultima luna"]
     ],
-    "La7": [
+    "IT|La7": [
       [1797856200, 1797858900, "TG La7 ore 13.30"],
       [1797858900, 1797867000, "Tagada', tutto quanto fa politica"],
       [1797867000, 1797868800, "Taga Focus"],
@@ -6380,7 +6373,7 @@
       [1797968100, 1797970500, "In onda"],
       [1797970500, 1797977700, "House of Trump"]
     ],
-    "Cine34 (1080p)": [
+    "IT|Cine34 (1080p)": [
       [1797854220, 1797862440, "Area Paradiso"],
       [1797862440, 1797869580, "Ole'"],
       [1797869580, 1797876660, "Natale Da Chef"],
@@ -6402,7 +6395,7 @@
       [1797962100, 1797969600, "Un Natale Al Sud"],
       [1797969600, 1797976980, "A Natale Mi Sposo"]
     ],
-    "Rai 1": [
+    "IT|Rai 1": [
       [1797858300, 1797864600, "La volta buona"],
       [1797864600, 1797867600, "Il paradiso delle signore"],
       [1797867600, 1797868200, "Tg1"],
@@ -6438,8 +6431,7 @@
       [1797967800, 1797971400, "Affari tuoi"],
       [1797971400, 1797979200, "Natale senza babbo"]
     ],
-    "Rai 2": [
-      [1797857400, 1797858000, "Tg2 Medicina 33"],
+    "IT|Rai 2": [
       [1797858000, 1797863400, "Natale a Londra"],
       [1797863400, 1797868800, "BellaMa"],
       [1797868800, 1797872400, "La Porta Magica"],
@@ -6494,8 +6486,7 @@
       [1797971400, 1797972000, "Tom & Jerry"],
       [1797972000, 1797977400, "Villa Amore"]
     ],
-    "Rai 3": [
-      [1797855600, 1797858000, "Passato e Presente"],
+    "IT|Rai 3": [
       [1797858000, 1797859140, "Tg Regione"],
       [1797859140, 1797859200, "Tg Regione Meteo"],
       [1797859200, 1797860940, "Tg3"],
@@ -6551,8 +6542,7 @@
       [1797968700, 1797970500, "Un posto al sole"],
       [1797970500, 1797977400, "Indovina chi viene a cena"]
     ],
-    "Rai 4": [
-      [1797855840, 1797858420, "Elementary"],
+    "IT|Rai 4": [
       [1797858420, 1797865020, "Automata"],
       [1797865020, 1797865140, "70 x 70 Lo sapevate che.."],
       [1797865140, 1797865560, "70 x 70 Lo sapevate che.."],
@@ -6593,8 +6583,7 @@
       [1797968040, 1797970740, "Hawaii Five-0"],
       [1797970740, 1797975900, "It's a Wonderful Knife"]
     ],
-    "Rai 5": [
-      [1797856200, 1797858060, "Geo"],
+    "IT|Rai 5": [
       [1797858060, 1797861180, "Overland"],
       [1797861180, 1797861300, "Evolution - Il viaggio di Darwin"],
       [1797861300, 1797864120, "Nel cuore selvaggio della Colombia"],
@@ -6636,7 +6625,7 @@
       [1797967800, 1797970920, "Overland"],
       [1797970920, 1797977640, "Io Capitano"]
     ],
-    "Rai Movie": [
+    "IT|Rai Movie": [
       [1797855600, 1797859200, "Stanlio e Ollio - C'era una volta un piccolo naviglio"],
       [1797859200, 1797867000, "Moonfall"],
       [1797867000, 1797873000, "Stella di fuoco"],
@@ -6655,7 +6644,7 @@
       [1797964500, 1797970200, "Pane, amore e fantasia"],
       [1797970200, 1797976800, "La principessa Sissi"]
     ],
-    "Rai Gulp": [
+    "IT|Rai Gulp": [
       [1797857700, 1797858900, "Robin Hood"],
       [1797858900, 1797860400, "Ronja - Figlia di brigante"],
       [1797860400, 1797862200, "Ronja - Figlia di brigante"],
@@ -6783,10 +6772,10 @@
       [1797967800, 1797969000, "Silverpoint"],
       [1797969000, 1797970500, "Cercami a Parigi"],
       [1797970500, 1797972300, "Cercami a Parigi"],
-      [1797972300, 1797973800, "Goldrake U"]
+      [1797972300, 1797973800, "Goldrake U"],
+      [1797973800, 1797975300, "Goldrake U"]
     ],
-    "Rai Storia": [
-      [1797857400, 1797858600, "Duca degli Abruzzi"],
+    "IT|Rai Storia": [
       [1797858600, 1797859800, "Il giorno e la storia"],
       [1797859800, 1797862200, "Passato e Presente"],
       [1797862200, 1797864000, "Cronache dalla Storia"],
@@ -6848,8 +6837,7 @@
       [1797970200, 1797970500, "Storia POP"],
       [1797970500, 1797974100, "Questa è la storia. Il Novecento a 45 giri"]
     ],
-    "Rai News 24 (1080p)": [
-      [1797856800, 1797858000, "News"],
+    "IT|Rai News 24 (1080p)": [
       [1797858000, 1797859800, "TG giorno"],
       [1797859800, 1797860700, "Sommario TG"],
       [1797860700, 1797861600, "Focus 24"],
@@ -6942,10 +6930,10 @@
       [1797968700, 1797969600, "Focus 24"],
       [1797969600, 1797971400, "Titoli"],
       [1797971400, 1797972300, "Focus 24"],
-      [1797972300, 1797973200, "Futuro 24"]
+      [1797972300, 1797973200, "Futuro 24"],
+      [1797973200, 1797975000, "Titoli"]
     ],
-    "Super!": [
-      [1797856800, 1797858600, "Miraculous - Le storie di Ladybug e Chat"],
+    "IT|Super!": [
       [1797858600, 1797860400, "iCarly"],
       [1797860400, 1797862140, "iCarly"],
       [1797862140, 1797862800, "Say Cheeeese with Arienne"],
@@ -7031,7 +7019,7 @@
       [1797970980, 1797972780, "I Thunderman"],
       [1797972780, 1797974280, "Henry Danger"]
     ],
-    "Sportitalia (1080p)": [
+    "IT|Sportitalia (1080p)": [
       [1797854400, 1797861600, "Campionato Primavera 1 TIM"],
       [1797861600, 1797868500, "Campionato Primavera 1 TIM"],
       [1797868500, 1797868800, "Admiral Quiz"],
@@ -7068,10 +7056,10 @@
       [1797967800, 1797969300, "Si Live"],
       [1797969300, 1797969600, "Focus On Planetwin"],
       [1797969600, 1797971400, "Nella mente del campione"],
-      [1797971400, 1797973200, "Sì motori"]
+      [1797971400, 1797973200, "Sì motori"],
+      [1797973200, 1797975000, "Magazine Inside City"]
     ],
-    "ServusTV (1080p)": [
-      [1797854400, 1797858000, "Terra Mater"],
+    "AT|ServusTV (1080p)": [
       [1797858000, 1797861600, "Hochbetrieb im Tiefschnee - Hüttenleben hautnah"],
       [1797861600, 1797864900, "Servus um 3"],
       [1797864900, 1797868500, "Hubert und Staller"],
@@ -7113,10 +7101,10 @@
       [1797963600, 1797964500, "Servus Nachrichten 19:20"],
       [1797964500, 1797966600, "Quizmaster"],
       [1797966600, 1797966900, "Servus Wetter"],
-      [1797966900, 1797973500, "Hubert und Staller"]
+      [1797966900, 1797973500, "Hubert und Staller"],
+      [1797973500, 1797986100, "Zwei glorreiche Halunken"]
     ],
-    "Alarabiya (1080p)": [
-      [1797856200, 1797858000, "Sports News"],
+    "AE|Alarabiya (1080p)": [
       [1797858000, 1797861600, "Al Arabiya News"],
       [1797861600, 1797865200, "Al Arabiya News"],
       [1797865200, 1797865500, "Al Arabiya News"],
@@ -7167,10 +7155,10 @@
       [1797966000, 1797969240, "Al Arabiya News"],
       [1797969240, 1797969600, "A Book Every Day"],
       [1797969600, 1797972900, "Out Of The Box"],
-      [1797972900, 1797973200, "A Book Every Day"]
+      [1797972900, 1797973200, "A Book Every Day"],
+      [1797973200, 1797976800, "Sports News"]
     ],
-    "Sky News Arabia (1080p)": [
-      [1797854400, 1797858000, "سكاي نيوز عربية"],
+    "AE|Sky News Arabia (1080p)": [
       [1797858000, 1797861600, "سكاي نيوز عربية"],
       [1797861600, 1797865200, "سكاي نيوز عربية"],
       [1797865200, 1797868800, "سكاي نيوز عربية"],
@@ -7202,9 +7190,10 @@
       [1797958800, 1797962400, "سكاي نيوز عربية"],
       [1797962400, 1797966000, "سكاي نيوز عربية"],
       [1797966000, 1797969600, "سكاي نيوز عربية"],
-      [1797969600, 1797973200, "سكاي نيوز عربية"]
+      [1797969600, 1797973200, "سكاي نيوز عربية"],
+      [1797973200, 1797976800, "سكاي نيوز عربية"]
     ],
-    "Sharjah Sports (1080p)": [
+    "AE|Sharjah Sports (1080p)": [
       [1797853800, 1797861600, "Sharjah Arabian Horse Festival"],
       [1797861600, 1797867000, "Our Fields"],
       [1797867000, 1797871500, "Sports News"],
@@ -7230,9 +7219,10 @@
       [1797953400, 1797957900, "Sports News"],
       [1797957900, 1797967980, "Sports Line"],
       [1797967980, 1797969600, "Football Analysis Studio"],
-      [1797969600, 1797973020, "Arabian Gulf Cup"]
+      [1797969600, 1797973020, "Arabian Gulf Cup"],
+      [1797973020, 1797974580, "From Emirates"]
     ],
-    "Al Arabiya Business": [
+    "AE|Al Arabiya Business": [
       [1797854400, 1797861600, "Al Jazeera Midday"],
       [1797861600, 1797861900, "News Bulletin"],
       [1797861900, 1797863400, "Networks"],
@@ -7279,9 +7269,11 @@
       [1797960600, 1797962400, "Behind The News"],
       [1797962400, 1797962700, "News Summary"],
       [1797962700, 1797966000, "Opposite Direction"],
-      [1797966000, 1797973200, "The Brief"]
+      [1797966000, 1797973200, "The Brief"],
+      [1797973200, 1797973500, "News Bulletin"],
+      [1797973500, 1797976200, "News Bulletin"]
     ],
-    "TRT Haber (720p)": [
+    "TR|TRT Haber (720p)": [
       [1797854400, 1797861600, "Haber Ajandası"],
       [1797861600, 1797864900, "Günün İçinden"],
       [1797864900, 1797865200, "Hava Durumu"],
@@ -7314,8 +7306,7 @@
       [1797961500, 1797969600, "Birinci Sayfa"],
       [1797969600, 1797976500, "Gece Bakışı"]
     ],
-    "A Haber (1080p)": [
-      [1797853800, 1797858000, "Ajans Gün Içi"],
+    "TR|A Haber (1080p)": [
       [1797858000, 1797861000, "Ajans Gün Içi"],
       [1797861000, 1797865200, "Ajans Akşama Doğru"],
       [1797865200, 1797868200, "Ajans Akşama Doğru"],
@@ -7350,8 +7341,7 @@
       [1797961800, 1797972600, "Memleket Meselesi"],
       [1797972600, 1797980400, "Gece Ajansı"]
     ],
-    "TRT World": [
-      [1797856200, 1797858000, "The Newsmakers"],
+    "TR|TRT World": [
       [1797858000, 1797861600, "Newshour"],
       [1797861600, 1797863400, "News London"],
       [1797863400, 1797865200, "Just 2 Degrees"],
@@ -7411,9 +7401,10 @@
       [1797966000, 1797967800, "News"],
       [1797967800, 1797969600, "The Newsmakers"],
       [1797969600, 1797971400, "News"],
-      [1797971400, 1797973200, "Strait Talk"]
+      [1797971400, 1797973200, "Strait Talk"],
+      [1797973200, 1797975000, "News"]
     ],
-    "TRT Belgesel (720p)": [
+    "TR|TRT Belgesel (720p)": [
       [1797857400, 1797860700, "Gladyatörler"],
       [1797860700, 1797862800, "Usta Eller Masalı"],
       [1797862800, 1797864600, "Doğu'nun Kayıp Silüetleri"],
@@ -7460,8 +7451,7 @@
       [1797969300, 1797972900, "Türkiye'nin Enerjisi"],
       [1797972900, 1797975900, "Savunma Sanayiinin Yalnız Dehaları"]
     ],
-    "TRT Cocuk (1440p)": [
-      [1797856200, 1797858000, "Rafadan Tayfa"],
+    "TR|TRT Cocuk (1440p)": [
       [1797858000, 1797859500, "Nasreddin Hoca Zaman Yolcusu"],
       [1797859500, 1797860100, "Kehribar İle Boncuk"],
       [1797860100, 1797861000, "Z Takımı"],
@@ -7552,8 +7542,7 @@
       [1797971100, 1797972600, "Kehribar İle Boncuk"],
       [1797972600, 1797974100, "Sagun"]
     ],
-    "Minika Cocuk (720p)": [
-      [1797856200, 1797858000, "Jonny Jetboy"],
+    "TR|Minika Cocuk (720p)": [
       [1797858000, 1797859200, "Cleo ve Cuquin"],
       [1797859200, 1797859800, "Paris Ve Patili Dostları"],
       [1797859800, 1797861300, "Milo"],
@@ -7622,10 +7611,10 @@
       [1797966000, 1797967800, "Oggy Oggy"],
       [1797967800, 1797969600, "Petronix"],
       [1797969600, 1797971400, "Kukuli"],
-      [1797971400, 1797973200, "Neşeli Dünyam"]
+      [1797971400, 1797973200, "Neşeli Dünyam"],
+      [1797973200, 1797975000, "İstanbul Muhafızları"]
     ],
-    "Minika Go (720p)": [
-      [1797856200, 1797858000, "Team Dronix"],
+    "TR|Minika Go (720p)": [
       [1797858000, 1797859800, "Marsupilami"],
       [1797859800, 1797862500, "İstanbul Muhafızları"],
       [1797862500, 1797865200, "Ana Pumpkin"],
@@ -7680,10 +7669,10 @@
       [1797966000, 1797967800, "Akıncı"],
       [1797967800, 1797969600, "Mechamato"],
       [1797969600, 1797971400, "Kratt Kardeşler"],
-      [1797971400, 1797973200, "Buddybot"]
+      [1797971400, 1797973200, "Buddybot"],
+      [1797973200, 1797975000, "Oskar Çöllerde"]
     ],
-    "TRT Muzik (720p)": [
-      [1797854400, 1797858000, "Klipark"],
+    "TR|TRT Muzik (720p)": [
       [1797858000, 1797860700, "Türkülerle Turan"],
       [1797860700, 1797864300, "Ümitli Şarkılar"],
       [1797864300, 1797866100, "Cura ile Yolda"],
@@ -7725,8 +7714,7 @@
       [1797966900, 1797970500, "Koliva ile Karadeniz'e Doğru"],
       [1797970500, 1797973200, "Aşk ve Ötesi"]
     ],
-    "CNBC-e": [
-      [1797856200, 1797858000, "Küresel Görünüm"],
+    "TR|CNBC-e": [
       [1797858000, 1797861600, "4'te Ekonomi"],
       [1797861600, 1797863400, "Haber Bülteni"],
       [1797863400, 1797867000, "Son Baskı"],
@@ -7774,8 +7762,7 @@
       [1797970200, 1797972600, "The Tonight Show with Jimmy Fallon"],
       [1797972600, 1797980400, "Saba Tümer'le"]
     ],
-    "Number 1 TV (720p)": [
-      [1797854400, 1797858000, "Urban Hits"],
+    "TR|Number 1 TV (720p)": [
       [1797858000, 1797861600, "Top Hits"],
       [1797861600, 1797865200, "Discover"],
       [1797865200, 1797866100, "Top K-Pop"],
@@ -7798,10 +7785,10 @@
       [1797952500, 1797955200, "All NR1 Hits"],
       [1797955200, 1797958800, "NR1 TOP 20"],
       [1797958800, 1797966000, "Non Stop Pop"],
-      [1797966000, 1797973200, "Urban Hits"]
+      [1797966000, 1797973200, "Urban Hits"],
+      [1797973200, 1797991200, "Night Time"]
     ],
-    "TRT Arabi (1080p)": [
-      [1797856200, 1797858000, "Qissa Wa Ma Fiha"],
+    "TR|TRT Arabi (1080p)": [
       [1797858000, 1797859800, "News"],
       [1797859800, 1797861600, "Tafaul"],
       [1797861600, 1797865200, "News"],
@@ -7857,9 +7844,10 @@
       [1797966000, 1797968700, "News"],
       [1797968700, 1797969600, "Yeryüzleri"],
       [1797969600, 1797972600, "Al Alam Al Yawm"],
-      [1797972600, 1797973200, "Doc - Melaffat"]
+      [1797972600, 1797973200, "Doc - Melaffat"],
+      [1797973200, 1797975000, "News"]
     ],
-    "Teleticino": [
+    "CH|Teleticino": [
       [1797854400, 1797861600, "Due di troppo"],
       [1797861600, 1797872280, "I 3 Tenori"],
       [1797872280, 1797872400, "Meteo"],
@@ -7899,10 +7887,10 @@
       [1797958800, 1797961200, "Ticinonews Sera"],
       [1797961200, 1797961500, "Mercati"],
       [1797961500, 1797965100, "La casa dell'Hockey"],
-      [1797965100, 1797973200, "National League: Lugano - Ambrì Piotta"]
+      [1797965100, 1797973200, "National League: Lugano - Ambrì Piotta"],
+      [1797973200, 1797976680, "La casa dell'Hockey"]
     ],
-    "Carac 1 (1080p)": [
-      [1797856200, 1797858300, "Carac Musique"],
+    "CH|Carac 1 (1080p)": [
       [1797858300, 1797861600, "Parlons économie"],
       [1797861600, 1797862800, "Game On"],
       [1797862800, 1797865200, "Carac Musique"],
@@ -7944,8 +7932,7 @@
       [1797968700, 1797969600, "Genève Énergie Ensemble"],
       [1797969600, 1797976800, "Populaire"]
     ],
-    "Canal 9 (1080p)": [
-      [1797856200, 1797858000, "À vos pré-fixes"],
+    "CH|Canal 9 (1080p)": [
       [1797858000, 1797859800, "Le débrief"],
       [1797859800, 1797861600, "À vos pré-fixes"],
       [1797861600, 1797872400, "Le meilleur de la semaine"],
@@ -8006,9 +7993,10 @@
       [1797967200, 1797968400, "C'est tout bénef !"],
       [1797968400, 1797969600, "L'entretien"],
       [1797969600, 1797970800, "Le Journal"],
-      [1797970800, 1797973200, "À vos pré-fixes"]
+      [1797970800, 1797973200, "À vos pré-fixes"],
+      [1797973200, 1797974400, "Le Journal"]
     ],
-    "Carac 3 (1080p)": [
+    "CH|Carac 3 (1080p)": [
       [1797855300, 1797860700, "Aladin et la lampe magique"],
       [1797860700, 1797868800, "Carac Musique"],
       [1797868800, 1797869400, "L'info trafiquée de Yann Lambiel"],
@@ -8050,7 +8038,7 @@
       [1797969600, 1797970200, "L'info trafiquée de Yann Lambiel"],
       [1797970200, 1797976200, "On a failli être amies"]
     ],
-    "Carac 2 (1080p)": [
+    "CH|Carac 2 (1080p)": [
       [1797856800, 1797861600, "Carac Musique"],
       [1797861600, 1797862200, "Rencontrons-nous"],
       [1797862200, 1797867900, "Carac Musique"],
@@ -8088,9 +8076,7 @@
       [1797968100, 1797969900, "Intérieurs"],
       [1797969900, 1797975900, "Last Chance for Love"]
     ],
-    "Carac 4 (1080p)": [
-      [1797853200, 1797858000, "Carac Musique"],
-      [1797858000, 1797858600, "Rencontrons-nous"],
+    "CH|Carac 4 (1080p)": [
       [1797858600, 1797861600, "Carac Musique"],
       [1797861600, 1797862500, "Genève Énergie Ensemble"],
       [1797862500, 1797863700, "Spatules"],
@@ -8136,7 +8122,7 @@
       [1797966000, 1797969600, "Premium Shopping"],
       [1797969600, 1797976800, "Fleuve noir"]
     ],
-    "Max TV (1080p)": [
+    "CH|Max TV (1080p)": [
       [1797853320, 1797859440, "MLK MUSIC"],
       [1797859440, 1797859740, "MusicZone"],
       [1797859740, 1797859920, "MusicZone"],
@@ -8249,7 +8235,7 @@
       [1797965040, 1797970080, "Aïcha"],
       [1797970080, 1797976140, "MLK MUSIC"]
     ],
-    "Rhone TV (1080p)": [
+    "CH|Rhone TV (1080p)": [
       [1797850800, 1797861600, "Que des hits"],
       [1797861600, 1797872400, "Que des hits"],
       [1797872400, 1797883200, "Que des hits"],
@@ -8263,10 +8249,10 @@
       [1797958800, 1797962400, "Que des hits"],
       [1797962400, 1797966000, "L'après-ski"],
       [1797966000, 1797969600, "L'après-ski"],
-      [1797969600, 1797973200, "L'après-ski"]
+      [1797969600, 1797973200, "L'après-ski"],
+      [1797973200, 1797980400, "Que des hits"]
     ],
-    "TVM 3 (1080p)": [
-      [1797851400, 1797858000, "Parlez-moi d'avenir"],
+    "CH|TVM 3 (1080p)": [
       [1797858000, 1797865200, "TVM3 Hits"],
       [1797865200, 1797868800, "TVM3 Tubes"],
       [1797868800, 1797872400, "Générations TVM3"],
@@ -8294,10 +8280,10 @@
       [1797962400, 1797965700, "L'intelligence de l'univers"],
       [1797965700, 1797966600, "Horoscope pour le lendemain"],
       [1797966600, 1797972900, "Parlez-moi d'avenir"],
-      [1797972900, 1797973200, "Horoscope pour le lendemain"]
+      [1797972900, 1797973200, "Horoscope pour le lendemain"],
+      [1797973200, 1797980400, "TVM3 Hits"]
     ],
-    "RCN Novelas (1080p)": [
-      [1797854400, 1797858000, "El Joe, la leyenda"],
+    "CO|RCN Novelas (1080p)": [
       [1797858000, 1797861600, "Francisco el matemático"],
       [1797861600, 1797865200, "Chepe Fortuna"],
       [1797865200, 1797868800, "Regreso a la Guaca"],
@@ -8329,9 +8315,10 @@
       [1797958800, 1797962400, "Novia para dos"],
       [1797962400, 1797966000, "El Joe, la leyenda"],
       [1797966000, 1797969600, "Francisco el matemático"],
-      [1797969600, 1797973200, "Chepe Fortuna"]
+      [1797969600, 1797973200, "Chepe Fortuna"],
+      [1797973200, 1797976800, "Regreso a la Guaca"]
     ],
-    "MNM (720p)": [
+    "BE|MNM (720p)": [
       [1797850800, 1797861600, "De Warmste Week"],
       [1797861600, 1797872400, "De Warmste Week"],
       [1797872400, 1797883200, "De Warmste Week"],
@@ -8344,8 +8331,7 @@
       [1797958800, 1797969600, "De Warmste Week"],
       [1797969600, 1797980400, "De Warmste Week"]
     ],
-    "Klara (720p)": [
-      [1797850800, 1797858000, "Wintertime"],
+    "BE|Klara (720p)": [
       [1797858000, 1797868800, "Maestro"],
       [1797868800, 1797879600, "Django"],
       [1797879600, 1797886800, "Klara in concert"],
@@ -8357,9 +8343,10 @@
       [1797937200, 1797944400, "Wintertime"],
       [1797944400, 1797955200, "Maestro"],
       [1797955200, 1797966000, "Django"],
-      [1797966000, 1797973200, "Klara in concert"]
+      [1797966000, 1797973200, "Klara in concert"],
+      [1797973200, 1797976800, "Undercover"]
     ],
-    "Q-Music (1080p)": [
+    "BE|Q-Music (1080p)": [
       [1797854400, 1797865200, "Ulrike D'hauwer"],
       [1797865200, 1797876000, "Yoren & Naomi"],
       [1797876000, 1797886800, "Dorien Matthijs"],
@@ -8370,9 +8357,10 @@
       [1797930000, 1797940800, "Matthias Vandenbulcke"],
       [1797940800, 1797951600, "Ulrike D'hauwer"],
       [1797951600, 1797962400, "Yoren & Naomi"],
-      [1797962400, 1797973200, "Dorien Matthijs"]
+      [1797962400, 1797973200, "Dorien Matthijs"],
+      [1797973200, 1798002000, "Q-Maximum Hits"]
     ],
-    "CBC News Network (1080p)": [
+    "CA|CBC News Network (1080p)": [
       [1797850800, 1797865200, "CBC Morning Live With David Common"],
       [1797865200, 1797876000, "Live: CBC Newsroom With Aarti Pole"],
       [1797876000, 1797890400, "CBC Newsroom with Andrew Nichols - Live from Toronto"],
@@ -8392,8 +8380,7 @@
       [1797951600, 1797962400, "Live: CBC Newsroom With Aarti Pole"],
       [1797962400, 1797976800, "CBC Newsroom with Andrew Nichols - Live from Toronto"]
     ],
-    "NTV": [
-      [1797854400, 1797858000, "Live: CTV Your Morning"],
+    "CA|NTV": [
       [1797858000, 1797861600, "Live: CTV Your Morning"],
       [1797861600, 1797865200, "The Morning Show"],
       [1797865200, 1797867000, "100 Huntley Street"],
@@ -8436,10 +8423,10 @@
       [1797966000, 1797967800, "The Drew Barrymore Show"],
       [1797967800, 1797969600, "The Drew Barrymore Show"],
       [1797969600, 1797971400, "Border Security"],
-      [1797971400, 1797973200, "Wheel of Fortune"]
+      [1797971400, 1797973200, "Wheel of Fortune"],
+      [1797973200, 1797975000, "NTV News: First Edition"]
     ],
-    "TVA": [
-      [1797854760, 1797858000, "TVA nouvelles"],
+    "CA|TVA": [
       [1797858000, 1797858840, "La victoire de l'amour"],
       [1797858840, 1797859800, "La victoire de l'amour"],
       [1797859800, 1797861600, "Infopublicité"],
@@ -8474,9 +8461,10 @@
       [1797964140, 1797965940, "Le tricheur"],
       [1797965940, 1797969480, "La vraie nature"],
       [1797969480, 1797971460, "TVA nouvelles"],
-      [1797971460, 1797973200, "Le bilan du midi"]
+      [1797971460, 1797973200, "Le bilan du midi"],
+      [1797973200, 1797979500, "Noël comme avant"]
     ],
-    "Ici RDI (720p)": [
+    "CA|Ici RDI (720p)": [
       [1797850800, 1797865200, "Live: D'abord l'info"],
       [1797865200, 1797867000, "Live: L'info maintenant"],
       [1797867000, 1797868800, "Live: L'info maintenant"],
@@ -8538,10 +8526,10 @@
       [1797966000, 1797967800, "Live: L'info maintenant"],
       [1797967800, 1797969600, "L'info maintenant"],
       [1797969600, 1797971400, "Live: L'info maintenant"],
-      [1797971400, 1797973200, "L'info maintenant"]
+      [1797971400, 1797973200, "L'info maintenant"],
+      [1797973200, 1797975000, "Live: L'info maintenant"]
     ],
-    "Savoir media (360p)": [
-      [1797856200, 1797858000, "Facteurs de risque"],
+    "CA|Savoir media (360p)": [
       [1797858000, 1797859800, "Générations sous pression"],
       [1797859800, 1797861060, "Kebec"],
       [1797861060, 1797861600, "Journée de prof"],
@@ -8641,10 +8629,10 @@
       [1797969300, 1797969600, "Le tour du sujet"],
       [1797969600, 1797971400, "Justice et châtiments"],
       [1797971400, 1797972300, "La préhistoire du Québec"],
-      [1797972300, 1797973200, "La préhistoire du Québec"]
+      [1797972300, 1797973200, "La préhistoire du Québec"],
+      [1797973200, 1797974460, "Bien bâti"]
     ],
-    "CBC Toronto": [
-      [1797857700, 1797858540, "PAW Patrol"],
+    "CA|CBC Toronto": [
       [1797858540, 1797858960, "Toopy and Binoo: Fabulous Adventures"],
       [1797858960, 1797859800, "Dino Ranch"],
       [1797859800, 1797860700, "Rusty Rivets"],
@@ -8710,10 +8698,10 @@
       [1797955200, 1797958800, "Anne With an E"],
       [1797958800, 1797962400, "Live: CBC Newsroom"],
       [1797962400, 1797966000, "Chateau DIY at Christmas"],
-      [1797966000, 1797973200, "Five Star Christmas"]
+      [1797966000, 1797973200, "Five Star Christmas"],
+      [1797973200, 1797976800, "The Great British Baking Show"]
     ],
-    "ICI Télé HD": [
-      [1797856200, 1797858000, "Mag TV"],
+    "CA|ICI Télé HD": [
       [1797858000, 1797859800, "Yoga Passion"],
       [1797859800, 1797861600, "Ukrainian Wave"],
       [1797861600, 1797863400, "Padelle & Grembiuli"],
@@ -8761,11 +8749,10 @@
       [1797966000, 1797967800, "Entre-nous"],
       [1797967800, 1797969600, "Ukrainian Wave"],
       [1797969600, 1797971400, "Mag TV"],
-      [1797971400, 1797973200, "Mixe-moi ça!"]
+      [1797971400, 1797973200, "Mixe-moi ça!"],
+      [1797973200, 1797976800, "Tele-Ritmo V"]
     ],
-    "Knowledge Network (720p)": [
-      [1797856200, 1797858000, "Hope for Wildlife"],
-      [1797858000, 1797858600, "Woolly Woolly"],
+    "CA|Knowledge Network (720p)": [
       [1797858600, 1797859200, "The Game Catchers"],
       [1797859200, 1797859800, "Tiny and Tall"],
       [1797859800, 1797860400, "Caillou"],
@@ -8862,9 +8849,10 @@
       [1797969600, 1797970800, "Carl the Collector"],
       [1797970800, 1797971400, "Peep and the Big Wide World"],
       [1797971400, 1797972600, "Caillou"],
-      [1797972600, 1797973200, "Miffy and Friends"]
+      [1797972600, 1797973200, "Miffy and Friends"],
+      [1797973200, 1797975000, "Stick Man"]
     ],
-    "Stingray Classic Rock (1080p)": [
+    "CA|Stingray Classic Rock (1080p)": [
       [1797850800, 1797865200, "Stingray Classic Rock"],
       [1797865200, 1797879600, "Stingray Classic Rock"],
       [1797879600, 1797894000, "Stingray Classic Rock"],
@@ -8875,7 +8863,7 @@
       [1797951600, 1797966000, "Stingray Classic Rock"],
       [1797966000, 1797980400, "Stingray Classic Rock"]
     ],
-    "Stingray Jukebox Oldies (1080p)": [
+    "CA|Stingray Jukebox Oldies (1080p)": [
       [1797850800, 1797865200, "Stingray Jukebox Oldies"],
       [1797865200, 1797879600, "Stingray Jukebox Oldies"],
       [1797879600, 1797894000, "Stingray Jukebox Oldies"],
@@ -8886,7 +8874,7 @@
       [1797951600, 1797966000, "Stingray Jukebox Oldies"],
       [1797966000, 1797980400, "Stingray Jukebox Oldies"]
     ],
-    "Stingray Hit List (1080p)": [
+    "CA|Stingray Hit List (1080p)": [
       [1797850800, 1797865200, "Stingray Hit List"],
       [1797865200, 1797879600, "Stingray Hit List"],
       [1797879600, 1797894000, "Stingray Hit List"],
@@ -8897,7 +8885,7 @@
       [1797951600, 1797966000, "Stingray Hit List"],
       [1797966000, 1797980400, "Stingray Hit List"]
     ],
-    "Stingray Pop Adult (1080p)": [
+    "CA|Stingray Pop Adult (1080p)": [
       [1797850800, 1797865200, "Stingray Pop Adult"],
       [1797865200, 1797879600, "Stingray Pop Adult"],
       [1797879600, 1797894000, "Stingray Pop Adult"],
@@ -8908,7 +8896,7 @@
       [1797951600, 1797966000, "Stingray Pop Adult"],
       [1797966000, 1797980400, "Stingray Pop Adult"]
     ],
-    "Stingray Easy Listening (1080p)": [
+    "CA|Stingray Easy Listening (1080p)": [
       [1797850800, 1797865200, "Stingray Easy Listening"],
       [1797865200, 1797879600, "Stingray Easy Listening"],
       [1797879600, 1797894000, "Stingray Easy Listening"],
@@ -8919,7 +8907,7 @@
       [1797951600, 1797966000, "Stingray Easy Listening"],
       [1797966000, 1797980400, "Stingray Easy Listening"]
     ],
-    "Stingray Flashback 70's (1080p)": [
+    "CA|Stingray Flashback 70's (1080p)": [
       [1797850800, 1797865200, "Stingray Flashback 70's"],
       [1797865200, 1797879600, "Stingray Flashback 70's"],
       [1797879600, 1797894000, "Stingray Flashback 70's"],
@@ -8930,7 +8918,7 @@
       [1797951600, 1797966000, "Stingray Flashback 70's"],
       [1797966000, 1797980400, "Stingray Flashback 70's"]
     ],
-    "Stingray Remember the 80s (1080p)": [
+    "CA|Stingray Remember the 80s (1080p)": [
       [1797850800, 1797865200, "Stingray Remember the '80s"],
       [1797865200, 1797879600, "Stingray Remember the '80s"],
       [1797879600, 1797894000, "Stingray Remember the '80s"],
@@ -8941,7 +8929,7 @@
       [1797951600, 1797966000, "Stingray Remember the '80s"],
       [1797966000, 1797980400, "Stingray Remember the '80s"]
     ],
-    "Stingray Nothin' But 90s (1080p)": [
+    "CA|Stingray Nothin' But 90s (1080p)": [
       [1797850800, 1797865200, "Stingray Nothin' but 90's"],
       [1797865200, 1797879600, "Stingray Nothin' but 90's"],
       [1797879600, 1797894000, "Stingray Nothin' but 90's"],
@@ -8952,7 +8940,7 @@
       [1797951600, 1797966000, "Stingray Nothin' but 90's"],
       [1797966000, 1797980400, "Stingray Nothin' but 90's"]
     ],
-    "Stingray Hot Country (1080p)": [
+    "CA|Stingray Hot Country (1080p)": [
       [1797850800, 1797865200, "Stingray Hot Country"],
       [1797865200, 1797879600, "Stingray Hot Country"],
       [1797879600, 1797894000, "Stingray Hot Country"],
@@ -8963,7 +8951,7 @@
       [1797951600, 1797966000, "Stingray Hot Country"],
       [1797966000, 1797980400, "Stingray Hot Country"]
     ],
-    "Stingray Smooth Jazz (1080p)": [
+    "CA|Stingray Smooth Jazz (1080p)": [
       [1797850800, 1797865200, "Stingray Smooth Jazz"],
       [1797865200, 1797879600, "Stingray Smooth Jazz"],
       [1797879600, 1797894000, "Stingray Smooth Jazz"],
@@ -8974,7 +8962,7 @@
       [1797951600, 1797966000, "Stingray Smooth Jazz"],
       [1797966000, 1797980400, "Stingray Smooth Jazz"]
     ],
-    "Stingray The Spa (1080p)": [
+    "CA|Stingray The Spa (1080p)": [
       [1797850800, 1797865200, "Stingray The Spa"],
       [1797865200, 1797879600, "Stingray The Spa"],
       [1797879600, 1797894000, "Stingray The Spa"],
@@ -8985,7 +8973,7 @@
       [1797951600, 1797966000, "Stingray The Spa"],
       [1797966000, 1797980400, "Stingray The Spa"]
     ],
-    "Music India (720p)": [
+    "IN|Music India (720p)": [
       [1797852600, 1797859800, "लगे रहो"],
       [1797859800, 1797867000, "लगे रहो"],
       [1797867000, 1797870600, "लव कनैक्शन"],
@@ -9007,8 +8995,7 @@
       [1797964200, 1797971400, "लगे रहो"],
       [1797971400, 1797975000, "लव कनैक्शन"]
     ],
-    "9X Jalwa (1080p)": [
-      [1797856200, 1797858000, "सुपर स्वैग"],
+    "IN|9X Jalwa (1080p)": [
       [1797858000, 1797859800, "सुपर स्वैग"],
       [1797859800, 1797861600, "जलवा ड्राइव वाली वाइब"],
       [1797861600, 1797863400, "जलवा मेलोडी वाली वाइब"],
@@ -9072,10 +9059,10 @@
       [1797966000, 1797967800, "रात भर"],
       [1797967800, 1797969600, "रात भर"],
       [1797969600, 1797971400, "रात भर"],
-      [1797971400, 1797973200, "रात भर"]
+      [1797971400, 1797973200, "रात भर"],
+      [1797973200, 1797975000, "रात भर"]
     ],
-    "9X Jhakaas (1080p)": [
-      [1797856200, 1797858000, "ब्रेकलेस - झकास हिट्स"],
+    "IN|9X Jhakaas (1080p)": [
       [1797858000, 1797859800, "ब्रेकलेस - झकास हिट्स"],
       [1797859800, 1797861600, "सॉलिड हिट्स"],
       [1797861600, 1797863400, "सॉलिड हिट्स"],
@@ -9139,9 +9126,10 @@
       [1797966000, 1797967800, "सॉलिड हिट्स"],
       [1797967800, 1797969600, "सॉलिड हिट्स"],
       [1797969600, 1797971400, "सॉलिड हिट्स"],
-      [1797971400, 1797973200, "सॉलिड हिट्स"]
+      [1797971400, 1797973200, "सॉलिड हिट्स"],
+      [1797973200, 1797975000, "सॉलिड हिट्स"]
     ],
-    "India Today": [
+    "IN|India Today": [
       [1797856200, 1797859800, "Super Six"],
       [1797859800, 1797863400, "To the Point"],
       [1797863400, 1797867000, "India First"],
@@ -9172,8 +9160,7 @@
       [1797962400, 1797964199, "In Da Club"],
       [1797964200, 1797975000, "News"]
     ],
-    "9XM (1080p)": [
-      [1797856200, 1797858000, "9एक्सएम बैजिलियन व्यूज"],
+    "IN|9XM (1080p)": [
       [1797858000, 1797859800, "9एक्सएम बैजिलियन व्यूज"],
       [1797859800, 1797861600, "9एक्सएम सुपर स्वैग"],
       [1797861600, 1797863400, "9एक्सएम सुपर स्वैग"],
@@ -9239,9 +9226,10 @@
       [1797966000, 1797967800, "9एक्सएम रात भार"],
       [1797967800, 1797969600, "9एक्सएम रात भार"],
       [1797969600, 1797971400, "9एक्सएम रात भार"],
-      [1797971400, 1797973200, "9एक्सएम रात भार"]
+      [1797971400, 1797973200, "9एक्सएम रात भार"],
+      [1797973200, 1797975000, "9एक्सएम रात भार"]
     ],
-    "Zoom (720p)": [
+    "IN|Zoom (720p)": [
       [1797852600, 1797859800, "रिक्वेस्ट वाला शो"],
       [1797859800, 1797863400, "फैब 10"],
       [1797863400, 1797867000, "माइ दिल गोज ज़ूम"],
@@ -9268,8 +9256,7 @@
       [1797967800, 1797971400, "लव कॉकटेल"],
       [1797971400, 1797982200, "नाइटआउट"]
     ],
-    "9X Tashan (1080p)": [
-      [1797856200, 1797858000, "Yaaran Di Gedi"],
+    "IN|9X Tashan (1080p)": [
       [1797858000, 1797859800, "Yaaran Di Gedi"],
       [1797859800, 1797861600, "9x Tashan Cypher"],
       [1797861600, 1797863400, "9x Tashan Cypher"],
@@ -9333,9 +9320,10 @@
       [1797966000, 1797967800, "Saari Raat"],
       [1797967800, 1797969600, "Saari Raat"],
       [1797969600, 1797971400, "Saari Raat"],
-      [1797971400, 1797973200, "Saari Raat"]
+      [1797971400, 1797973200, "Saari Raat"],
+      [1797973200, 1797975000, "Saari Raat"]
     ],
-    "Sangeet Bangla (720p)": [
+    "IN|Sangeet Bangla (720p)": [
       [1797856200, 1797859800, "Howrah Bridge"],
       [1797859800, 1797863400, "Tumi Je Amar"],
       [1797863400, 1797867000, "SB Lyrical"],
@@ -9370,8 +9358,7 @@
       [1797967800, 1797971400, "Tumi Je Amar"],
       [1797971400, 1797975000, "SB Public Demand"]
     ],
-    "Peppers TV (576p)": [
-      [1797856200, 1797858000, "கந்தசஷ்டிக்கவசம்"],
+    "IN|Peppers TV (576p)": [
       [1797858000, 1797859800, "சிவாலயம்"],
       [1797859800, 1797861600, "கும்பாபிஷேகம்"],
       [1797861600, 1797863400, "பன்னிரு திருமுறை"],
@@ -9423,7 +9410,7 @@
       [1797962400, 1797964199, "இஷ்ட தெய்வம்"],
       [1797964200, 1797984600, "ரிலீஜியஸ் ப்ரோக்ராம்"]
     ],
-    "PTC Chakde (720p)": [
+    "IN|PTC Chakde (720p)": [
       [1797854400, 1797861600, "Gurbani From Huzoor Saheb Nanded Live"],
       [1797861600, 1797861900, "Religious Content"],
       [1797861900, 1797863400, "Teleshop"],
@@ -9457,7 +9444,7 @@
       [1797964200, 1797967800, "Beat Drop"],
       [1797967800, 1797989400, "Chak De Hits"]
     ],
-    "PTC Music (720p)": [
+    "IN|PTC Music (720p)": [
       [1797856200, 1797859800, "PTC Music"],
       [1797859800, 1797863400, "PTC Music"],
       [1797863400, 1797867000, "PTC Music"],
@@ -9492,7 +9479,7 @@
       [1797967800, 1797971400, "PTC Music"],
       [1797971400, 1797975000, "PTC Music"]
     ],
-    "Insync (576p)": [
+    "IN|Insync (576p)": [
       [1797856200, 1797859800, "क्लासिकली योर्स"],
       [1797859800, 1797861600, "फ्यूज़न कैफ़े"],
       [1797861600, 1797863400, "गूँज"],
@@ -9539,8 +9526,7 @@
       [1797967800, 1797971400, "क्लासिकली योर्स"],
       [1797971400, 1797975000, "माय लाइफ माय म्यूजिक"]
     ],
-    "Songdew TV (396p)": [
-      [1797856800, 1797858600, "Songdew Select"],
+    "IN|Songdew TV (396p)": [
       [1797858600, 1797858900, "Take 7"],
       [1797858900, 1797859200, "Songdew Fresh"],
       [1797859200, 1797859800, "POP"],
@@ -9748,9 +9734,10 @@
       [1797971100, 1797972000, "ROCK"],
       [1797972000, 1797972600, "Music Dil Se"],
       [1797972600, 1797972900, "Songdew Fresh"],
-      [1797972900, 1797973200, "Take 7"]
+      [1797972900, 1797973200, "Take 7"],
+      [1797973200, 1797974400, "Songdew Select"]
     ],
-    "Public Movies (576p)": [
+    "IN|Public Movies (576p)": [
       [1797856200, 1797867000, "Movie"],
       [1797867000, 1797877799, "Movie"],
       [1797877800, 1797888600, "Movie"],
@@ -9763,8 +9750,7 @@
       [1797953400, 1797964199, "Movie"],
       [1797964200, 1797975000, "Movie"]
     ],
-    "Safari TV (576p)": [
-      [1797856200, 1797858000, "Sanchariyude Diarikurippukal"],
+    "IN|Safari TV (576p)": [
       [1797858000, 1797859800, "Movies On The Road"],
       [1797859800, 1797861600, "City Tour"],
       [1797861600, 1797863400, "Movies On The Road"],
@@ -9828,9 +9814,10 @@
       [1797966000, 1797967800, "Face To Face"],
       [1797967800, 1797969600, "Around The World In 30 Mins"],
       [1797969600, 1797971400, "Sanchariyude Diarikurippukal"],
-      [1797971400, 1797973200, "Sahasam"]
+      [1797971400, 1797973200, "Sahasam"],
+      [1797973200, 1797975000, "Sancharam"]
     ],
-    "Tabbar Hits (1080p)": [
+    "IN|Tabbar Hits (1080p)": [
       [1797856200, 1797859800, "Tabbar Hits"],
       [1797859800, 1797863400, "Tabbar Hits"],
       [1797863400, 1797867000, "Tabbar Hits"],
@@ -9865,8 +9852,7 @@
       [1797967800, 1797971400, "Tabbar Hits"],
       [1797971400, 1797975000, "Tabbar Hits"]
     ],
-    "Tarang Music (720p)": [
-      [1797854400, 1797858000, "Top 20"],
+    "IN|Tarang Music (720p)": [
       [1797858000, 1797861600, "TM Brand New"],
       [1797861600, 1797863400, "Teleshopping"],
       [1797863400, 1797863820, "Fresh Arrived"],
@@ -9900,7 +9886,7 @@
       [1797912000, 1797913800, "Ollywood Chhunka"],
       [1797913800, 1797917400, "Top 20"]
     ],
-    "Balle Balle (720p)": [
+    "IN|Balle Balle (720p)": [
       [1797856200, 1797859800, "Balle Beats"],
       [1797859800, 1797863400, "Balle Beats"],
       [1797863400, 1797867000, "Balle Beats"],
@@ -9919,7 +9905,7 @@
       [1797906600, 1797910200, "Breakless Beats"],
       [1797910200, 1797921000, "Balle Beats"]
     ],
-    "Bhojpuri Cinema (720p)": [
+    "IN|Bhojpuri Cinema (720p)": [
       [1797851460, 1797863400, "Bitiya Chhati Mai Ke"],
       [1797863400, 1797875160, "Batasha Chacha"],
       [1797875160, 1797885300, "Rang De Basanti"],
@@ -9928,7 +9914,7 @@
       [1797899400, 1797910200, "Movie To Be Announced"],
       [1797910200, 1797921000, "Movie To Be Announced"]
     ],
-    "DD Sports (1080p)": [
+    "IN|DD Sports (1080p)": [
       [1797822000, 1797861600, "Khelo India Youth Games"],
       [1797861600, 1797863400, "Telangana Day 10; Khelo India Youth Games"],
       [1797863400, 1797867000, "The Great Indian Cricket Show"],
@@ -9948,7 +9934,7 @@
       [1797899400, 1797910200, "Sports Programme"],
       [1797910200, 1797921000, "Sports Programme"]
     ],
-    "ETV Cinema (396p)": [
+    "IN|ETV Cinema (396p)": [
       [1797849000, 1797859020, "Pelli Pandiri"],
       [1797859020, 1797859800, "Telugu Hits"],
       [1797859800, 1797870600, "Meena"],
@@ -9960,7 +9946,7 @@
       [1797903000, 1797913800, "Gaja Donga"],
       [1797913800, 1797924600, "Jagan Mohini"]
     ],
-    "ATG Live (720p)": [
+    "SE|ATG Live (720p)": [
       [1797850800, 1797869400, "V4 Live"],
       [1797869400, 1797870600, "Tips inför V64"],
       [1797870600, 1797872400, "Dagens Sport"],
@@ -9980,8 +9966,7 @@
       [1797957000, 1797958800, "Dagens Sport"],
       [1797958800, 1797975000, "V64 Live"]
     ],
-    "Golf Channel": [
-      [1797843600, 1797858000, "HERO DUBAI DESERT CLASSIC"],
+    "CZ|Golf Channel": [
       [1797858000, 1797870600, "HERO DUBAI DESERT CLASSIC"],
       [1797870600, 1797872400, "Titleist: Roadshow 2026"],
       [1797872400, 1797876000, "Sněhulák"],
@@ -9996,8 +9981,7 @@
       [1797963300, 1797965100, "Cestování s golfem za zážitky"],
       [1797965100, 1797980400, "Qatar Masters"]
     ],
-    "Ocko (540p)": [
-      [1797854400, 1797858000, "1CHARTED"],
+    "CZ|Ocko (540p)": [
       [1797858000, 1797861600, "ÓČKO HITY"],
       [1797861600, 1797862800, "NEW MUSIC RADAR"],
       [1797862800, 1797872400, "ÓČKO HITY"],
@@ -10024,9 +10008,10 @@
       [1797959100, 1797962400, "CZ & SK"],
       [1797962400, 1797969600, "ÓČKO HITY"],
       [1797969600, 1797971400, "KOŤÁK LIVE"],
-      [1797971400, 1797973200, "HOT HITY"]
+      [1797971400, 1797973200, "HOT HITY"],
+      [1797973200, 1797976800, "ÓČKO FLIRT"]
     ],
-    "Ocko Black": [
+    "CZ|Ocko Black": [
       [1797850800, 1797876000, "WORKIN"],
       [1797876000, 1797879600, "CZ&SK"],
       [1797879600, 1797883200, "TRUESCHOOL"],
@@ -10037,19 +10022,20 @@
       [1797937200, 1797962400, "WORKIN"],
       [1797962400, 1797966000, "CZ&SK"],
       [1797966000, 1797969600, "GRIME TIME"],
-      [1797969600, 1797973200, "O BLACK LIST"]
+      [1797969600, 1797973200, "O BLACK LIST"],
+      [1797973200, 1797976800, "REWIND! 5. ELEMENT"]
     ],
-    "Ocko Expres (540p)": [
+    "CZ|Ocko Expres (540p)": [
       [1797850800, 1797883200, "Expres PM"],
       [1797883200, 1797886800, "Expres TOP"],
       [1797886800, 1797915600, "Expres NITE"],
       [1797915600, 1797933600, "Expres AM"],
       [1797933600, 1797937200, "Expres TOP"],
       [1797937200, 1797969600, "Expres PM"],
-      [1797969600, 1797973200, "Expres HOT"]
+      [1797969600, 1797973200, "Expres HOT"],
+      [1797973200, 1798002000, "Expres NITE"]
     ],
-    "Ocko Star": [
-      [1797829200, 1797858000, "NEJVĚTŠÍ HITY"],
+    "CZ|Ocko Star": [
       [1797858000, 1797861600, "OLDSCHOOL"],
       [1797861600, 1797865200, "DIVOKEJ BILL: G2 ACOUSTIC STAGE"],
       [1797865200, 1797868800, "TOP12 1989"],
@@ -10067,10 +10053,52 @@
       [1797955200, 1797958800, "TOP12 1989"],
       [1797958800, 1797962400, "NEJVĚTŠÍ HITY"],
       [1797962400, 1797966000, "TOP12 OZZY"],
-      [1797966000, 1797973200, "ČESKÝ MEJDAN S IMPULSEM"]
+      [1797966000, 1797973200, "ČESKÝ MEJDAN S IMPULSEM"],
+      [1797973200, 1797976800, "TOP12 HANA ZAGOROVÁ"]
     ],
-    "TVP World": [
-      [1797857700, 1797858000, "Weather"],
+    "PL|Euronews": [
+      [1797854400, 1797862500, "Euronews Now"],
+      [1797862500, 1797868800, "Euronews Now"],
+      [1797868800, 1797869880, "The European debrief"],
+      [1797869880, 1797870600, "News"],
+      [1797870600, 1797878880, "The European debrief"],
+      [1797878880, 1797879600, "Business Line"],
+      [1797879600, 1797882360, "The European debrief"],
+      [1797882360, 1797883200, "East west connect"],
+      [1797883200, 1797885000, "The European debrief"],
+      [1797885000, 1797885900, "News"],
+      [1797885900, 1797893160, "The European debrief"],
+      [1797893160, 1797894000, "News"],
+      [1797894000, 1797902100, "The European debrief"],
+      [1797902100, 1797910200, "The European debrief"],
+      [1797910200, 1797911160, "The European debrief"],
+      [1797911160, 1797912000, "News"],
+      [1797912000, 1797919200, "The European debrief"],
+      [1797919200, 1797926400, "Wake up Europe"],
+      [1797926400, 1797928200, "News"],
+      [1797928200, 1797929280, "Wake up Europe"],
+      [1797929280, 1797931800, "News"],
+      [1797931800, 1797932760, "Wake up Europe"],
+      [1797932760, 1797935400, "News"],
+      [1797935400, 1797936360, "Euronews Now"],
+      [1797936360, 1797937200, "News"],
+      [1797937200, 1797938160, "Euronews Now"],
+      [1797938160, 1797939000, "News"],
+      [1797939000, 1797939960, "Euronews Now"],
+      [1797939960, 1797940800, "News"],
+      [1797940800, 1797943560, "Euronews Now"],
+      [1797943560, 1797944400, "East west connect"],
+      [1797944400, 1797952500, "Euronews Now"],
+      [1797952500, 1797954300, "Euronews Now"],
+      [1797954300, 1797955200, "News"],
+      [1797955200, 1797956280, "The European debrief"],
+      [1797956280, 1797957000, "News"],
+      [1797957000, 1797966000, "The European debrief"],
+      [1797966000, 1797971400, "The European debrief"],
+      [1797971400, 1797972300, "News"],
+      [1797972300, 1797978660, "The European debrief"]
+    ],
+    "PL|TVP World": [
       [1797858000, 1797858900, "World News"],
       [1797858900, 1797859800, "World Talks"],
       [1797859800, 1797860400, "World News Flash"],
@@ -10219,9 +10247,10 @@
       [1797970200, 1797970500, "World News Online"],
       [1797970500, 1797971400, "World Talks"],
       [1797971400, 1797971700, "World News Flash"],
-      [1797971700, 1797973200, "How We Got Here"]
+      [1797971700, 1797973200, "How We Got Here"],
+      [1797973200, 1797974100, "World News"]
     ],
-    "TVP Polonia": [
+    "PL|TVP Polonia": [
       [1797857700, 1797861000, "Taniec z rosyjskim niedźwiedziem, część 4"],
       [1797861000, 1797861600, "Polacy światu"],
       [1797861600, 1797862200, "Serwis Info"],
@@ -10286,8 +10315,7 @@
       [1797967500, 1797970800, "Stulecie Winnych 2"],
       [1797970800, 1797974100, "Ojciec Mateusz 4"]
     ],
-    "TVP Info": [
-      [1797856200, 1797858000, "Serwis Info Dzień"],
+    "PL|TVP Info": [
       [1797858000, 1797859440, "Serwis Info Dzień"],
       [1797859440, 1797859800, "Pogoda Info"],
       [1797859800, 1797861000, "Program informacyjny 14.30"],
@@ -10390,9 +10418,10 @@
       [1797965880, 1797967080, "Pytanie dnia"],
       [1797967080, 1797969600, "Trójkąt Polityczny"],
       [1797969600, 1797972300, "Kwiatki polskie"],
-      [1797972300, 1797973800, "Panorama"]
+      [1797972300, 1797973800, "Panorama"],
+      [1797973800, 1797975000, "Oko na świat"]
     ],
-    "TVR Folclor": [
+    "RO|TVR Folclor": [
       [1797854400, 1797860999, "Cântec românesc"],
       [1797861000, 1797861599, "Etnografica"],
       [1797861600, 1797868799, "Mostenirea cantecului"],
@@ -10416,10 +10445,10 @@
       [1797958800, 1797962399, "Tezaur folcloric"],
       [1797962400, 1797965999, "Ora de aur"],
       [1797966000, 1797972599, "Scena românilor"],
-      [1797972600, 1797973199, "Etnografica"]
+      [1797972600, 1797973199, "Etnografica"],
+      [1797973200, 1797976799, "Cu lăutarii după mine"]
     ],
-    "TVR Sport": [
-      [1797855000, 1797857999, "Ora de sport"],
+    "RO|TVR Sport": [
       [1797858000, 1797859799, "EROII TERENULUI"],
       [1797859800, 1797861599, "RETROSPORT"],
       [1797861600, 1797862199, "JURNAL SPORT"],
@@ -10462,7 +10491,7 @@
       [1797966000, 1797966599, "SPORT EXPRES"],
       [1797966600, 1797974399, "Campionatul European de Canotaj Varese, Italia"]
     ],
-    "Bollywood Film": [
+    "RO|Bollywood Film": [
       [1797851700, 1797860399, "Nebun de dragoste"],
       [1797860400, 1797869399, "Suflete nepereche"],
       [1797869400, 1797880799, "Testul de iubire"],
@@ -10477,8 +10506,7 @@
       [1797957300, 1797967499, "Articolul 420"],
       [1797967500, 1797976199, "Don 2"]
     ],
-    "EMI TV": [
-      [1797847200, 1797857999, "Petale de cantec"],
+    "RO|EMI TV": [
       [1797858000, 1797868799, "Artistii si muzica sufletului tau"],
       [1797868800, 1797872399, "Artistii si muzica sufletului tau"],
       [1797872400, 1797875999, "Artistii si muzica sufletului tau"],
@@ -10494,7 +10522,7 @@
       [1797962400, 1797969599, "Petrecem impreuna"],
       [1797969600, 1797980399, "Direct pentru tine"]
     ],
-    "Mooz Dance": [
+    "RO|Mooz Dance": [
       [1797840000, 1797861599, "Mooz & Dance"],
       [1797861600, 1797875999, "Moves @ Mooz"],
       [1797876000, 1797890399, "Mooz To The Club"],
@@ -10504,7 +10532,7 @@
       [1797948000, 1797962399, "Moves @ Mooz"],
       [1797962400, 1797976799, "Mooz To The Club"]
     ],
-    "Mooz Hits": [
+    "RO|Mooz Hits": [
       [1797840000, 1797861599, "Mooz My Day"],
       [1797861600, 1797875999, "Moozmix"],
       [1797876000, 1797890399, "World Of Mooz"],
@@ -10514,7 +10542,7 @@
       [1797948000, 1797962399, "Moozmix"],
       [1797962400, 1797976799, "World Of Mooz"]
     ],
-    "Mooz Ro!": [
+    "RO|Mooz Ro!": [
       [1797850800, 1797861599, "Mooz 1016"],
       [1797861600, 1797875999, "Moozik 4X4"],
       [1797876000, 1797890399, "Play: Mooz Ro"],
@@ -10526,7 +10554,7 @@
       [1797948000, 1797962399, "Moozik 4X4"],
       [1797962400, 1797976799, "Play: Mooz Ro"]
     ],
-    "Nostalgia TV (1080p)": [
+    "RO|Nostalgia TV (1080p)": [
       [1797851700, 1797859799, "Concert Marcel Pavel"],
       [1797859800, 1797865199, "Mica prințesă"],
       [1797865200, 1797870599, "Generalul"],
@@ -10546,8 +10574,7 @@
       [1797962400, 1797969599, "Terra Nostra"],
       [1797969600, 1797976799, "Crima"]
     ],
-    "Party Mix (1080p)": [
-      [1797854400, 1797857999, "Hai la joc la joc la joc, să vă fie cu noroc"],
+    "RO|Party Mix (1080p)": [
       [1797858000, 1797861599, "Hai la joc la joc la joc, să vă fie cu noroc"],
       [1797861600, 1797865199, "Hai la joc la joc la joc, să vă fie cu noroc"],
       [1797865200, 1797868799, "Hai la joc la joc la joc, să vă fie cu noroc"],
@@ -10579,9 +10606,10 @@
       [1797958800, 1797962399, "Ia mai toarnă un păhărel să ne veselim nițel"],
       [1797962400, 1797965999, "Ia mai toarnă un păhărel să ne veselim nițel"],
       [1797966000, 1797969599, "Ia mai toarnă un păhărel să ne veselim nițel"],
-      [1797969600, 1797973199, "Ia mai toarnă un păhărel să ne veselim nițel"]
+      [1797969600, 1797973199, "Ia mai toarnă un păhărel să ne veselim nițel"],
+      [1797973200, 1797976799, "Ia mai toarnă un păhărel să ne veselim nițel"]
     ],
-    "TraLaLa TV": [
+    "RO|TraLaLa TV": [
       [1797847200, 1797861600, "CARUSEL MUZICAL"],
       [1797861600, 1797865200, "ORA DE ENGLEZĂ"],
       [1797865200, 1797868800, "ZIGALOO ȘI PRIETENII"],
@@ -10602,10 +10630,7 @@
       [1797962400, 1797966000, "TOP TRALALA"],
       [1797966000, 1797980400, "NOAPTE BUNĂ, SOMN UȘOR"]
     ],
-    "DR Ramasjang (720p)": [
-      [1797856500, 1797858000, "Lucky Luke - De sidste bisonokser"],
-      [1797858000, 1797858300, "Æblerup"],
-      [1797858300, 1797858600, "Æblerup"],
+    "DK|DR Ramasjang (720p)": [
       [1797858600, 1797859800, "Hotel Transylvania"],
       [1797859800, 1797860400, "Høj"],
       [1797860400, 1797861300, "De tre musketerer"],
@@ -10699,7 +10724,7 @@
       [1797966000, 1797966900, "Godnat - nu går vi i seng"],
       [1797966900, 1797976800, "Ramasjang sover"]
     ],
-    "The Voice (720p)": [
+    "BG|The Voice (720p)": [
       [1797847800, 1797868800, "We Love Music"],
       [1797868800, 1797875100, "THE VOICE WISHLIST"],
       [1797875100, 1797876000, "1 ARTIST 3 HITS"],
@@ -10713,7 +10738,7 @@
       [1797961800, 1797962400, "1 ARTIST 3 HITS"],
       [1797962400, 1797976800, "We Love Music"]
     ],
-    "Inooro TV": [
+    "KE|Inooro TV": [
       [1797847200, 1797868800, "Inooro TV"],
       [1797868800, 1797890400, "Inooro TV"],
       [1797890400, 1797912000, "Inooro TV"],
@@ -10721,8 +10746,7 @@
       [1797933600, 1797955200, "Inooro TV"],
       [1797955200, 1797976800, "Inooro TV"]
     ],
-    "K24 (1080p)": [
-      [1797856200, 1797858000, "Super Book"],
+    "KE|K24 (1080p)": [
       [1797858000, 1797859800, "Shot Cuts"],
       [1797859800, 1797861600, "Rocka-Bye Island"],
       [1797861600, 1797867000, "Beat Box"],
@@ -10754,10 +10778,10 @@
       [1797962400, 1797966000, "Orphans Of A Nation"],
       [1797966000, 1797967800, "MTV Shuga Down South"],
       [1797967800, 1797969600, "BBC- Dira Ya Dunia"],
-      [1797969600, 1797973200, "The Light"]
+      [1797969600, 1797973200, "The Light"],
+      [1797973200, 1797991200, "Al Jazeera"]
     ],
-    "Akili Kids!": [
-      [1797854400, 1797858000, "The Save-Ums!"],
+    "KE|Akili Kids!": [
       [1797858000, 1797861600, "Sesame Street Friends"],
       [1797861600, 1797865200, "Esme And Roy"],
       [1797865200, 1797868800, "Relative Race"],
@@ -10789,9 +10813,10 @@
       [1797958800, 1797962400, "Ubongo Kids - English"],
       [1797962400, 1797966000, "Akili And Me - English"],
       [1797966000, 1797969600, "Christmas with A Prince: The Royal..."],
-      [1797969600, 1797973200, "Team Umizoomi"]
+      [1797969600, 1797973200, "Team Umizoomi"],
+      [1797973200, 1797976800, "The Save-Ums!"]
     ],
-    "MNB Sport (1080p)": [
+    "MN|MNB Sport (1080p)": [
       [1797865200, 1797915900, "Эфир завсарлав"],
       [
         1797915900,

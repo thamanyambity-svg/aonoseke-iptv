@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight, Play } from 'lucide-react';
 import { CinematicBg } from './CinematicBg.tsx';
 import { fetchPosters } from '../lib/posters.ts';
 import { fetchFilms } from '../lib/films.ts';
+import { epgKey } from '../lib/epg.ts';
 import { FilmsRow, FILMS_ID } from './FilmsRow.tsx';
 import type { Film } from '../lib/films.ts';
 import type { Poster } from '../lib/posters.ts';
@@ -57,7 +58,7 @@ function Poster({ channel, onSelect }: { channel: Channel; onSelect: (c: Channel
       </span>
       <span className="bh-card-name">{title}</span>
       <span className="bh-card-sub">{countryFlag(channel.country)} {channel.group}</span>
-      <NowLine name={channel.name} className="bh-card-now" />
+      <NowLine name={epgKey(channel)} className="bh-card-now" />
     </button>
   );
 }

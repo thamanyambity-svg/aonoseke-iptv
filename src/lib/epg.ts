@@ -1,8 +1,8 @@
 /**
  * Guide des programmes (EPG) : quoi à l'antenne maintenant et ensuite, par chaîne.
  *
- * Les données viennent de `public/epg.json`, reconstruit toutes les 6 h par un workflow à partir des guides
- * communautaires (association par nom de chaîne, dans le même pays). Seule une partie des chaînes a un guide :
+ * Les données viennent de `public/epg.json`, reconstruit deux fois par jour par un workflow à partir des guides
+ * communautaires (association par nom de chaîne, dans le même pays ; clé = `PAYS|nom`, voir {@link epgKey}). Seule une partie des chaînes a un guide :
  * sans guide, l'interface n'affiche simplement rien.
  *
  * @module epg
@@ -36,6 +36,10 @@ export function parseEpg(raw: unknown): EpgData | null {
   }
   return { generatedAt: r.generatedAt, channels };
 }
+
+/** Clé d'une chaîne dans epg.json : pays + nom (même nom dans deux pays = deux entrées). */
+export const epgKey = (ch: { name: string; country?: string | undefined }): string =>
+  `${(ch.country ?? '').toUpperCase()}|${ch.name}`;
 
 export interface NowNext {
   current: Programme | null;

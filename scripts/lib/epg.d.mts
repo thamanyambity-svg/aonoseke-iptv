@@ -9,3 +9,5 @@ export function parseXmltv(
   wanted: Set<string> | null | undefined,
 ): { names: Map<string, string>; programmes: Map<string, Programme[]> };
 export function filesForCountry(country: string, available: string[]): string[];
+
+export function epgKey(ch: { name?: string; country?: string }): string;

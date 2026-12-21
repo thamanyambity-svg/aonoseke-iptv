@@ -27,11 +27,11 @@ function writeSubtitlePref(lang: string): void {
   try { localStorage.setItem(SUBTITLE_PREF_KEY, lang); } catch { /* mode privé */ }
 }
 
-export const Player: React.FC<PlayerProps> = ({ url, backups, channelName, onError }): JSX.Element => {
+export const Player: React.FC<PlayerProps> = ({ url, backups, channelName, remoteActive = true, onError }): JSX.Element => {
   const videoRef = useRef<HTMLVideoElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   // Télécommande : touches lecture/pause du direct (la liste de chaînes gère chaîne +/-).
-  useMediaRemote(() => videoRef.current);
+  useMediaRemote(() => videoRef.current, { enabled: remoteActive });
   const hlsRef = useRef<Hls | null>(null);
   // onError est lu via une ref : une fonction recréée à chaque rendu du parent
   // ne doit pas relancer la lecture (l'effet HLS ne dépend que de `url`).

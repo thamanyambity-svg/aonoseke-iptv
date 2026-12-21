@@ -14,12 +14,19 @@ export function normName(name) {
     .replace(/[^a-z0-9]+/g, '');
 }
 
+/** Clé d'une chaîne dans epg.json : pays + nom (deux chaînes de même nom dans des pays différents restent distinctes). */
+export function epgKey(ch) {
+  return `${String(ch?.country ?? '').toUpperCase()}|${ch?.name ?? ''}`;
+}
+
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
 export function decodeEntities(s) {
   return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, g) => {
     if (g[0] === '#') {
       const code = g[1].toLowerCase() === 'x' ? parseInt(g.slice(2), 16) : parseInt(g.slice(1), 10);
-      return Number.isFinite(code) ? String.fromCodePoint(code) : m;
+      return Number.isInteger(code) && code >= 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff)
+        ? String.fromCodePoint(code)
+        : m;
     }
     return ENTITIES[g.toLowerCase()] ?? m;
   });

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { normName, parseXmltv, parseXmltvTime, filesForCountry, decodeEntities } from '../../../scripts/lib/epg.mjs';
+import { normName, parseXmltv, parseXmltvTime, filesForCountry, decodeEntities, epgKey } from '../../../scripts/lib/epg.mjs';
 
 describe('guide : association des noms', () => {
   it('normalise accents, qualité et ponctuation', () => {
@@ -17,6 +17,17 @@ describe('guide : association des noms', () => {
   it('décode les entités et les heures XMLTV avec fuseau', () => {
     expect(decodeEntities('L&apos;info &amp; sport &#233;')).toBe("L'info & sport é");
     expect(parseXmltvTime('20261221050000 +0100')).toBe(Date.UTC(2026, 11, 21, 4, 0, 0));
+  });
+
+  it('laisse intactes les entités hors Unicode (sans lever d’erreur)', () => {
+    expect(decodeEntities('a&#x110000;b')).toBe('a&#x110000;b');
+    expect(decodeEntities('a&#xD800;b')).toBe('a&#xD800;b');
+    expect(decodeEntities('a&#99999999999;b')).toBe('a&#99999999999;b');
+  });
+
+  it('distingue deux chaînes de même nom dans des pays différents', () => {
+    expect(epgKey({ name: 'Euronews', country: 'pl' })).toBe('PL|Euronews');
+    expect(epgKey({ name: 'Euronews', country: 'FR' })).not.toBe(epgKey({ name: 'Euronews', country: 'PL' }));
   });
 });
 

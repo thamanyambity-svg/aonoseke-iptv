@@ -4,12 +4,13 @@
 // d'epgshare01.online. Association par nom de chaîne, dans le même pays uniquement.
 import { readFile, writeFile } from 'node:fs/promises';
 import { gunzipSync } from 'node:zlib';
-import { normName, parseXmltv, filesForCountry } from './lib/epg.mjs';
+import { normName, parseXmltv, filesForCountry, epgKey } from './lib/epg.mjs';
 
 const BASE = 'https://epgshare01.online/epgshare01/';
 const PAST_H = 2;
 const FUTURE_H = 30;
 const MAX_GZ = 60 * 1024 * 1024;
+const MAX_XML = 400 * 1024 * 1024; // taille maximale après décompression
 
 async function get(url, binary) {
   const res = await fetch(url, { signal: AbortSignal.timeout(120000), headers: { 'user-agent': 'aonoseke-epg/1.0' } });
@@ -45,7 +46,8 @@ for (const [cc, list] of byCountry) {
     try {
       const gz = await get(`${BASE}epg_ripper_${f}.xml.gz`, true);
       if (gz.length > MAX_GZ) continue;
-      xml = gunzipSync(gz).toString('utf8');
+      // maxOutputLength : zlib s'arrête (erreur) au-delà, sans épuiser la mémoire du runner
+      xml = gunzipSync(gz, { maxOutputLength: MAX_XML }).toString('utf8');
     } catch (e) {
       console.warn(`⚠ ${f}: ${e.message}`);
       continue;
@@ -53,20 +55,30 @@ for (const [cc, list] of byCountry) {
     const { names } = parseXmltv(xml, from, to, new Set());
     const wanted = new Map();
     for (const ch of list) {
-      if (out[ch.name]) continue;
+      const key = epgKey(ch);
+      if (out[key]) continue;
       const id = names.get(normName(ch.name));
-      if (id) wanted.set(id, [...(wanted.get(id) ?? []), ch.name]);
+      if (id) wanted.set(id, [...(wanted.get(id) ?? []), key]);
     }
     if (!wanted.size) continue;
     const { programmes } = parseXmltv(xml, from, to, new Set(wanted.keys()));
     for (const [id, progs] of programmes) {
-      for (const name of wanted.get(id) ?? []) {
-        out[name] = progs;
+      for (const key of wanted.get(id) ?? []) {
+        out[key] = progs;
         matchedChannels++;
       }
     }
     console.log(`${f}: ${programmes.size} chaînes avec programmes`);
   }
+}
+
+// Garde-fou : une source en panne ne doit pas effacer le guide publié.
+const previous = await readFile(new URL('../public/epg.json', import.meta.url), 'utf8')
+  .then((t) => Object.keys(JSON.parse(t).channels ?? {}).length)
+  .catch(() => 0);
+if (matchedChannels === 0 || (previous > 0 && matchedChannels < previous * 0.5)) {
+  console.error(`✗ ${matchedChannels} chaînes avec guide (précédent : ${previous}) : guide existant conservé.`);
+  process.exit(1);
 }
 
 const result = { generatedAt: new Date(now).toISOString(), channels: out };

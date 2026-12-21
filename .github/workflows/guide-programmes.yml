@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   epg:
+    # Le guide est toujours publié depuis main (un lancement manuel depuis une autre branche ne fait rien).
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -34,9 +36,10 @@ jobs:
             git config user.name  "aonoseke-bot"
             git config user.email "bot@aonoseke.local"
             git add public/epg.json
-            git commit -m "chore: guide des programmes [skip ci]"
+            # Pas de « [skip ci] » : Vercel (intégration Git) ignore sinon le commit et le guide publié resterait périmé.
+            git commit -m "chore: guide des programmes"
             git pull --rebase origin main
-            git push
+            git push origin HEAD:main
           else
             echo "Aucun changement."
           fi

@@ -24,6 +24,7 @@ import { useDeadChannels } from './hooks/useDeadChannels.ts';
 import { filterPlayable } from './utils/playableChannels.ts';
 import { isNativeApp } from './lib/nativeAuth.ts';
 import { fetchPlaylistJson, playlistSources } from './lib/playlistSource.ts';
+import { epgKey } from './lib/epg.ts';
 import { FilmPlayer } from './components/FilmPlayer.tsx';
 import type { Film } from './lib/films.ts';
 import { useBackNavigation } from './hooks/useBackNavigation.ts';
@@ -207,6 +208,7 @@ function App(): JSX.Element {
         error={error}
         banners={ads.banners}
         adsEnabled={ads.enabled}
+        zapEnabled={!!activeChannel && !openFilm && !showProfile && !prerollAd && activeTab !== 'directory'}
       />
 
       <main className="main-content">
@@ -254,7 +256,8 @@ function App(): JSX.Element {
               <Player
                 url={activeChannel?.url ?? ''}
                 backups={activeChannel?.backups}
-                channelName={activeChannel?.name}
+                channelName={activeChannel ? epgKey(activeChannel) : undefined}
+                remoteActive={!openFilm && !showProfile}
                 onError={(msg) => {
                   setError(
                     activeChannel?.geoBlocked

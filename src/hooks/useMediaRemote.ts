@@ -2,6 +2,8 @@ import { useEffect, useRef } from 'react';
 import { mediaKeyAction } from '../utils/spatialNav.ts';
 
 export interface MediaRemoteOptions {
+  /** false : le lecteur n'est pas au premier plan (film ouvert, profil…), il ignore la télécommande. Défaut : true. */
+  enabled?: boolean;
   /** Avance/retour rapide (±10 s) : pour les films, pas pour le direct. */
   seek?: boolean;
   /** Gauche/droite font aussi avancer/reculer quand aucun bouton n'a le focus (films). */
@@ -23,6 +25,7 @@ export function useMediaRemote(getVideo: () => HTMLVideoElement | null | undefin
   useEffect(() => {
     const onKey = (e: KeyboardEvent): void => {
       if (isField(e.target)) return;
+      if (optRef.current.enabled === false) return;
       const v = getRef.current();
       if (!v) return;
       const opt = optRef.current;

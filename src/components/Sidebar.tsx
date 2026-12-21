@@ -14,7 +14,8 @@ import { useFavoritesStore } from '../stores/favoritesStore.ts';
 import { usePlayerStore } from '../stores/playerStore.ts';
 import type { JSX } from 'react';
 import { NowLine } from './NowPlaying.tsx';
-import { keyToDir, mediaKeyAction } from '../utils/spatialNav.ts';
+import { epgKey } from '../lib/epg.ts';
+import { isPageKey, keyToDir, mediaKeyAction } from '../utils/spatialNav.ts';
 
 export { countryFlag } from '../utils/appHelpers.ts';
 
@@ -45,13 +46,15 @@ interface SidebarProps {
   error: string | null;
   banners: AdItem[];
   adsEnabled: boolean;
+  /** Les touches Chaîne +/− ne zappent que si une chaîne est en lecture au premier plan. */
+  zapEnabled?: boolean;
 }
 
 export function Sidebar({
   user, activeChannel, sidebarOpen, onToggleSidebar,
   onSelectChannel, onOpenProfile,
   channels, isLoading, loadError, onRetry,
-  banners, adsEnabled,
+  banners, adsEnabled, zapEnabled = false,
 }: SidebarProps): JSX.Element {
   const { favorites, toggleFavorite } = useFavoritesStore();
   const {
@@ -152,15 +155,17 @@ export function Sidebar({
   }, [prevGroup, nextGroup]);
 
   // Télécommande : touches Chaîne + / Chaîne − (ou Page haut/bas) zappent dans la liste affichée.
-  const zapRef = useRef({ list: filteredChannels, active: activeChannel, select: onSelectChannel });
-  useEffect(() => { zapRef.current = { list: filteredChannels, active: activeChannel, select: onSelectChannel }; });
+  const zapRef = useRef({ list: filteredChannels, active: activeChannel, select: onSelectChannel, enabled: zapEnabled });
+  useEffect(() => { zapRef.current = { list: filteredChannels, active: activeChannel, select: onSelectChannel, enabled: zapEnabled }; });
   useEffect(() => {
     const onKey = (e: KeyboardEvent): void => {
       const action = mediaKeyAction(e);
       if (action !== 'channelUp' && action !== 'channelDown') return;
       if (e.target instanceof HTMLElement && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
-      const { list, active, select } = zapRef.current;
-      if (!list.length) return;
+      // Page haut/bas servent à défiler : ce ne sont des touches Chaîne que sur un téléviseur.
+      if (isPageKey(e) && !document.documentElement.classList.contains('tv-mode')) return;
+      const { list, active, select, enabled } = zapRef.current;
+      if (!enabled || !active || !list.length) return;
       const i = active ? list.findIndex((c) => c.url === active.url && c.name === active.name) : -1;
       const step = action === 'channelUp' ? 1 : -1;
       const next = list[i < 0 ? (step === 1 ? 0 : list.length - 1) : (i + step + list.length) % list.length];
@@ -338,7 +343,7 @@ export function Sidebar({
                           </span>
                         )}
                       </div>
-                      <NowLine name={channel.name} />
+                      <NowLine name={epgKey(channel)} />
                     </div>
                     <button className={`fav-btn${favorites.has(channel.url) ? ' favorited' : ''}`}
                       onClick={(e) => { e.stopPropagation(); toggleFavorite(channel.url); }}
