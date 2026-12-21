@@ -1,0 +1,42 @@
+name: Guide des programmes
+
+# Reconstruit public/epg.json (programmes des ~30 prochaines heures) à partir des guides XMLTV communautaires,
+# pour les chaînes de la playlist, puis commit le fichier.
+on:
+  schedule:
+    - cron: '17 4,16 * * *' # deux fois par jour (le guide couvre 30 h)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guide-programmes
+  cancel-in-progress: false
+
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Construire le guide
+        run: node scripts/build-epg.mjs
+
+      - name: Commit si changements
+        run: |
+          if [ -n "$(git status --porcelain public/epg.json)" ]; then
+            git config user.name  "aonoseke-bot"
+            git config user.email "bot@aonoseke.local"
+            git add public/epg.json
+            git commit -m "chore: guide des programmes [skip ci]"
+            git pull --rebase origin main
+            git push
+          else
+            echo "Aucun changement."
+          fi

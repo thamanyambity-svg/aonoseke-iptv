@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import type { JSX } from 'react';
 import { X } from 'lucide-react';
 import type { Film } from '../lib/films.ts';
+import { useMediaRemote } from '../hooks/useMediaRemote.ts';
 import './FilmPlayer.css';
 
 interface FilmPlayerProps {
@@ -12,6 +13,9 @@ interface FilmPlayerProps {
 /** Lecteur de film en plein écran : vidéo hébergée par Internet Archive, fiche, licence et crédit. */
 export function FilmPlayer({ film, onClose }: FilmPlayerProps): JSX.Element {
   const closeRef = useRef<HTMLButtonElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
+  // Télécommande : lecture/pause, ±10 s (touches avance/retour rapide, flèches gauche/droite), OK = pause.
+  useMediaRemote(() => videoRef.current, { seek: true, arrowsSeek: true, enterToggles: true });
 
   useEffect(() => {
     closeRef.current?.focus({ preventScroll: true });
@@ -29,6 +33,7 @@ export function FilmPlayer({ film, onClose }: FilmPlayerProps): JSX.Element {
         <span className="film-player-title">{film.title}</span>
       </div>
       <video
+        ref={videoRef}
         className="film-player-video"
         src={film.videoUrl}
         poster={film.poster}

@@ -12,6 +12,7 @@ import { buildHomeRows, pickFeatured } from '../utils/homeRows.ts';
 import { displayName, monogram } from '../utils/displayName.ts';
 import { keyToDir, moveInGrid } from '../utils/spatialNav.ts';
 import { countryFlag } from './Sidebar.tsx';
+import { NowLine } from './NowPlaying.tsx';
 import './BrowseHome.css';
 
 interface BrowseHomeProps {
@@ -56,6 +57,7 @@ function Poster({ channel, onSelect }: { channel: Channel; onSelect: (c: Channel
       </span>
       <span className="bh-card-name">{title}</span>
       <span className="bh-card-sub">{countryFlag(channel.country)} {channel.group}</span>
+      <NowLine name={channel.name} className="bh-card-now" />
     </button>
   );
 }
@@ -183,7 +185,7 @@ export function BrowseHome({ channels, isLoading, onSelect, onPlayFilm }: Browse
   }, [featured]);
 
   const onKeyDown = (e: React.KeyboardEvent<HTMLDivElement>): void => {
-    const dir = keyToDir(e.key);
+    const dir = keyToDir(e.key, e.keyCode);
     if (!dir) return;
     // Dans le champ de recherche, gauche/droite déplacent le curseur : on ne les détourne pas.
     if ((dir === 'left' || dir === 'right') && e.target instanceof HTMLInputElement) return;

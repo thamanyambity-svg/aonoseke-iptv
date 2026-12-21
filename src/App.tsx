@@ -254,6 +254,7 @@ function App(): JSX.Element {
               <Player
                 url={activeChannel?.url ?? ''}
                 backups={activeChannel?.backups}
+                channelName={activeChannel?.name}
                 onError={(msg) => {
                   setError(
                     activeChannel?.geoBlocked

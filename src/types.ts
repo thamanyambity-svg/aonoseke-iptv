@@ -15,6 +15,8 @@ export interface Channel {
 export interface PlayerProps {
   url: string;
   backups?: string[] | undefined;
+  /** Nom de la chaîne en lecture (sert à retrouver son guide des programmes). */
+  channelName?: string | undefined;
   onError?: (message: string) => void;
 }
 
