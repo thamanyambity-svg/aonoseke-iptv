@@ -549,7 +549,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-16T10:40:11.730Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -564,7 +564,7 @@
     "reason": "HTTP 421",
     "since": "2026-12-16T20:38:07.620Z",
     "okRuns": 0,
-    "lastReason": "HTTP 421"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -622,7 +622,7 @@
     "reason": "erreur réseau",
     "since": "2026-12-19T16:18:05.540Z",
     "okRuns": 0,
-    "lastReason": "erreur réseau"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -636,7 +636,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T20:44:34.920Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -697,7 +697,7 @@
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T16:33:58.141Z",
     "okRuns": 0,
-    "lastReason": "connexion refusée"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -711,7 +711,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-20T16:33:58.141Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -746,51 +746,6 @@
   },
   {
     "channel": {
-      "name": "TRT Diyanet Cocuk (720p)",
-      "country": "TR",
-      "group": "Kids",
-      "logo": "https://i.imgur.com/8PmXz9t.png",
-      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique-monde",
-      "restoredAt": "2026-12-20T20:56:35.616Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-21T03:18:22.554Z",
-    "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Ark TV (1080p)",
-      "country": "UG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-15T18:51:36.790Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-21T13:52:56.989Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "RL PRO TV (480p)",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-20T11:25:18.503Z"
-    },
-    "reason": "HTTP 502",
-    "since": "2026-12-21T13:52:56.989Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
       "name": "Esaie 45 Tele",
       "country": "CG",
       "group": "Afrique",
@@ -801,7 +756,7 @@
     },
     "reason": "HTTP 502",
     "since": "2026-12-21T13:52:56.989Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -829,7 +784,7 @@
     },
     "reason": "HTTP 502",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 502"
   },
   {
@@ -877,34 +832,6 @@
   },
   {
     "channel": {
-      "name": "Le Nouveau Manager TV",
-      "country": "BJ",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://lnmlive.com/live/lnmtv.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-15T18:51:36.790Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "KRC TV",
-      "country": "UG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-15T18:51:36.790Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "Savane TV",
       "country": "BF",
       "group": "Afrique",
@@ -930,22 +857,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "AT5",
-      "country": "NL",
-      "group": "Netherlands",
-      "logo": "",
-      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-19T20:44:34.920Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -958,7 +871,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T05:04:37.046Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -972,7 +885,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-22T05:04:37.046Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -986,7 +899,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-22T05:04:37.046Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1000,7 +913,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T05:04:37.046Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1014,7 +927,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T05:04:37.046Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1028,7 +942,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-22T05:04:37.046Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1042,6 +956,76 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-22T05:04:37.046Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "Public Sénat",
+      "country": "FR",
+      "group": "France",
+      "logo": "",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
+      "source": "github.com/Paradise-91/ParaTV",
+      "restoredAt": "2026-12-17T03:59:44.407Z"
+    },
+    "reason": "variante : HTTP 404",
+    "since": "2026-12-22T13:14:13.791Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "ACTV (504p)",
+      "country": "BE",
+      "group": "France",
+      "logo": "https://files.catbox.moe/8v2y8m.png",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
+      "source": "iptv-org/api-2026-10-fr",
+      "restoredAt": "2026-12-21T13:52:56.989Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-22T13:14:13.791Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Telesambre (504p)",
+      "country": "BE",
+      "group": "France",
+      "logo": "https://i.imgur.com/TuIAkA3.png",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
+      "source": "iptv-org/api-2026-10-fr",
+      "restoredAt": "2026-12-21T13:52:56.989Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-22T13:14:13.791Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Télé MB",
+      "country": "BE",
+      "group": "Belgium",
+      "logo": "",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-21T23:55:51.044Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-22T13:14:13.791Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Champion TV",
+      "country": "CI",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-22T05:04:37.046Z"
+    },
+    "reason": "réponse qui n'est pas un flux HLS",
+    "since": "2026-12-22T13:14:13.791Z",
     "okRuns": 0
   }
 ]

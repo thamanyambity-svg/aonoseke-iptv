@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-22T05:04:37.046Z",
+  "generatedAt": "2026-12-22T13:14:13.791Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1282,
-    "ok": 1071,
-    "geoBlocked": 209,
-    "pending": 0,
-    "dead": 7,
+    "checked": 1280,
+    "ok": 1064,
+    "geoBlocked": 213,
+    "pending": 4,
+    "dead": 5,
     "promotedBackups": 0,
-    "restored": 5,
-    "quarantined": 73
+    "restored": 6,
+    "quarantined": 72
   },
   "deadReasons": {
+    "variante : HTTP 404": 1,
     "HTTP 404": 3,
-    "segment : HTTP 404": 3,
     "réponse qui n'est pas un flux HLS": 1
   },
   "geoBlocked": [
@@ -1418,10 +1418,26 @@
       "code": 403
     },
     {
+      "name": "CNA (360p)",
+      "country": "DZ",
+      "group": "Afrique",
+      "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "France 4 (1080p)",
       "country": "FR",
       "group": "France",
       "url": "https://sv1.data-stream.top/8c0a287e56a6e1843143904778be3775b4d3edd4fba4ffcc3f72638c7a71d4d4/hls/francetv4.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "ILTV (720p)",
+      "country": "FR",
+      "group": "France",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1688,65 +1704,96 @@
       "url": "https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
+    },
+    {
+      "name": "Cine Hispano (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Cine Familiar (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "name": "Sportivnyy (1080p)",
+      "country": "RU",
+      "group": "Sport",
+      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    },
+    {
+      "name": "Mosaique FM (1080p)",
+      "country": "TN",
+      "group": "Afrique",
+      "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Sensacion Costa",
+      "country": "CL",
+      "group": "Music",
+      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
+      "reason": "HTTP 500",
+      "code": 500
+    },
+    {
+      "name": "El Watania 1 (1080p)",
+      "country": "TN",
+      "group": "Afrique",
+      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR",
+      "reason": "délai dépassé"
+    }
+  ],
   "dead": [
     {
-      "name": "ATG Live (720p)",
-      "country": "SE",
-      "group": "Sport",
-      "url": "https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Rai Movie",
-      "country": "IT",
-      "group": "Italy",
-      "url": "http://team-tv.co:81/raimovie/index.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Equidia (1080p)",
+      "name": "Public Sénat",
       "country": "FR",
       "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
+      "reason": "variante : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "ACTV (504p)",
+      "country": "BE",
+      "group": "France",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Telesambre (504p)",
+      "country": "BE",
+      "group": "France",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Télé MB",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Champion TV",
+      "country": "CI",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
       "reason": "réponse qui n'est pas un flux HLS",
       "code": 200
-    },
-    {
-      "name": "Mahaasin TV",
-      "country": "TZ",
-      "group": "Afrique",
-      "url": "https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Dodoma TV (360p)",
-      "country": "TZ",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
     }
   ]
 }
