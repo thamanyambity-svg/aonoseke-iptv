@@ -1,20 +1,21 @@
 {
-  "generatedAt": "2026-12-22T13:14:13.791Z",
+  "generatedAt": "2026-12-22T22:39:08.393Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1280,
-    "ok": 1064,
-    "geoBlocked": 213,
-    "pending": 4,
-    "dead": 5,
+    "checked": 1281,
+    "ok": 1055,
+    "geoBlocked": 212,
+    "pending": 14,
+    "dead": 9,
     "promotedBackups": 0,
-    "restored": 6,
+    "restored": 9,
     "quarantined": 72
   },
   "deadReasons": {
-    "variante : HTTP 404": 1,
-    "HTTP 404": 3,
-    "réponse qui n'est pas un flux HLS": 1
+    "HTTP 404": 5,
+    "flux terminé (ENDLIST)": 2,
+    "segment : HTTP 404": 1,
+    "délai dépassé": 1
   },
   "geoBlocked": [
     {
@@ -1130,14 +1131,6 @@
       "code": 403
     },
     {
-      "name": "Venus Media (1080p)",
-      "country": "PY",
-      "group": "Music",
-      "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1724,27 +1717,169 @@
   ],
   "pending": [
     {
-      "name": "Sportivnyy (1080p)",
+      "name": "TODAY All Day (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://d37kx062o4ii0p.cloudfront.net/master.m3u8",
+      "reason": "HTTP 502",
+      "code": 502
+    },
+    {
+      "name": "Aqlvoy",
+      "country": "UZ",
+      "group": "Kids",
+      "url": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "V gostyakh u skazki (1080p)",
       "country": "RU",
-      "group": "Sport",
-      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
+      "group": "Kids",
+      "url": "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "365 days TV (576p)",
+      "country": "RU",
+      "group": "Documentary",
+      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "NTV (1080p)",
+      "country": "CI",
+      "group": "Afrique",
+      "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "K24 (1080p)",
+      "country": "KE",
+      "group": "Afrique",
+      "url": "https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "MCI Television (1080p)",
+      "country": "CO",
+      "group": "Movies",
+      "url": "https://video.ejeserver.com/live/mcitelevision.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Lixdof TV (720p)",
+      "country": "GH",
+      "group": "Afrique",
+      "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Morning Cloud TV (720p)",
+      "country": "KE",
+      "group": "Afrique",
+      "url": "https://livecdn.live247stream.com/mc/tv/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Dream Channel (1080p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Kayhan TV (720p)",
+      "country": "AF",
+      "group": "Music",
+      "url": "https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Ivoire Channel (720p)",
+      "country": "CI",
+      "group": "Afrique",
+      "url": "https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Seneweb TV",
+      "country": "SN",
+      "group": "Afrique",
+      "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "PBC Tapesh TV (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
+      "reason": "délai dépassé"
+    }
+  ],
+  "dead": [
+    {
+      "name": "Persiana Family",
+      "country": "FR",
+      "group": "France",
+      "url": "https://familyhls.persiana.live/hls/stream.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Persiana Nostalgia",
+      "country": "FR",
+      "group": "France",
+      "url": "https://noshls.persiana.live/hls/stream.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Persiana Series",
+      "country": "FR",
+      "group": "France",
+      "url": "https://onehls.persiana.live/hls/stream.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Avang TV (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://hls.avang.live/hls/stream.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "RJTV (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://rjtvhls.wns.live/hls/stream.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
       "name": "Mosaique FM (1080p)",
       "country": "TN",
       "group": "Afrique",
       "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
-      "reason": "délai dépassé"
+      "reason": "flux terminé (ENDLIST)",
+      "code": 200
     },
     {
-      "name": "Sensacion Costa",
-      "country": "CL",
+      "name": "Number 1 TV (720p)",
+      "country": "TR",
       "group": "Music",
-      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
-      "reason": "HTTP 500",
-      "code": 500
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Benin TV Junior (720p)",
+      "country": "BJ",
+      "group": "Afrique",
+      "url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
+      "reason": "flux terminé (ENDLIST)",
+      "code": 200
     },
     {
       "name": "El Watania 1 (1080p)",
@@ -1752,48 +1887,6 @@
       "group": "Afrique",
       "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR",
       "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "Public Sénat",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
-      "reason": "variante : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "ACTV (504p)",
-      "country": "BE",
-      "group": "France",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Telesambre (504p)",
-      "country": "BE",
-      "group": "France",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Télé MB",
-      "country": "BE",
-      "group": "Belgium",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Champion TV",
-      "country": "CI",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
     }
   ]
 }
