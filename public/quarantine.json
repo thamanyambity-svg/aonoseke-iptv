@@ -607,8 +607,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-19T11:16:04.578Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 502"
+    "okRuns": 0,
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -651,23 +651,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T11:25:18.503Z",
-    "okRuns": 1,
-    "lastReason": "CORS refusé pour l'appli Android"
-  },
-  {
-    "channel": {
-      "name": "Champion TV",
-      "country": "CI",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-19T03:15:52.033Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-20T11:25:18.503Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 502"
+    "okRuns": 0,
+    "lastReason": "connexion refusée"
   },
   {
     "channel": {
@@ -681,8 +666,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-20T11:25:18.503Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -746,20 +731,6 @@
   },
   {
     "channel": {
-      "name": "Outdoor Channel (1080p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/Kh4MWaY.png",
-      "url": "http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8",
-      "source": "iptv-org"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-21T03:18:22.554Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
       "name": "NHK World",
       "country": "JP",
       "group": "International",
@@ -771,7 +742,7 @@
     "reason": "délai dépassé",
     "since": "2026-12-21T03:18:22.554Z",
     "okRuns": 0,
-    "lastReason": "flux terminé (ENDLIST)"
+    "lastReason": "HTTP 502"
   },
   {
     "channel": {
@@ -785,49 +756,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-21T03:18:22.554Z",
-    "okRuns": 0,
-    "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "La Une",
-      "country": "BE",
-      "group": "Belgium",
-      "logo": "",
-      "url": "http://41.205.93.154/LA-UNE/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-20T20:56:35.616Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-21T03:18:22.554Z",
     "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Cine Hispano (1080p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "",
-      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-us-a-confirmer"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-21T13:52:56.989Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Cine Familiar (1080p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "",
-      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-us-a-confirmer"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-21T13:52:56.989Z",
-    "okRuns": 1
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -841,7 +771,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-21T13:52:56.989Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -856,7 +786,7 @@
     },
     "reason": "HTTP 502",
     "since": "2026-12-21T13:52:56.989Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -872,7 +802,7 @@
     "reason": "HTTP 502",
     "since": "2026-12-21T13:52:56.989Z",
     "okRuns": 0,
-    "lastReason": "CORS refusé pour l'appli Android"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -885,7 +815,8 @@
     },
     "reason": "domaine introuvable",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "domaine introuvable"
   },
   {
     "channel": {
@@ -898,7 +829,8 @@
     },
     "reason": "HTTP 502",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 502"
   },
   {
     "channel": {
@@ -911,7 +843,8 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -924,7 +857,8 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -938,7 +872,8 @@
     },
     "reason": "variante : HTTP 404",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "variante : HTTP 404"
   },
   {
     "channel": {
@@ -952,7 +887,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -966,7 +901,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -980,7 +915,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -994,7 +930,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1008,6 +945,103 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-21T23:55:51.044Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "ATG Live (720p)",
+      "country": "SE",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/bPWFXkL.png",
+      "url": "https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8",
+      "source": "iptv-org/api-2026-10-thematique"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-22T05:04:37.046Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Rai Movie",
+      "country": "IT",
+      "group": "Italy",
+      "logo": "",
+      "url": "http://team-tv.co:81/raimovie/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-11-30T14:13:33.911Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-22T05:04:37.046Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Equidia (1080p)",
+      "country": "FR",
+      "group": "France",
+      "logo": "https://i.imgur.com/QPpbRcZ.png",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
+      "source": "iptv-org/fr",
+      "restoredAt": "2026-12-08T05:58:19.014Z"
+    },
+    "reason": "réponse qui n'est pas un flux HLS",
+    "since": "2026-12-22T05:04:37.046Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Mahaasin TV",
+      "country": "TZ",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-13T10:57:20.814Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-22T05:04:37.046Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Dodoma TV (360p)",
+      "country": "TZ",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-21T23:55:51.044Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-22T05:04:37.046Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 80s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-21T23:55:51.044Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-22T05:04:37.046Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-21T23:55:51.044Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-22T05:04:37.046Z",
     "okRuns": 0
   }
 ]
