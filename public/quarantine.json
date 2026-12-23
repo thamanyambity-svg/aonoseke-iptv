@@ -606,7 +606,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-19T20:44:34.920Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -621,7 +621,7 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T11:25:18.503Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "connexion refusée"
   },
   {
@@ -652,7 +652,7 @@
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T16:33:58.141Z",
     "okRuns": 0,
-    "lastReason": "connexion refusée"
+    "lastReason": "CORS refusé pour l'appli Android"
   },
   {
     "channel": {
@@ -666,7 +666,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-20T20:56:35.616Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -768,23 +768,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Rai Movie",
-      "country": "IT",
-      "group": "Italy",
-      "logo": "",
-      "url": "http://team-tv.co:81/raimovie/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-11-30T14:13:33.911Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-22T05:04:37.046Z",
     "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -798,23 +783,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T05:04:37.046Z",
-    "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Public Sénat",
-      "country": "FR",
-      "group": "France",
-      "logo": "",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
-      "source": "github.com/Paradise-91/ParaTV",
-      "restoredAt": "2026-12-17T03:59:44.407Z"
-    },
-    "reason": "variante : HTTP 404",
-    "since": "2026-12-22T13:14:13.791Z",
     "okRuns": 1,
-    "lastReason": "variante : HTTP 404"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -828,7 +798,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T13:14:13.791Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -843,7 +813,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T13:14:13.791Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -858,7 +828,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T13:14:13.791Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -887,7 +857,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T22:39:08.393Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -901,7 +871,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T22:39:08.393Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -915,7 +885,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T22:39:08.393Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -929,7 +899,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T22:39:08.393Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -943,7 +913,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T22:39:08.393Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -958,7 +928,7 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-22T22:39:08.393Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "flux terminé (ENDLIST)"
   },
   {
@@ -973,7 +943,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-22T22:39:08.393Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -988,7 +958,7 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-22T22:39:08.393Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "flux terminé (ENDLIST)"
   },
   {
@@ -1003,7 +973,8 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-22T22:39:08.393Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1016,7 +987,8 @@
     },
     "reason": "HTTP 502",
     "since": "2026-12-23T04:10:28.672Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 502"
   },
   {
     "channel": {
@@ -1030,7 +1002,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-23T04:10:28.672Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1044,7 +1016,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-23T04:10:28.672Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1058,7 +1030,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-23T04:10:28.672Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1072,7 +1044,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-23T04:10:28.672Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1086,7 +1058,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-23T04:10:28.672Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1100,6 +1072,103 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-23T04:10:28.672Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "ATXN3 (1080p)",
+      "country": "US",
+      "group": "USA",
+      "logo": "https://i.imgur.com/tSMtDlz.png",
+      "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8",
+      "source": "iptv-org/api-2026-10"
+    },
+    "reason": "segment : HTTP 503",
+    "since": "2026-12-23T12:54:47.854Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Diaspora 24",
+      "country": "SN",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://vdo3.pro-fhi.net:3218/stream/play.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-04T09:24:44.400Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-23T12:54:47.854Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "For You TV",
+      "country": "CM",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-18T03:21:51.278Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-23T12:54:47.854Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "FORT TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-19T16:18:05.540Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-23T12:54:47.854Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "KRC TV",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-22T13:14:13.791Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-23T12:54:47.854Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 80s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-22T22:39:08.393Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-23T12:54:47.854Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Espoir Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
+      "source": "github.com/bermufine/rdcongo",
+      "restoredAt": "2026-12-23T04:10:28.672Z"
+    },
+    "reason": "réponse qui n'est pas un flux HLS",
+    "since": "2026-12-23T12:54:47.854Z",
     "okRuns": 0
   }
 ]

@@ -1,20 +1,21 @@
 {
-  "generatedAt": "2026-12-23T04:10:28.672Z",
+  "generatedAt": "2026-12-23T12:54:47.854Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1281,
-    "ok": 1065,
+    "checked": 1276,
+    "ok": 1059,
     "geoBlocked": 210,
-    "pending": 1,
+    "pending": 2,
     "dead": 7,
     "promotedBackups": 0,
     "restored": 2,
-    "quarantined": 77
+    "quarantined": 82
   },
   "deadReasons": {
-    "HTTP 502": 1,
-    "HTTP 404": 1,
-    "segment : HTTP 404": 5
+    "segment : HTTP 503": 1,
+    "HTTP 404": 4,
+    "segment : HTTP 404": 1,
+    "réponse qui n'est pas un flux HLS": 1
   },
   "geoBlocked": [
     {
@@ -1700,70 +1701,77 @@
   ],
   "pending": [
     {
+      "name": "Horoshee Kino (720p)",
+      "country": "RU",
+      "group": "Movies",
+      "url": "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Sensacion Costa",
+      "country": "CL",
+      "group": "Music",
+      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
+      "reason": "variante : HTTP 500",
+      "code": 500
+    }
+  ],
+  "dead": [
+    {
       "name": "ATXN3 (1080p)",
       "country": "US",
       "group": "USA",
       "url": "https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8",
       "reason": "segment : HTTP 503",
       "code": 503
-    }
-  ],
-  "dead": [
-    {
-      "name": "TODAY All Day (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://d37kx062o4ii0p.cloudfront.net/master.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
     },
     {
-      "name": "ReggioTV (480p) [Not 24/7]",
-      "country": "IT",
-      "group": "Italy",
-      "url": "https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8",
+      "name": "Diaspora 24",
+      "country": "SN",
+      "group": "Afrique",
+      "url": "https://vdo3.pro-fhi.net:3218/stream/play.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "K24 (1080p)",
-      "country": "KE",
+      "name": "For You TV",
+      "country": "CM",
       "group": "Afrique",
-      "url": "https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8",
-      "reason": "segment : HTTP 404",
+      "url": "https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "TRT Diyanet Cocuk (720p)",
-      "country": "TR",
-      "group": "Kids",
-      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Le Nouveau Manager TV",
-      "country": "BJ",
+      "name": "FORT TV (480p)",
+      "country": "UG",
       "group": "Afrique",
-      "url": "https://lnmlive.com/live/lnmtv.m3u8",
-      "reason": "segment : HTTP 404",
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "AT5",
-      "country": "NL",
-      "group": "Netherlands",
-      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "reason": "segment : HTTP 404",
+      "name": "KRC TV",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Totalmusic 2000s (720p)",
+      "name": "Totalmusic 80s (720p)",
       "country": "GB",
       "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
+    },
+    {
+      "name": "Espoir Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
+      "reason": "réponse qui n'est pas un flux HLS",
+      "code": 200
     }
   ]
 }
