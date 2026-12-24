@@ -1,22 +1,21 @@
 {
-  "generatedAt": "2026-12-24T04:17:03.830Z",
+  "generatedAt": "2026-12-24T12:59:08.625Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1279,
+    "checked": 1270,
     "ok": 1058,
-    "geoBlocked": 210,
+    "geoBlocked": 211,
     "pending": 2,
-    "dead": 12,
+    "dead": 6,
     "promotedBackups": 0,
-    "restored": 3,
-    "quarantined": 82
+    "restored": 7,
+    "quarantined": 81
   },
   "deadReasons": {
-    "HTTP 404": 7,
+    "flux terminé (ENDLIST)": 1,
+    "HTTP 404": 3,
     "variante : HTTP 404": 1,
-    "segment : HTTP 404": 2,
-    "réponse qui n'est pas un flux HLS": 1,
-    "flux terminé (ENDLIST)": 1
+    "segment : HTTP 404": 1
   },
   "geoBlocked": [
     {
@@ -480,6 +479,14 @@
       "country": "FR",
       "group": "France",
       "url": "http://145.239.5.177/148/index.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Pasiones Latin America (1080p)",
+      "country": "US",
+      "group": "Latino",
+      "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1702,117 +1709,70 @@
   ],
   "pending": [
     {
-      "name": "Maidan (720p)",
-      "country": "RU",
-      "group": "Music",
-      "url": "https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
-      "reason": "délai dépassé"
+      "name": "Minika Cocuk (720p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
+      "reason": "HTTP 502",
+      "code": 502
     },
     {
-      "name": "Sportivnyy (1080p)",
-      "country": "RU",
-      "group": "Sport",
-      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
+      "name": "Minika Go (720p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
+      "reason": "variante : HTTP 502",
+      "code": 502
     }
   ],
   "dead": [
     {
-      "name": "IBN TV Africa (720p)",
-      "country": "TZ",
+      "name": "Tele Sahel (1080p)",
+      "country": "NE",
       "group": "Afrique",
-      "url": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8",
+      "url": "https://mediaserver1.castpin.com/hls/telesahel/index.m3u8",
+      "reason": "flux terminé (ENDLIST)",
+      "code": 200
+    },
+    {
+      "name": "Sahara 24 (1080p)",
+      "country": "MR",
+      "group": "Afrique",
+      "url": "https://live.saharamedias.net:3317/live/shara24live.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Isango TV (480p)",
-      "country": "RW",
+      "name": "My TV Channel (720p)",
+      "country": "CM",
       "group": "Afrique",
-      "url": "http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8",
+      "url": "http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Hmong Star TV (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8",
+      "name": "PLEX TV (720p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Public Sénat",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
       "reason": "variante : HTTP 404",
       "code": 404
     },
     {
-      "name": "RTB 3",
-      "country": "BF",
-      "group": "Afrique",
-      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Rai 4",
-      "country": "IT",
-      "group": "Italy",
-      "url": "http://team-tv.co:81/rai4/index.m3u8",
+      "name": "Totalmusic 80s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
-    },
-    {
-      "name": "Lixdof TV (720p)",
-      "country": "GH",
-      "group": "Afrique",
-      "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Dream Channel (1080p)",
-      "country": "CM",
-      "group": "Afrique",
-      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "MERU TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Lollywood HD TV",
-      "country": "CD",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "Esaie 45 Tele",
-      "country": "CG",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Laura Dave Media TV (720p)",
-      "country": "CM",
-      "group": "Afrique",
-      "url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Mosaique FM (1080p)",
-      "country": "TN",
-      "group": "Afrique",
-      "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
-      "reason": "flux terminé (ENDLIST)",
-      "code": 200
     }
   ]
 }
