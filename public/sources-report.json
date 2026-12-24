@@ -1,23 +1,22 @@
 {
-  "generatedAt": "2026-12-23T22:26:37.206Z",
+  "generatedAt": "2026-12-24T04:17:03.830Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1271,
-    "ok": 1064,
-    "geoBlocked": 209,
-    "pending": 6,
-    "dead": 7,
+    "checked": 1279,
+    "ok": 1058,
+    "geoBlocked": 210,
+    "pending": 2,
+    "dead": 12,
     "promotedBackups": 0,
-    "restored": 15,
-    "quarantined": 73
+    "restored": 3,
+    "quarantined": 82
   },
   "deadReasons": {
-    "CORS refusé pour le site web": 1,
-    "HTTP 400": 2,
-    "flux terminé (ENDLIST)": 1,
-    "HTTP 500": 1,
-    "segment : HTTP 404": 1,
-    "réponse qui n'est pas un flux HLS": 1
+    "HTTP 404": 7,
+    "variante : HTTP 404": 1,
+    "segment : HTTP 404": 2,
+    "réponse qui n'est pas un flux HLS": 1,
+    "flux terminé (ENDLIST)": 1
   },
   "geoBlocked": [
     {
@@ -541,6 +540,14 @@
       "code": 403
     },
     {
+      "name": "Canal 9 (1080p)",
+      "country": "CH",
+      "group": "France",
+      "url": "https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Canal Z (1080p)",
       "country": "BE",
       "group": "France",
@@ -585,6 +592,14 @@
       "country": "BE",
       "group": "France",
       "url": "https://tvlocales-live.freecaster.com/rtc/95d2f6ec-22f7-4027-b23d-d5372116b2ad/95d2f6ec-22f7-4027-b23d-d5372116b2ad.isml/master.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Rhone TV (1080p)",
+      "country": "CH",
+      "group": "France",
+      "url": "https://edge14.vedge.infomaniak.com/livecast/ik:rhonetv/manifest.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -649,6 +664,14 @@
       "country": "FR",
       "group": "France",
       "url": "http://145.239.5.177/361/index.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Leman Bleu (1080p)",
+      "country": "CH",
+      "group": "France",
+      "url": "http://livevideo.infomaniak.com/streaming/livecast/naxoo/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1109,26 +1132,10 @@
       "code": 403
     },
     {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
       "url": "https://d3b2epqdk0p7vd.cloudfront.net/out/v1/8a448b5e16384af4a3c8146a7b049c32/index.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "VM Latino (720p)",
-      "country": "CR",
-      "group": "Music",
-      "url": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1695,103 +1702,116 @@
   ],
   "pending": [
     {
-      "name": "A Haber (1080p)",
-      "country": "TR",
-      "group": "News",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Leman Bleu (1080p)",
-      "country": "CH",
-      "group": "France",
-      "url": "http://livevideo.infomaniak.com/streaming/livecast/naxoo/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Aqlvoy",
-      "country": "UZ",
-      "group": "Kids",
-      "url": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "365 days TV (576p)",
+      "name": "Maidan (720p)",
       "country": "RU",
-      "group": "Documentary",
-      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
+      "group": "Music",
+      "url": "https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
       "reason": "délai dépassé"
+    },
+    {
+      "name": "Sportivnyy (1080p)",
+      "country": "RU",
+      "group": "Sport",
+      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    }
+  ],
+  "dead": [
+    {
+      "name": "IBN TV Africa (720p)",
+      "country": "TZ",
+      "group": "Afrique",
+      "url": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Isango TV (480p)",
+      "country": "RW",
+      "group": "Afrique",
+      "url": "http://80.241.215.175:1935/isangostar/isangostar/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Hmong Star TV (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8",
+      "reason": "variante : HTTP 404",
+      "code": 404
     },
     {
       "name": "RTB 3",
       "country": "BF",
       "group": "Afrique",
       "url": "https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8",
-      "reason": "délai dépassé"
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
-      "name": "TJK TV (1080p)",
-      "country": "TR",
-      "group": "Sport",
-      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "Rev'n",
-      "country": "US",
-      "group": "USA",
-      "url": "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Revn/index.m3u8",
-      "reason": "CORS refusé pour le site web",
-      "code": 200
-    },
-    {
-      "name": "Qello Concerts by Stingray (1080p)",
-      "country": "CA",
-      "group": "Music",
-      "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883052",
-      "reason": "HTTP 400",
-      "code": 400
-    },
-    {
-      "name": "Stingray Naturescape (1080p)",
-      "country": "CA",
-      "group": "Music",
-      "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883056",
-      "reason": "HTTP 400",
-      "code": 400
-    },
-    {
-      "name": "Tal TV (1080p)",
-      "country": "NE",
-      "group": "Afrique",
-      "url": "https://mediaserver1.castpin.com/hls/taltv/index.m3u8",
-      "reason": "flux terminé (ENDLIST)",
-      "code": 200
-    },
-    {
-      "name": "Sensacion Costa",
-      "country": "CL",
-      "group": "Music",
-      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
-      "reason": "HTTP 500",
-      "code": 500
-    },
-    {
-      "name": "Whiplash (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://cdn.whiplash.cc/whiplash/index.m3u8",
+      "name": "Rai 4",
+      "country": "IT",
+      "group": "Italy",
+      "url": "http://team-tv.co:81/rai4/index.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "RL PRO TV (480p)",
+      "name": "Lixdof TV (720p)",
+      "country": "GH",
+      "group": "Afrique",
+      "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Dream Channel (1080p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "MERU TV (720p)",
+      "country": "KE",
+      "group": "Afrique",
+      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Lollywood HD TV",
       "country": "CD",
       "group": "Afrique",
-      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
+      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
       "reason": "réponse qui n'est pas un flux HLS",
+      "code": 200
+    },
+    {
+      "name": "Esaie 45 Tele",
+      "country": "CG",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Laura Dave Media TV (720p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Mosaique FM (1080p)",
+      "country": "TN",
+      "group": "Afrique",
+      "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
+      "reason": "flux terminé (ENDLIST)",
       "code": 200
     }
   ]
