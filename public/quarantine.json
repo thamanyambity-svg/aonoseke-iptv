@@ -180,7 +180,7 @@
     "reason": "HTTP 404",
     "since": "2026-12-02T09:50:14.702Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -363,7 +363,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 503"
   },
   {
     "channel": {
@@ -607,7 +607,7 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T16:33:58.141Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "CORS refusé pour l'appli Android"
   },
   {
@@ -710,7 +710,7 @@
     "reason": "HTTP 404",
     "since": "2026-12-22T05:04:37.046Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -752,7 +752,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-23T12:54:47.854Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -824,8 +824,8 @@
     },
     "reason": "HTTP 500",
     "since": "2026-12-23T22:26:37.206Z",
-    "okRuns": 1,
-    "lastReason": "CORS refusé pour l'appli Android"
+    "okRuns": 0,
+    "lastReason": "HTTP 500"
   },
   {
     "channel": {
@@ -839,7 +839,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-24T04:17:03.830Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -913,7 +913,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-24T12:59:08.625Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -928,75 +928,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-24T12:59:08.625Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Natick Education Channel (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/VKU9qwy.png",
-      "url": "https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-us"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Natick Public Access Channel (720p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/G4a3gW0.png",
-      "url": "https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-us"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Venus Media (1080p)",
-      "country": "PY",
-      "group": "Music",
-      "logo": "https://i.imgur.com/XwmUbfp.png",
-      "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-thematique"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Wazobia Max TV Port-Harcourt (720p)",
-      "country": "NG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://wazobia.live:8333/channel/wmaxph.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-12T21:20:04.365Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "CCTV-1 综合",
-      "country": "CN",
-      "group": "China",
-      "logo": "",
-      "url": "http://69.30.245.50/live/cctv1.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-21T03:18:22.554Z"
-    },
-    "reason": "pas d'autorisation CORS (illisible dans le navigateur et l'appli)",
-    "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -1010,7 +943,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -1024,7 +958,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -1038,7 +973,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-25T03:58:10.286Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1052,7 +988,8 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-25T03:58:10.286Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1066,7 +1003,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-25T03:58:10.286Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1080,7 +1017,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-25T03:58:10.286Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1094,7 +1032,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-25T03:58:10.286Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1108,7 +1047,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-25T03:58:10.286Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1122,7 +1062,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-25T03:58:10.286Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1136,7 +1076,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-25T03:58:10.286Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1150,6 +1090,47 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-25T03:58:10.286Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "DKN (1080p)",
+      "country": "US",
+      "group": "USA",
+      "logo": "https://i.imgur.com/DIau0GB.png",
+      "url": "https://video.oct.dc.gov/out/u/DKN.m3u8",
+      "source": "iptv-org/api-2026-10-us"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-25T12:52:14.786Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "SenJeunes TV (480p)",
+      "country": "SN",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-21T23:55:51.044Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-25T12:52:14.786Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 80s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-25T03:58:10.286Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-25T12:52:14.786Z",
     "okRuns": 0
   }
 ]

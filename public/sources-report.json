@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-25T03:58:10.286Z",
+  "generatedAt": "2026-12-25T12:52:14.786Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1276,
-    "ok": 1060,
-    "geoBlocked": 208,
-    "pending": 3,
-    "dead": 9,
+    "checked": 1271,
+    "ok": 1062,
+    "geoBlocked": 207,
+    "pending": 4,
+    "dead": 3,
     "promotedBackups": 0,
-    "restored": 4,
-    "quarantined": 81
+    "restored": 5,
+    "quarantined": 79
   },
   "deadReasons": {
-    "HTTP 404": 5,
-    "délai dépassé": 2,
-    "segment : HTTP 404": 2
+    "délai dépassé": 1,
+    "HTTP 404": 1,
+    "segment : HTTP 404": 1
   },
   "geoBlocked": [
     {
@@ -962,14 +962,6 @@
       "code": 403
     },
     {
-      "name": "Esport3 (1080p)",
-      "country": "ES",
-      "group": "Sport",
-      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-      "reason": "segment refusé (HTTP 403)",
-      "code": 403
-    },
-    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1684,6 +1676,37 @@
   ],
   "pending": [
     {
+      "name": "Minika Cocuk (720p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Muz Soyuz (576p)",
+      "country": "RU",
+      "group": "Music",
+      "url": "https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "ACN TV (1080p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8",
+      "reason": "HTTP 523",
+      "code": 523
+    },
+    {
+      "name": "Digital Channel (480p)",
+      "country": "BJ",
+      "group": "Afrique",
+      "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
+      "reason": "délai dépassé"
+    }
+  ],
+  "dead": [
+    {
       "name": "DKN (1080p)",
       "country": "US",
       "group": "USA",
@@ -1691,89 +1714,19 @@
       "reason": "délai dépassé"
     },
     {
-      "name": "ACTV (504p)",
-      "country": "BE",
-      "group": "France",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Télé MB",
-      "country": "BE",
-      "group": "Belgium",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "Nigbati (720p)",
-      "country": "NG",
+      "name": "SenJeunes TV (480p)",
+      "country": "SN",
       "group": "Afrique",
-      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8",
+      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "YOUNIB Media TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Capuchin TV",
-      "country": "KE",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Cine Hispano (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Cine Familiar (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Afroculture TV",
-      "country": "CI",
-      "group": "Afrique",
-      "url": "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "TJK TV (1080p)",
-      "country": "TR",
-      "group": "Sport",
-      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Totalmusic 2000s (720p)",
+      "name": "Totalmusic 80s (720p)",
       "country": "GB",
       "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
       "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Balafon TV",
-      "country": "CM",
-      "group": "Afrique",
-      "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
-      "reason": "HTTP 404",
       "code": 404
     }
   ]
