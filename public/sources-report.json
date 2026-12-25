@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-25T12:52:14.786Z",
+  "generatedAt": "2026-12-25T22:19:41.138Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1271,
-    "ok": 1062,
-    "geoBlocked": 207,
+    "checked": 1273,
+    "ok": 1064,
+    "geoBlocked": 208,
     "pending": 4,
-    "dead": 3,
+    "dead": 4,
     "promotedBackups": 0,
-    "restored": 5,
-    "quarantined": 79
+    "restored": 7,
+    "quarantined": 75
   },
   "deadReasons": {
-    "délai dépassé": 1,
-    "HTTP 404": 1,
-    "segment : HTTP 404": 1
+    "HTTP 404": 2,
+    "HTTP 523": 1,
+    "flux terminé (ENDLIST)": 1
   },
   "geoBlocked": [
     {
@@ -1122,6 +1122,14 @@
       "code": 403
     },
     {
+      "name": "TVI Ficcao (720p)",
+      "country": "PT",
+      "group": "Series",
+      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1286,14 +1294,6 @@
       "country": "FR",
       "group": "France",
       "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/backup/france2.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "CNEWS",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-clair-hd.m3u8",
       "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1672,22 +1672,57 @@
       "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
+    },
+    {
+      "name": "CCTV-1 综合",
+      "country": "CN",
+      "group": "China",
+      "url": "http://69.30.245.50/live/cctv1.m3u8",
+      "reason": "message « indisponible dans votre pays »",
+      "code": 200
     }
   ],
   "pending": [
     {
-      "name": "Minika Cocuk (720p)",
-      "country": "TR",
-      "group": "Kids",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
+      "name": "Arsenal (576p)",
+      "country": "RU",
+      "group": "Documentary",
+      "url": "https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8",
       "reason": "délai dépassé"
     },
     {
-      "name": "Muz Soyuz (576p)",
-      "country": "RU",
-      "group": "Music",
-      "url": "https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8",
-      "reason": "délai dépassé"
+      "name": "CNEWS",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-clair-hd.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    },
+    {
+      "name": "Equidia (1080p)",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    },
+    {
+      "name": "Public Sénat",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    }
+  ],
+  "dead": [
+    {
+      "name": "Pixel TV (720p)",
+      "country": "UA",
+      "group": "Kids",
+      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
       "name": "ACN TV (1080p)",
@@ -1698,36 +1733,20 @@
       "code": 523
     },
     {
-      "name": "Digital Channel (480p)",
-      "country": "BJ",
-      "group": "Afrique",
-      "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "DKN (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://video.oct.dc.gov/out/u/DKN.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "SenJeunes TV (480p)",
-      "country": "SN",
-      "group": "Afrique",
-      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
+      "name": "Rai 4",
+      "country": "IT",
+      "group": "Italy",
+      "url": "http://team-tv.co:81/rai4/index.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
+      "name": "Mosaique FM (1080p)",
+      "country": "TN",
+      "group": "Afrique",
+      "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
+      "reason": "flux terminé (ENDLIST)",
+      "code": 200
     }
   ]
 }
