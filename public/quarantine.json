@@ -363,7 +363,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "HTTP 503"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -593,7 +593,7 @@
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T11:25:18.503Z",
     "okRuns": 0,
-    "lastReason": "CORS refusé pour l'appli Android"
+    "lastReason": "connexion refusée"
   },
   {
     "channel": {
@@ -607,8 +607,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T16:33:58.141Z",
-    "okRuns": 1,
-    "lastReason": "connexion refusée"
+    "okRuns": 0,
+    "lastReason": "CORS refusé pour l'appli Android"
   },
   {
     "channel": {
@@ -742,21 +742,6 @@
   },
   {
     "channel": {
-      "name": "For You TV",
-      "country": "CM",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-18T03:21:51.278Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-23T12:54:47.854Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
       "name": "FORT TV (480p)",
       "country": "UG",
       "group": "Afrique",
@@ -839,7 +824,7 @@
     },
     "reason": "HTTP 500",
     "since": "2026-12-23T22:26:37.206Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "CORS refusé pour l'appli Android"
   },
   {
@@ -928,7 +913,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-24T12:59:08.625Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -942,49 +928,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-24T12:59:08.625Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "PLEX TV (720p)",
-      "country": "CM",
-      "group": "Afrique",
-      "logo": "",
-      "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-16T20:38:07.620Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-24T12:59:08.625Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Public Sénat",
-      "country": "FR",
-      "group": "France",
-      "logo": "",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
-      "source": "github.com/Paradise-91/ParaTV",
-      "restoredAt": "2026-12-23T12:54:47.854Z"
-    },
-    "reason": "variante : HTTP 404",
-    "since": "2026-12-24T12:59:08.625Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-24T04:17:03.830Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-24T12:59:08.625Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -997,7 +942,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1010,7 +955,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1023,7 +968,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1037,7 +982,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1051,7 +996,7 @@
     },
     "reason": "pas d'autorisation CORS (illisible dans le navigateur et l'appli)",
     "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1065,7 +1010,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1079,6 +1024,132 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-24T22:21:55.869Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "Nigbati (720p)",
+      "country": "NG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-08T05:58:19.014Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-25T03:58:10.286Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "YOUNIB Media TV (720p)",
+      "country": "KE",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-18T17:09:56.194Z"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-25T03:58:10.286Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Capuchin TV",
+      "country": "KE",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-19T20:44:34.920Z"
+    },
+    "reason": "délai dépassé",
+    "since": "2026-12-25T03:58:10.286Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Cine Hispano (1080p)",
+      "country": "US",
+      "group": "USA",
+      "logo": "",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
+      "source": "iptv-org/api-2026-10-us-a-confirmer",
+      "restoredAt": "2026-12-22T05:04:37.046Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-25T03:58:10.286Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Cine Familiar (1080p)",
+      "country": "US",
+      "group": "USA",
+      "logo": "",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
+      "source": "iptv-org/api-2026-10-us-a-confirmer",
+      "restoredAt": "2026-12-22T05:04:37.046Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-25T03:58:10.286Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Afroculture TV",
+      "country": "CI",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-22T22:39:08.393Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-25T03:58:10.286Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "TJK TV (1080p)",
+      "country": "TR",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/3zHdkYG.png",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-23T04:10:28.672Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-25T03:58:10.286Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-24T12:59:08.625Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-25T03:58:10.286Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Balafon TV",
+      "country": "CM",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-24T22:21:55.869Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-25T03:58:10.286Z",
     "okRuns": 0
   }
 ]

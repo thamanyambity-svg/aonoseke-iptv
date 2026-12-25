@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-24T22:21:55.869Z",
+  "generatedAt": "2026-12-25T03:58:10.286Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1271,
-    "ok": 1058,
-    "geoBlocked": 209,
-    "pending": 9,
-    "dead": 7,
+    "checked": 1276,
+    "ok": 1060,
+    "geoBlocked": 208,
+    "pending": 3,
+    "dead": 9,
     "promotedBackups": 0,
-    "restored": 12,
-    "quarantined": 76
+    "restored": 4,
+    "quarantined": 81
   },
   "deadReasons": {
-    "HTTP 404": 3,
-    "segment : HTTP 404": 3,
-    "pas d'autorisation CORS (illisible dans le navigateur et l'appli)": 1
+    "HTTP 404": 5,
+    "délai dépassé": 2,
+    "segment : HTTP 404": 2
   },
   "geoBlocked": [
     {
@@ -1130,14 +1130,6 @@
       "code": 403
     },
     {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1298,10 +1290,26 @@
       "code": 403
     },
     {
+      "name": "France 2",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/backup/france2.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "CNEWS",
       "country": "FR",
       "group": "France",
       "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-clair-hd.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "La Chaîne parlementaire",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/lcp-public-senat.m3u8",
       "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1672,63 +1680,39 @@
       "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
-    },
-    {
-      "name": "Cine Hispano (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Cine Familiar (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
     }
   ],
   "pending": [
     {
-      "name": "France 2",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/backup/france2.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
-    },
-    {
-      "name": "La Chaîne parlementaire",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/lcp-public-senat.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
-    },
-    {
-      "name": "Sport en France",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/sport-en-france-dm.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
-    },
-    {
-      "name": "Hope Channel Africa (1080p)",
-      "country": "ZA",
-      "group": "Afrique",
-      "url": "https://jstre.am/live/jsl:i1onRBELcGV.m3u8",
-      "reason": "HTTP 500",
-      "code": 500
-    },
-    {
-      "name": "365 days TV (576p)",
-      "country": "RU",
-      "group": "Documentary",
-      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
+      "name": "DKN (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://video.oct.dc.gov/out/u/DKN.m3u8",
       "reason": "délai dépassé"
+    },
+    {
+      "name": "ACTV (504p)",
+      "country": "BE",
+      "group": "France",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Télé MB",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
+      "reason": "délai dépassé"
+    }
+  ],
+  "dead": [
+    {
+      "name": "Nigbati (720p)",
+      "country": "NG",
+      "group": "Afrique",
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
       "name": "YOUNIB Media TV (720p)",
@@ -1745,76 +1729,51 @@
       "reason": "délai dépassé"
     },
     {
-      "name": "Equidia (1080p)",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
+      "name": "Cine Hispano (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Cine Familiar (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Afroculture TV",
+      "country": "CI",
+      "group": "Afrique",
+      "url": "https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
       "name": "TJK TV (1080p)",
       "country": "TR",
       "group": "Sport",
       "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "Natick Education Channel (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://livestream.telvue.com/natickpegasus1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "reason": "HTTP 404",
+      "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Natick Public Access Channel (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Venus Media (1080p)",
-      "country": "PY",
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
       "group": "Music",
-      "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Balafon TV",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
       "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Wazobia Max TV Port-Harcourt (720p)",
-      "country": "NG",
-      "group": "Afrique",
-      "url": "https://wazobia.live:8333/channel/wmaxph.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "CCTV-1 综合",
-      "country": "CN",
-      "group": "China",
-      "url": "http://69.30.245.50/live/cctv1.m3u8",
-      "reason": "pas d'autorisation CORS (illisible dans le navigateur et l'appli)",
-      "code": 200
-    },
-    {
-      "name": "TRT Diyanet Cocuk (720p)",
-      "country": "TR",
-      "group": "Kids",
-      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Le Nouveau Manager TV",
-      "country": "BJ",
-      "group": "Afrique",
-      "url": "https://lnmlive.com/live/lnmtv.m3u8",
-      "reason": "segment : HTTP 404",
       "code": 404
     }
   ]
