@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2026-12-26T03:56:30.494Z",
+  "generatedAt": "2026-12-26T12:10:29.848Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
     "checked": 1276,
-    "ok": 1064,
-    "geoBlocked": 211,
-    "pending": 1,
-    "dead": 5,
+    "ok": 1063,
+    "geoBlocked": 208,
+    "pending": 2,
+    "dead": 6,
     "promotedBackups": 0,
-    "restored": 5,
-    "quarantined": 72
+    "restored": 3,
+    "quarantined": 75
   },
   "deadReasons": {
-    "HTTP 400": 1,
-    "segment : HTTP 404": 3,
-    "CORS refusé pour l'appli Android": 1
+    "HTTP 404": 5,
+    "réponse qui n'est pas un flux HLS": 1
   },
   "geoBlocked": [
     {
@@ -1130,14 +1129,6 @@
       "code": 403
     },
     {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "segment refusé (HTTP 403)",
-      "code": 403
-    },
-    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1318,14 +1309,6 @@
       "country": "FR",
       "group": "France",
       "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/lcp-public-senat.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Sport en France",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/sport-en-france-dm.m3u8",
       "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1690,14 +1673,6 @@
       "code": 403
     },
     {
-      "name": "Public Sénat",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "CCTV-1 综合",
       "country": "CN",
       "group": "China",
@@ -1708,52 +1683,67 @@
   ],
   "pending": [
     {
-      "name": "Horoshee Kino (720p)",
-      "country": "RU",
-      "group": "Movies",
-      "url": "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
+      "name": "MERU TV (720p)",
+      "country": "KE",
+      "group": "Afrique",
+      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Capuchin TV",
+      "country": "KE",
+      "group": "Afrique",
+      "url": "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8",
       "reason": "délai dépassé"
     }
   ],
   "dead": [
     {
-      "name": "CCTV-13 新闻",
-      "country": "CN",
-      "group": "China",
-      "url": "http://go.bkpcp.top/mg/cctv13",
-      "reason": "HTTP 400",
-      "code": 400
-    },
-    {
-      "name": "TV Zimbo (1080p)",
-      "country": "AO",
-      "group": "Afrique",
-      "url": "https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8",
-      "reason": "segment : HTTP 404",
+      "name": "viàMaTélé",
+      "country": "FR",
+      "group": "France",
+      "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Champion TV",
+      "name": "White Plains Community Media (360p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "NTV (1080p)",
       "country": "CI",
       "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
-      "reason": "CORS refusé pour l'appli Android",
+      "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "RL PRO TV (480p)",
+      "country": "CD",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
+      "reason": "réponse qui n'est pas un flux HLS",
       "code": 200
     },
     {
-      "name": "AT5",
-      "country": "NL",
-      "group": "Netherlands",
-      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "reason": "segment : HTTP 404",
+      "name": "Cine Hispano (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "segment : HTTP 404",
+      "name": "Cine Familiar (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     }
   ]
