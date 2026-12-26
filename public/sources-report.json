@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-25T22:19:41.138Z",
+  "generatedAt": "2026-12-26T03:56:30.494Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1273,
+    "checked": 1276,
     "ok": 1064,
-    "geoBlocked": 208,
-    "pending": 4,
-    "dead": 4,
+    "geoBlocked": 211,
+    "pending": 1,
+    "dead": 5,
     "promotedBackups": 0,
-    "restored": 7,
-    "quarantined": 75
+    "restored": 5,
+    "quarantined": 72
   },
   "deadReasons": {
-    "HTTP 404": 2,
-    "HTTP 523": 1,
-    "flux terminé (ENDLIST)": 1
+    "HTTP 400": 1,
+    "segment : HTTP 404": 3,
+    "CORS refusé pour l'appli Android": 1
   },
   "geoBlocked": [
     {
@@ -962,6 +962,14 @@
       "code": 403
     },
     {
+      "name": "Esport3 (1080p)",
+      "country": "ES",
+      "group": "Sport",
+      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+      "reason": "segment refusé (HTTP 403)",
+      "code": 403
+    },
+    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1126,7 +1134,7 @@
       "country": "PT",
       "group": "Series",
       "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
+      "reason": "segment refusé (HTTP 403)",
       "code": 403
     },
     {
@@ -1298,6 +1306,14 @@
       "code": 403
     },
     {
+      "name": "CNEWS",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-clair-hd.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "La Chaîne parlementaire",
       "country": "FR",
       "group": "France",
@@ -1306,11 +1322,11 @@
       "code": 403
     },
     {
-      "name": "CCTV-13 新闻",
-      "country": "CN",
-      "group": "China",
-      "url": "http://go.bkpcp.top/mg/cctv13",
-      "reason": "HTTP 403 (accès refusé)",
+      "name": "Sport en France",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/sport-en-france-dm.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
     {
@@ -1674,6 +1690,14 @@
       "code": 403
     },
     {
+      "name": "Public Sénat",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "CCTV-1 综合",
       "country": "CN",
       "group": "China",
@@ -1684,69 +1708,53 @@
   ],
   "pending": [
     {
-      "name": "Arsenal (576p)",
+      "name": "Horoshee Kino (720p)",
       "country": "RU",
-      "group": "Documentary",
-      "url": "https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8",
+      "group": "Movies",
+      "url": "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
       "reason": "délai dépassé"
-    },
-    {
-      "name": "CNEWS",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-clair-hd.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
-    },
-    {
-      "name": "Equidia (1080p)",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
-    },
-    {
-      "name": "Public Sénat",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
     }
   ],
   "dead": [
     {
-      "name": "Pixel TV (720p)",
-      "country": "UA",
-      "group": "Kids",
-      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8",
-      "reason": "HTTP 404",
+      "name": "CCTV-13 新闻",
+      "country": "CN",
+      "group": "China",
+      "url": "http://go.bkpcp.top/mg/cctv13",
+      "reason": "HTTP 400",
+      "code": 400
+    },
+    {
+      "name": "TV Zimbo (1080p)",
+      "country": "AO",
+      "group": "Afrique",
+      "url": "https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.fmp4.m3u8",
+      "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "ACN TV (1080p)",
-      "country": "CM",
+      "name": "Champion TV",
+      "country": "CI",
       "group": "Afrique",
-      "url": "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8",
-      "reason": "HTTP 523",
-      "code": 523
-    },
-    {
-      "name": "Rai 4",
-      "country": "IT",
-      "group": "Italy",
-      "url": "http://team-tv.co:81/rai4/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Mosaique FM (1080p)",
-      "country": "TN",
-      "group": "Afrique",
-      "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
-      "reason": "flux terminé (ENDLIST)",
+      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
+      "reason": "CORS refusé pour l'appli Android",
       "code": 200
+    },
+    {
+      "name": "AT5",
+      "country": "NL",
+      "group": "Netherlands",
+      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
     }
   ]
 }
