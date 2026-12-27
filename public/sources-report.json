@@ -1,22 +1,21 @@
 {
-  "generatedAt": "2026-12-27T03:38:21.398Z",
+  "generatedAt": "2026-12-27T12:24:33.137Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1248,
-    "ok": 1051,
-    "geoBlocked": 187,
-    "pending": 9,
-    "dead": 6,
+    "checked": 1247,
+    "ok": 1075,
+    "geoBlocked": 192,
+    "pending": 1,
+    "dead": 8,
     "promotedBackups": 0,
-    "restored": 5,
-    "quarantined": 99
+    "restored": 29,
+    "quarantined": 78
   },
   "deadReasons": {
-    "HTTP 404": 1,
-    "HTTP 503": 1,
-    "variante : HTTP 404": 1,
-    "CORS refusé pour l'appli Android": 2,
-    "segment : HTTP 404": 1
+    "flux terminé (ENDLIST)": 1,
+    "segment : HTTP 404": 3,
+    "HTTP 404": 3,
+    "délai dépassé": 1
   },
   "geoBlocked": [
     {
@@ -540,6 +539,14 @@
       "code": 403
     },
     {
+      "name": "Canal 9 (1080p)",
+      "country": "CH",
+      "group": "France",
+      "url": "https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Canal Z (1080p)",
       "country": "BE",
       "group": "France",
@@ -584,6 +591,14 @@
       "country": "BE",
       "group": "France",
       "url": "https://tvlocales-live.freecaster.com/rtc/95d2f6ec-22f7-4027-b23d-d5372116b2ad/95d2f6ec-22f7-4027-b23d-d5372116b2ad.isml/master.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Rhone TV (1080p)",
+      "country": "CH",
+      "group": "France",
+      "url": "https://edge14.vedge.infomaniak.com/livecast/ik:rhonetv/manifest.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -648,6 +663,14 @@
       "country": "FR",
       "group": "France",
       "url": "http://145.239.5.177/361/index.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Leman Bleu (1080p)",
+      "country": "CH",
+      "group": "France",
+      "url": "http://livevideo.infomaniak.com/streaming/livecast/naxoo/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -940,6 +963,14 @@
       "code": 403
     },
     {
+      "name": "Esport3 (1080p)",
+      "country": "ES",
+      "group": "Sport",
+      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+      "reason": "segment refusé (HTTP 403)",
+      "code": 403
+    },
+    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1097,14 +1128,6 @@
       "group": "Kids",
       "url": "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
       "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
     {
@@ -1514,58 +1537,74 @@
       "url": "http://69.30.245.50/live/cctv1.m3u8",
       "reason": "message « indisponible dans votre pays »",
       "code": 200
+    },
+    {
+      "name": "Cine Hispano (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Cine Familiar (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
     }
   ],
   "pending": [
     {
-      "name": "RumbaMix TV (720p)",
-      "country": "PE",
-      "group": "Music",
-      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Sport en France",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/sport-en-france-dm.m3u8",
+      "name": "CMC-USA Country Music Channel (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8",
       "reason": "HTTP 503",
       "code": 503
+    }
+  ],
+  "dead": [
+    {
+      "name": "Parranda Vallenata (720p)",
+      "country": "CO",
+      "group": "Music",
+      "url": "https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8",
+      "reason": "flux terminé (ENDLIST)",
+      "code": 200
     },
     {
-      "name": "365 days TV (576p)",
-      "country": "RU",
-      "group": "Documentary",
-      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
-      "reason": "délai dépassé"
+      "name": "Slager Original",
+      "country": "CZ",
+      "group": "Music",
+      "url": "https://stream-13.mazana.tv/slagroriginal.m3u8s",
+      "reason": "segment : HTTP 404",
+      "code": 404
     },
     {
-      "name": "التلفزة التونسية الوطنية 2",
-      "country": "TN",
+      "name": "Digital Channel (480p)",
+      "country": "BJ",
       "group": "Afrique",
-      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
-      "reason": "délai dépassé"
+      "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
-      "name": "Afrobeat Tv",
-      "country": "CD",
+      "name": "Diaspora 24",
+      "country": "SN",
       "group": "Afrique",
-      "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
-      "reason": "délai dépassé"
+      "url": "https://vdo3.pro-fhi.net:3218/stream/play.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
     },
     {
-      "name": "Dong Nai TV 2 (720p)",
-      "country": "VN",
-      "group": "Sport",
-      "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Mahaasin TV",
+      "name": "IBN TV Africa (720p)",
       "country": "TZ",
       "group": "Afrique",
-      "url": "https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8",
-      "reason": "délai dépassé"
+      "url": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
       "name": "RTB 3",
@@ -1575,61 +1614,19 @@
       "reason": "délai dépassé"
     },
     {
-      "name": "Sensacion Costa",
-      "country": "CL",
-      "group": "Music",
-      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
-      "reason": "HTTP 500",
-      "code": 500
-    }
-  ],
-  "dead": [
-    {
-      "name": "Ishtar TV (1080p)",
-      "country": "IQ",
-      "group": "Music",
-      "url": "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Sportivnyy (1080p)",
-      "country": "RU",
+      "name": "TJK TV (1080p)",
+      "country": "TR",
       "group": "Sport",
-      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
-    },
-    {
-      "name": "Morning Cloud TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "url": "https://livecdn.live247stream.com/mc/tv/playlist.m3u8",
-      "reason": "variante : HTTP 404",
+      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+      "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Seneweb TV",
-      "country": "SN",
+      "name": "KRC TV",
+      "country": "UG",
       "group": "Afrique",
-      "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
-      "reason": "CORS refusé pour l'appli Android",
-      "code": 200
-    },
-    {
-      "name": "Champion TV",
-      "country": "CI",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
-      "reason": "CORS refusé pour l'appli Android",
-      "code": 200
-    },
-    {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "segment : HTTP 404",
+      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     }
   ]
