@@ -279,7 +279,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "HTTP 503"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -494,7 +494,7 @@
     "reason": "erreur réseau",
     "since": "2026-12-19T16:18:05.540Z",
     "okRuns": 0,
-    "lastReason": "erreur réseau"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -509,7 +509,7 @@
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T11:25:18.503Z",
     "okRuns": 0,
-    "lastReason": "CORS refusé pour l'appli Android"
+    "lastReason": "connexion refusée"
   },
   {
     "channel": {
@@ -523,8 +523,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T16:33:58.141Z",
-    "okRuns": 1,
-    "lastReason": "délai dépassé"
+    "okRuns": 0,
+    "lastReason": "CORS refusé pour l'appli Android"
   },
   {
     "channel": {
@@ -754,7 +754,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -784,7 +784,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-25T03:58:10.286Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -799,7 +799,7 @@
     "reason": "HTTP 523",
     "since": "2026-12-25T22:19:41.138Z",
     "okRuns": 0,
-    "lastReason": "HTTP 523"
+    "lastReason": "segment illisible (pas de vidéo)"
   },
   {
     "channel": {
@@ -818,20 +818,6 @@
   },
   {
     "channel": {
-      "name": "CCTV-13 新闻",
-      "country": "CN",
-      "group": "China",
-      "logo": "",
-      "url": "http://go.bkpcp.top/mg/cctv13",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 400",
-    "since": "2026-12-26T03:56:30.494Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 503"
-  },
-  {
-    "channel": {
       "name": "viàMaTélé",
       "country": "FR",
       "group": "France",
@@ -843,21 +829,6 @@
     "reason": "HTTP 404",
     "since": "2026-12-26T12:10:29.848Z",
     "okRuns": 0,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "White Plains Community Media (360p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "https://i.imgur.com/XGQfBbW.png",
-      "url": "https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-us",
-      "restoredAt": "2026-12-16T10:40:11.730Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-26T12:10:29.848Z",
-    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -902,64 +873,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-26T21:14:46.351Z",
-    "okRuns": 0,
-    "lastReason": "délai dépassé"
-  },
-  {
-    "channel": {
-      "name": "MERU TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-25T22:19:41.138Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-26T21:14:46.351Z",
     "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Ishtar TV (1080p)",
-      "country": "IQ",
-      "group": "Music",
-      "logo": "https://i.imgur.com/qzApokm.png",
-      "url": "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-thematique"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-27T03:38:21.398Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Sportivnyy (1080p)",
-      "country": "RU",
-      "group": "Sport",
-      "logo": "https://i.imgur.com/ujS6mMo.png",
-      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-11-19T05:13:09.599Z"
-    },
-    "reason": "HTTP 503",
-    "since": "2026-12-27T03:38:21.398Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Morning Cloud TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://livecdn.live247stream.com/mc/tv/playlist.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-20T16:33:58.141Z"
-    },
-    "reason": "variante : HTTP 404",
-    "since": "2026-12-27T03:38:21.398Z",
-    "okRuns": 1
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -973,7 +888,7 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-27T03:38:21.398Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -988,22 +903,8 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-27T03:38:21.398Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "réponse qui n'est pas un flux HLS"
-  },
-  {
-    "channel": {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-26T21:14:46.351Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-27T03:38:21.398Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -1016,7 +917,7 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-27T12:24:33.137Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1029,7 +930,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-27T12:24:33.137Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1043,7 +944,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-27T12:24:33.137Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1057,7 +958,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-27T12:24:33.137Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1071,7 +972,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-27T12:24:33.137Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1085,7 +986,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-27T12:24:33.137Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1099,7 +1000,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-27T12:24:33.137Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1113,6 +1014,61 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-27T12:24:33.137Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "Resurrection TV (720p)",
+      "country": "GH",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://1681360479.rsc.cdn77.org/1681360479/index.m3u8",
+      "source": "iptv-org (api/streams)"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-27T21:43:28.711Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "FORT TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-27T03:38:21.398Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-27T21:43:28.711Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "AT5",
+      "country": "NL",
+      "group": "Netherlands",
+      "logo": "",
+      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-27T12:24:33.137Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-27T21:43:28.711Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 80s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-27T12:24:33.137Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-27T21:43:28.711Z",
     "okRuns": 0
   }
 ]
