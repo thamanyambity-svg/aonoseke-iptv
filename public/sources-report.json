@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-26T21:14:46.351Z",
+  "generatedAt": "2026-12-27T03:38:21.398Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1273,
-    "ok": 1080,
-    "geoBlocked": 153,
-    "pending": 15,
-    "dead": 31,
+    "checked": 1248,
+    "ok": 1051,
+    "geoBlocked": 187,
+    "pending": 9,
+    "dead": 6,
     "promotedBackups": 0,
-    "restored": 6,
-    "quarantined": 98
+    "restored": 5,
+    "quarantined": 99
   },
   "deadReasons": {
-    "HTTP 404": 8,
+    "HTTP 404": 1,
+    "HTTP 503": 1,
     "variante : HTTP 404": 1,
-    "segment : HTTP 404": 3,
-    "réponse qui n'est pas un flux HLS": 18,
-    "flux terminé (ENDLIST)": 1
+    "CORS refusé pour l'appli Android": 2,
+    "segment : HTTP 404": 1
   },
   "geoBlocked": [
     {
@@ -308,6 +308,22 @@
       "code": 403
     },
     {
+      "name": "BX Inform (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "FCTV (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-vod-fcgov.cablecast.tv/live-9/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "The Carol Burnett Show (1080p)",
       "country": "US",
       "group": "USA",
@@ -524,14 +540,6 @@
       "code": 403
     },
     {
-      "name": "Canal 9 (1080p)",
-      "country": "CH",
-      "group": "France",
-      "url": "https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Canal Z (1080p)",
       "country": "BE",
       "group": "France",
@@ -576,14 +584,6 @@
       "country": "BE",
       "group": "France",
       "url": "https://tvlocales-live.freecaster.com/rtc/95d2f6ec-22f7-4027-b23d-d5372116b2ad/95d2f6ec-22f7-4027-b23d-d5372116b2ad.isml/master.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Rhone TV (1080p)",
-      "country": "CH",
-      "group": "France",
-      "url": "https://edge14.vedge.infomaniak.com/livecast/ik:rhonetv/manifest.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -652,14 +652,6 @@
       "code": 403
     },
     {
-      "name": "Leman Bleu (1080p)",
-      "country": "CH",
-      "group": "France",
-      "url": "http://livevideo.infomaniak.com/streaming/livecast/naxoo/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "RTL9 (720p)",
       "country": "LU",
       "group": "France",
@@ -676,6 +668,78 @@
       "code": 403
     },
     {
+      "name": "Access 19",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Access 4 PAC",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Access Tuolumne (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "ARTN TV (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://streamer1.connectto.com/ARTN_mobile/index.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "BIG Civic Channel",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-brookline-interactive-group.cablecast.tv/live-5/live/stream-2/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "BIG Community Channel",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "BX Arts (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "BX Culture (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "BX Omni (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Cloudflare TV (720p)",
       "country": "US",
       "group": "USA",
@@ -684,10 +748,90 @@
       "code": 403
     },
     {
+      "name": "CMAC 1 (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "CMAC 2 (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Concord TV (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://concordca.cablecast.tv/live/stream-2/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Detroit Channel 21",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Detroit Channel 22",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Detroit Channel 68",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "DreamWorks Channel Latin America (576p)",
       "country": "US",
       "group": "USA",
       "url": "https://cdn-5.nxplay.com.br/DREAMWORKS/index.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "FC Public Media (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-fcpublicmedia.cablecast.tv/live-5/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "HBTV (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "HCTV Educational Access Channel",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "HCTV Public Access Channel",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -708,10 +852,34 @@
       "code": 403
     },
     {
+      "name": "LA36 (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "MeTV (720p)",
       "country": "US",
       "group": "USA",
       "url": "https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/23685237ffbb4047a8143ac2166ead44/index.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Montgomery Channel",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "SCVTV (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-scvtv.cablecast.tv/live-2/live/live.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -724,11 +892,35 @@
       "code": 403
     },
     {
+      "name": "St Lucie Public Schools",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "TED (1080p)",
       "country": "US",
       "group": "USA",
       "url": "https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8",
       "reason": "segment refusé (HTTP 403)",
+      "code": 403
+    },
+    {
+      "name": "Temecula TV (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "CCX1 (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
     {
@@ -745,14 +937,6 @@
       "group": "Documentary",
       "url": "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/mobile_wifi_main_hd_abr_v2.m3u8",
       "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Esport3 (1080p)",
-      "country": "ES",
-      "group": "Sport",
-      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-      "reason": "segment refusé (HTTP 403)",
       "code": 403
     },
     {
@@ -916,6 +1100,14 @@
       "code": 403
     },
     {
+      "name": "TVI Ficcao (720p)",
+      "country": "PT",
+      "group": "Series",
+      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1032,6 +1224,14 @@
       "country": "RO",
       "group": "Music",
       "url": "https://tvextra-hls.b-cdn.net/moozro/moozro.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Music (480p)",
+      "country": "KG",
+      "group": "Music",
+      "url": "https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1212,6 +1412,78 @@
       "code": 403
     },
     {
+      "name": "BATV (480p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-batv.cablecast.tv/live-5/live/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Access Sacramento Channel 17",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-access-sacramento.cablecast.tv/live-7/live/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "GCO.tv (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "MSTV (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-mcsb-vod.cablecast.tv/live-16/live/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "NCM Educational & Kids Channel",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-npa.cablecast.tv/live-9/live/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "NCM Main Channel",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-npa.cablecast.tv/live-6/live/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "NYXT (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-10/live/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Pomona Internet Streaming Channel (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-pomona.cablecast.tv/live-1/live/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "PSD TV (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://reflect-broadcast-psdschools.cablecast.tv/live-6/live/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "TV5Monde Info (1080p)",
       "country": "FR",
       "group": "France",
@@ -1246,366 +1518,118 @@
   ],
   "pending": [
     {
-      "name": "ARTN TV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://streamer1.connectto.com/ARTN_mobile/index.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Music (480p)",
-      "country": "KG",
+      "name": "RumbaMix TV (720p)",
+      "country": "PE",
       "group": "Music",
-      "url": "https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8",
+      "url": "https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8",
       "reason": "délai dépassé"
     },
     {
-      "name": "Solnce (576p)",
+      "name": "Sport en France",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/sport-en-france-dm.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    },
+    {
+      "name": "365 days TV (576p)",
       "country": "RU",
-      "group": "Kids",
-      "url": "https://tv.mediacdn.ru/live/solntse/playlist.m3u8",
+      "group": "Documentary",
+      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
       "reason": "délai dépassé"
+    },
+    {
+      "name": "التلفزة التونسية الوطنية 2",
+      "country": "TN",
+      "group": "Afrique",
+      "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Afrobeat Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Dong Nai TV 2 (720p)",
+      "country": "VN",
+      "group": "Sport",
+      "url": "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Mahaasin TV",
+      "country": "TZ",
+      "group": "Afrique",
+      "url": "https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "RTB 3",
+      "country": "BF",
+      "group": "Afrique",
+      "url": "https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Sensacion Costa",
+      "country": "CL",
+      "group": "Music",
+      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
+      "reason": "HTTP 500",
+      "code": 500
+    }
+  ],
+  "dead": [
+    {
+      "name": "Ishtar TV (1080p)",
+      "country": "IQ",
+      "group": "Music",
+      "url": "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
       "name": "Sportivnyy (1080p)",
       "country": "RU",
       "group": "Sport",
       "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "reason": "délai dépassé"
+      "reason": "HTTP 503",
+      "code": 503
     },
     {
-      "name": "TBN Ukraine (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://5d23269b3ec0c.streamlock.net/WEB_Ukraine24/ngrp:Ukraine24.stream-adaptive/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Smile TV (720p)",
-      "country": "RU",
-      "group": "Kids",
-      "url": "https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "BATV (480p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-batv.cablecast.tv/live-5/live/live.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Access Sacramento Channel 17",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-access-sacramento.cablecast.tv/live-7/live/live.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
-    },
-    {
-      "name": "GCO.tv (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
-    },
-    {
-      "name": "MSTV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-mcsb-vod.cablecast.tv/live-16/live/live.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
-    },
-    {
-      "name": "NCM Educational & Kids Channel",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-npa.cablecast.tv/live-9/live/live.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
-    },
-    {
-      "name": "NCM Main Channel",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-npa.cablecast.tv/live-6/live/live.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
-    },
-    {
-      "name": "NYXT (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-stream-bronxnet.cablecast.tv/live-10/live/live.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
-    },
-    {
-      "name": "Pomona Internet Streaming Channel (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-pomona.cablecast.tv/live-1/live/live.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
-    },
-    {
-      "name": "PSD TV (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-broadcast-psdschools.cablecast.tv/live-6/live/live.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
-    }
-  ],
-  "dead": [
-    {
-      "name": "SolTV (720p)",
-      "country": "GQ",
+      "name": "Morning Cloud TV (720p)",
+      "country": "KE",
       "group": "Afrique",
-      "url": "https://stream.solmediaeg.com/soltv/soltv.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Rai 2",
-      "country": "IT",
-      "group": "Italy",
-      "url": "http://team-tv.co:81/rai2/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "WATC-DT 57.1 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8",
+      "url": "https://livecdn.live247stream.com/mc/tv/playlist.m3u8",
       "reason": "variante : HTTP 404",
       "code": 404
     },
     {
-      "name": "Tooro TV (1080p)",
-      "country": "UG",
+      "name": "Seneweb TV",
+      "country": "SN",
       "group": "Afrique",
-      "url": "https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "CommunityTV Channel 189 (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
+      "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
+      "reason": "CORS refusé pour l'appli Android",
       "code": 200
     },
     {
-      "name": "Monroe Community Media Education Channel",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "Monroe Community Media Public Access Channel",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "AuroraTV (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "City of Fairfield Channel 26 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-fairfield-ca.cablecast.tv/live-8/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "City of Loveland TV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "CreaTV Channel 15 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "CreaTV Channel 27 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-creatv.cablecast.tv/live-19/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "CreaTV Channel 28 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-creatv.cablecast.tv/live-14/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "CreaTV Channel 30 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-creatv.cablecast.tv/live-16/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "HKTV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "KCAT (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "KFON TV (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-watchkfon-fontana.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "TBCN (480p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "VSCTV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "SF Commons 29 (480p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "SF Commons 76 (480p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "NogoumFMTV (672p)",
-      "country": "EG",
+      "name": "Champion TV",
+      "country": "CI",
       "group": "Afrique",
-      "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8",
-      "reason": "flux terminé (ENDLIST)",
+      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
+      "reason": "CORS refusé pour l'appli Android",
       "code": 200
     },
     {
-      "name": "RTB (360p)",
-      "country": "BF",
-      "group": "Afrique",
-      "url": "https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Telesambre (504p)",
-      "country": "BE",
-      "group": "France",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "ACTV (504p)",
-      "country": "BE",
-      "group": "France",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Télé MB",
-      "country": "BE",
-      "group": "Belgium",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Espoir Tv",
-      "country": "CD",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
-      "reason": "réponse qui n'est pas un flux HLS",
-      "code": 200
-    },
-    {
-      "name": "MERU TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Totalmusic 80s (720p)",
+      "name": "Totalmusic 2000s (720p)",
       "country": "GB",
       "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
       "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Le Nouveau Manager TV",
-      "country": "BJ",
-      "group": "Afrique",
-      "url": "https://lnmlive.com/live/lnmtv.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Rai 4",
-      "country": "IT",
-      "group": "Italy",
-      "url": "http://team-tv.co:81/rai4/index.m3u8",
-      "reason": "HTTP 404",
       "code": 404
     }
   ]
