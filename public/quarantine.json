@@ -11,7 +11,7 @@
     "reason": "délai dépassé",
     "since": "2026-11-28T23:09:06.052Z",
     "okRuns": 0,
-    "lastReason": "erreur réseau (EHOSTUNREACH)"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -423,7 +423,7 @@
     "reason": "segment : HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
     "okRuns": 0,
-    "lastReason": "erreur réseau (EHOSTUNREACH)"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -494,7 +494,7 @@
     "reason": "erreur réseau",
     "since": "2026-12-19T16:18:05.540Z",
     "okRuns": 0,
-    "lastReason": "erreur réseau"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -509,7 +509,7 @@
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T11:25:18.503Z",
     "okRuns": 0,
-    "lastReason": "CORS refusé pour l'appli Android"
+    "lastReason": "connexion refusée"
   },
   {
     "channel": {
@@ -524,7 +524,7 @@
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T16:33:58.141Z",
     "okRuns": 0,
-    "lastReason": "connexion refusée"
+    "lastReason": "CORS refusé pour l'appli Android"
   },
   {
     "channel": {
@@ -566,7 +566,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -580,7 +580,7 @@
     },
     "reason": "délai dépassé",
     "since": "2026-12-21T23:55:51.044Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "délai dépassé"
   },
   {
@@ -625,7 +625,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T05:04:37.046Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -653,7 +653,7 @@
     },
     "reason": "segment : HTTP 503",
     "since": "2026-12-23T12:54:47.854Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 503"
   },
   {
@@ -710,7 +710,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-24T04:17:03.830Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
   },
   {
@@ -725,7 +725,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-24T04:17:03.830Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -754,7 +754,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "segment : HTTP 404"
   },
   {
@@ -814,7 +814,7 @@
     "reason": "HTTP 404",
     "since": "2026-12-26T12:10:29.848Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -829,7 +829,7 @@
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-26T12:10:29.848Z",
     "okRuns": 0,
-    "lastReason": "variante : réponse qui n'est pas un flux HLS"
+    "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
     "channel": {
@@ -863,19 +863,6 @@
   },
   {
     "channel": {
-      "name": "Resurrection TV (720p)",
-      "country": "GH",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://1681360479.rsc.cdn77.org/1681360479/index.m3u8",
-      "source": "iptv-org (api/streams)"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-27T21:43:28.711Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "FORT TV (480p)",
       "country": "UG",
       "group": "Afrique",
@@ -886,36 +873,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-27T21:43:28.711Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "AT5",
-      "country": "NL",
-      "group": "Netherlands",
-      "logo": "",
-      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-27T12:24:33.137Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-27T21:43:28.711Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-27T12:24:33.137Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-27T21:43:28.711Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -928,7 +887,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -942,7 +901,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -956,7 +915,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -970,7 +929,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -984,7 +943,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -998,7 +957,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1012,7 +971,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1026,7 +985,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1040,7 +999,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1054,7 +1013,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1068,7 +1027,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1082,7 +1041,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1096,7 +1055,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1110,7 +1069,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1124,7 +1083,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1138,7 +1097,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1152,7 +1111,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1166,7 +1125,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1180,7 +1139,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1194,7 +1153,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1208,7 +1167,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1222,7 +1181,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1236,7 +1195,7 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1250,7 +1209,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1264,7 +1223,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1278,6 +1237,48 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-28T04:00:01.500Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "BTV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-08T05:58:19.014Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-28T15:11:59.699Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2026-12-27T21:43:28.711Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2026-12-28T15:11:59.699Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Champion TV",
+      "country": "CI",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-28T04:00:01.500Z"
+    },
+    "reason": "CORS refusé pour l'appli Android",
+    "since": "2026-12-28T15:11:59.699Z",
     "okRuns": 0
   }
 ]
