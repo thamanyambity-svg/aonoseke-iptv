@@ -265,7 +265,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 503"
   },
   {
     "channel": {
@@ -395,7 +395,7 @@
     "reason": "segment : HTTP 404",
     "since": "2026-12-15T18:51:36.790Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "erreur réseau (EHOSTUNREACH)"
   },
   {
     "channel": {
@@ -555,7 +555,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-22T05:04:37.046Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "HTTP 404"
   },
   {
@@ -654,23 +654,8 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-24T22:21:55.869Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "YOUNIB Media TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-18T17:09:56.194Z"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-25T03:58:10.286Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -744,7 +729,7 @@
     "reason": "segment : HTTP 404",
     "since": "2026-12-27T12:24:33.137Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "variante : HTTP 404"
   },
   {
     "channel": {
@@ -758,7 +743,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -773,7 +758,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -788,7 +773,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -803,7 +788,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -818,7 +803,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -833,7 +818,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -848,7 +833,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -863,7 +848,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -878,7 +863,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -893,7 +878,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -908,7 +893,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -923,7 +908,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -938,7 +923,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -953,7 +938,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -968,7 +953,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -983,7 +968,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -998,7 +983,7 @@
     },
     "reason": "réponse qui n'est pas un flux HLS",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "réponse qui n'est pas un flux HLS"
   },
   {
@@ -1013,7 +998,7 @@
     },
     "reason": "flux terminé (ENDLIST)",
     "since": "2026-12-28T04:00:01.500Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "flux terminé (ENDLIST)"
   },
   {
@@ -1032,62 +1017,6 @@
   },
   {
     "channel": {
-      "name": "American Horrors (480p)",
-      "country": "US",
-      "group": "USA",
-      "logo": "",
-      "url": "http://107.167.7.162:8081/playlist/amhor/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-us-a-confirmer",
-      "restoredAt": "2026-12-02T09:50:14.702Z"
-    },
-    "reason": "délai dépassé",
-    "since": "2026-12-29T01:23:07.463Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Capuchin TV",
-      "country": "KE",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-25T22:19:41.138Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-29T01:23:07.463Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "SenJeunes TV (480p)",
-      "country": "SN",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-26T03:56:30.494Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-29T01:23:07.463Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-28T15:11:59.699Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-29T01:23:07.463Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "La Deux",
       "country": "BE",
       "group": "Belgium",
@@ -1098,7 +1027,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-29T14:17:26.631Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1112,7 +1041,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-29T14:17:26.631Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1126,7 +1055,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-29T14:17:26.631Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -1140,7 +1070,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-29T14:17:26.631Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -1154,6 +1084,76 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2026-12-29T14:17:26.631Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "Lixdof TV (720p)",
+      "country": "GH",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-24T22:21:55.869Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-29T22:57:30.368Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Public Sénat",
+      "country": "FR",
+      "group": "France",
+      "logo": "",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
+      "source": "github.com/Paradise-91/ParaTV",
+      "restoredAt": "2026-12-25T03:58:10.286Z"
+    },
+    "reason": "variante : HTTP 404",
+    "since": "2026-12-29T22:57:30.368Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Espoir Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
+      "source": "github.com/bermufine/rdcongo",
+      "restoredAt": "2026-12-27T12:24:33.137Z"
+    },
+    "reason": "réponse qui n'est pas un flux HLS",
+    "since": "2026-12-29T22:57:30.368Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Resurrection TV (720p)",
+      "country": "GH",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://1681360479.rsc.cdn77.org/1681360479/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-28T15:11:59.699Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2026-12-29T22:57:30.368Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "RL PRO TV (480p)",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-29T14:17:26.631Z"
+    },
+    "reason": "réponse qui n'est pas un flux HLS",
+    "since": "2026-12-29T22:57:30.368Z",
     "okRuns": 0
   }
 ]
