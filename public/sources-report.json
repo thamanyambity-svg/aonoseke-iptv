@@ -1,21 +1,18 @@
 {
-  "generatedAt": "2026-12-30T04:18:48.166Z",
+  "generatedAt": "2026-12-30T13:27:29.100Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1265,
-    "ok": 1064,
-    "geoBlocked": 194,
-    "pending": 2,
-    "dead": 7,
+    "checked": 1260,
+    "ok": 1073,
+    "geoBlocked": 190,
+    "pending": 4,
+    "dead": 12,
     "promotedBackups": 0,
-    "restored": 2,
-    "quarantined": 85
+    "restored": 19,
+    "quarantined": 78
   },
   "deadReasons": {
-    "CORS refusé pour l'appli Android": 1,
-    "HTTP 404": 1,
-    "segment : HTTP 404": 4,
-    "HTTP 502": 1
+    "HTTP 404": 12
   },
   "geoBlocked": [
     {
@@ -963,14 +960,6 @@
       "code": 403
     },
     {
-      "name": "Esport3 (1080p)",
-      "country": "ES",
-      "group": "Sport",
-      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-      "reason": "segment refusé (HTTP 403)",
-      "code": 403
-    },
-    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1395,14 +1384,6 @@
       "code": 403
     },
     {
-      "name": "WDEF-TV News Chattanooga TN (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u8",
-      "reason": "segment refusé (HTTP 403)",
-      "code": 403
-    },
-    {
       "name": "Newsy (1080p)",
       "country": "US",
       "group": "News",
@@ -1547,22 +1528,6 @@
       "code": 200
     },
     {
-      "name": "Cine Hispano (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "Cine Familiar (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "CCTV-13 新闻",
       "country": "CN",
       "group": "China",
@@ -1573,75 +1538,130 @@
   ],
   "pending": [
     {
-      "name": "Epic Music (1080p)",
-      "country": "IN",
-      "group": "Music",
-      "url": "https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8",
+      "name": "TV Alsace (1080p)",
+      "country": "FR",
+      "group": "France",
+      "url": "http://194.163.157.137:8080/hls/radioalsace.m3u8",
       "reason": "délai dépassé"
+    },
+    {
+      "name": "Westerns 4U (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://181.224.255.210:8001/play/a0rq/index.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "TV Mulhouse (1080p)",
+      "country": "FR",
+      "group": "France",
+      "url": "http://194.163.157.137:8080/hls/radiomulhouse.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Sportivnyy (1080p)",
+      "country": "RU",
+      "group": "Sport",
+      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    }
+  ],
+  "dead": [
+    {
+      "name": "Horse TV (720p)",
+      "country": "IT",
+      "group": "Sport",
+      "url": "https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Nautical Channel (720p)",
+      "country": "IT",
+      "group": "Sport",
+      "url": "https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Just for Laughs Gags (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://streams2.sofast.tv/ptnr-yupptv/title-JUST_FOR_LAUGHS_GAGS_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2790d143-5874-4146-bf91-9063c52b2f15/manifest.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "iHolyfield TV",
+      "country": "US",
+      "group": "USA",
+      "url": "https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Wazobia Max TV Port-Harcourt (720p)",
+      "country": "NG",
+      "group": "Afrique",
+      "url": "https://wazobia.live:8333/channel/wmaxph.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Cine Hispano (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Cine Familiar (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Diaspora 24",
+      "country": "SN",
+      "group": "Afrique",
+      "url": "https://vdo3.pro-fhi.net:3218/stream/play.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
       "name": "Telesambre (504p)",
       "country": "BE",
       "group": "France",
       "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
-      "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "Hitradio O3 (720p)",
-      "country": "AT",
-      "group": "Music",
-      "url": "https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/master.m3u8",
-      "reason": "CORS refusé pour l'appli Android",
-      "code": 200
-    },
-    {
-      "name": "Salvation TV (576p)",
-      "country": "NG",
-      "group": "Afrique",
-      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_017/Stream/playlist.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Tayari West TV (1080p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://stream.hydeinnovations.com/tarari-west/index.m3u8",
-      "reason": "segment : HTTP 404",
+      "name": "ACTV (504p)",
+      "country": "BE",
+      "group": "France",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Lollywood HD TV",
-      "country": "CD",
-      "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
-      "reason": "segment : HTTP 404",
+      "name": "Télé MB",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Balafon TV",
-      "country": "CM",
+      "name": "Champion TV",
+      "country": "CI",
       "group": "Afrique",
-      "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
-      "reason": "HTTP 502",
-      "code": 502
-    },
-    {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "segment : HTTP 404",
+      "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
+      "reason": "HTTP 404",
       "code": 404
     }
   ]
