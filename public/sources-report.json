@@ -1,20 +1,21 @@
 {
-  "generatedAt": "2026-12-31T13:42:23.257Z",
+  "generatedAt": "2026-12-31T22:58:47.151Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1277,
-    "ok": 1057,
-    "geoBlocked": 208,
+    "checked": 1268,
+    "ok": 1048,
+    "geoBlocked": 212,
     "pending": 3,
-    "dead": 11,
+    "dead": 12,
     "promotedBackups": 0,
-    "restored": 2,
-    "quarantined": 75
+    "restored": 7,
+    "quarantined": 80
   },
   "deadReasons": {
-    "HTTP 404": 5,
-    "segment : HTTP 404": 5,
-    "variante : HTTP 404": 1
+    "HTTP 404": 7,
+    "délai dépassé": 2,
+    "connexion refusée": 1,
+    "segment : HTTP 404": 2
   },
   "geoBlocked": [
     {
@@ -962,6 +963,14 @@
       "code": 403
     },
     {
+      "name": "Esport3 (1080p)",
+      "country": "ES",
+      "group": "Sport",
+      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+      "reason": "segment refusé (HTTP 403)",
+      "code": 403
+    },
+    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1119,6 +1128,14 @@
       "group": "Kids",
       "url": "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
       "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "TVI Ficcao (720p)",
+      "country": "PT",
+      "group": "Series",
+      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
     {
@@ -1402,10 +1419,26 @@
       "code": 403
     },
     {
+      "name": "CNA (360p)",
+      "country": "DZ",
+      "group": "Afrique",
+      "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "France 4 (1080p)",
       "country": "FR",
       "group": "France",
       "url": "https://sv1.data-stream.top/8c0a287e56a6e1843143904778be3775b4d3edd4fba4ffcc3f72638c7a71d4d4/hls/francetv4.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "ILTV (720p)",
+      "country": "FR",
+      "group": "France",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1684,6 +1717,69 @@
   ],
   "pending": [
     {
+      "name": "Teletubbies (720p)",
+      "country": "GB",
+      "group": "Kids",
+      "url": "https://dv8lsrd8fecw9.cloudfront.net/master.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Venus Media (1080p)",
+      "country": "PY",
+      "group": "Music",
+      "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "ACTV (504p)",
+      "country": "BE",
+      "group": "France",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
+      "reason": "délai dépassé"
+    }
+  ],
+  "dead": [
+    {
+      "name": "CAN TV27 (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "NAT TV (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "WATC-DT 57.2 (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://uni01rtmp.tulix.tv/watc57-2/watc57-2/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Extrema TV (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "VM Latino (720p)",
+      "country": "CR",
+      "group": "Music",
+      "url": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
       "name": "Aqlvoy",
       "country": "UZ",
       "group": "Kids",
@@ -1698,101 +1794,43 @@
       "reason": "connexion refusée"
     },
     {
+      "name": "Bukedde TV 2 (576p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://stream.hydeinnovations.com/bukedde2flussonic/index.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "KRC TV",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "WATC-DT 57.1 (720p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Diaspora 24",
+      "country": "SN",
+      "group": "Afrique",
+      "url": "https://vdo3.pro-fhi.net:3218/stream/play.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
       "name": "Telesambre (504p)",
       "country": "BE",
       "group": "France",
       "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
       "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "Radio Tele Sentinel",
-      "country": "US",
-      "group": "USA",
-      "url": "https://59d39900ebfb8.streamlock.net/radiotelesentinel/radiotelesentinel/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Dream TV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "TV West (720p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://stream.hydeinnovations.com/tvwest-flussonic/index.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "PBC Tapesh TV (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Chandel TV (720p)",
-      "country": "TG",
-      "group": "Afrique",
-      "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Hmong Star TV (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8",
-      "reason": "variante : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Sportivnyy (1080p)",
-      "country": "RU",
-      "group": "Sport",
-      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "FORT TV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "TRT Diyanet Cocuk (720p)",
-      "country": "TR",
-      "group": "Kids",
-      "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
     }
   ]
 }
