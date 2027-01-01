@@ -180,7 +180,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "HTTP 503"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -368,7 +368,7 @@
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T11:25:18.503Z",
     "okRuns": 0,
-    "lastReason": "connexion refusée"
+    "lastReason": "CORS refusé pour l'appli Android"
   },
   {
     "channel": {
@@ -603,21 +603,6 @@
   },
   {
     "channel": {
-      "name": "RL PRO TV (480p)",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-29T14:17:26.631Z"
-    },
-    "reason": "réponse qui n'est pas un flux HLS",
-    "since": "2026-12-29T22:57:30.368Z",
-    "okRuns": 1,
-    "lastReason": "variante : réponse qui n'est pas un flux HLS"
-  },
-  {
-    "channel": {
       "name": "Champion TV",
       "country": "CI",
       "group": "Afrique",
@@ -662,21 +647,6 @@
   },
   {
     "channel": {
-      "name": "Chandel TV (720p)",
-      "country": "TG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-24T22:21:55.869Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2026-12-31T13:42:23.257Z",
-    "okRuns": 1,
-    "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
       "name": "Hmong Star TV (720p)",
       "country": "US",
       "group": "USA",
@@ -689,36 +659,6 @@
     "since": "2026-12-31T13:42:23.257Z",
     "okRuns": 0,
     "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-30T23:07:26.878Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-31T13:42:23.257Z",
-    "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
-      "group": "Music",
-      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
-      "source": "iptv-org/api-2026-10-thematique",
-      "restoredAt": "2026-12-30T23:07:26.878Z"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2026-12-31T13:42:23.257Z",
-    "okRuns": 1,
-    "lastReason": "segment : HTTP 404"
   },
   {
     "channel": {
@@ -759,7 +699,7 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-31T22:58:47.151Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "HTTP 404"
   },
   {
@@ -788,7 +728,7 @@
     "reason": "HTTP 404",
     "since": "2026-12-31T22:58:47.151Z",
     "okRuns": 0,
-    "lastReason": "HTTP 404"
+    "lastReason": "délai dépassé"
   },
   {
     "channel": {
@@ -832,63 +772,8 @@
     },
     "reason": "HTTP 404",
     "since": "2026-12-31T22:58:47.151Z",
-    "okRuns": 1,
+    "okRuns": 0,
     "lastReason": "HTTP 404"
-  },
-  {
-    "channel": {
-      "name": "Number 1 Damar (720p)",
-      "country": "TR",
-      "group": "Music",
-      "logo": "https://i.imgur.com/rYtbAGZ.png",
-      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8",
-      "source": "iptv-org/api-2026-10-thematique-monde"
-    },
-    "reason": "segment : HTTP 404",
-    "since": "2027-01-01T04:46:04.113Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Dream Channel (1080p)",
-      "country": "CM",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-24T22:21:55.869Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2027-01-01T04:46:04.113Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "ACTV (504p)",
-      "country": "BE",
-      "group": "France",
-      "logo": "https://files.catbox.moe/8v2y8m.png",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
-      "source": "iptv-org/api-2026-10-fr",
-      "restoredAt": "2026-12-31T04:29:40.093Z"
-    },
-    "reason": "délai dépassé",
-    "since": "2027-01-01T04:46:04.113Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
-      "name": "Tele Regency TV (576p)",
-      "country": "NG",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-31T22:58:47.151Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2027-01-01T04:46:04.113Z",
-    "okRuns": 1
   },
   {
     "channel": {
@@ -902,7 +787,8 @@
     },
     "reason": "HTTP 404",
     "since": "2027-01-01T14:14:23.477Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -916,7 +802,7 @@
     },
     "reason": "HTTP 404",
     "since": "2027-01-01T14:14:23.477Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -930,7 +816,8 @@
     },
     "reason": "HTTP 404",
     "since": "2027-01-01T14:14:23.477Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -944,7 +831,8 @@
     },
     "reason": "HTTP 404",
     "since": "2027-01-01T14:14:23.477Z",
-    "okRuns": 0
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -958,7 +846,7 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2027-01-01T14:14:23.477Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -972,6 +860,75 @@
     },
     "reason": "HTTP 404",
     "since": "2027-01-01T14:14:23.477Z",
+    "okRuns": 1
+  },
+  {
+    "channel": {
+      "name": "PTC Chakde (720p)",
+      "country": "IN",
+      "group": "Music",
+      "logo": "https://dtil.tmsimg.com/assets/s143681_ld_h15_aa.png?lock=720x540",
+      "url": "https://cdn.pishow.tv/ott/live/449/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique-monde"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2027-01-01T23:02:30.034Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Rai 5",
+      "country": "IT",
+      "group": "Italy",
+      "logo": "",
+      "url": "http://team-tv.co:81/rai5/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-11-23T16:55:59.228Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2027-01-01T23:02:30.034Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Afrobeat Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
+      "source": "github.com/bermufine/rdcongo",
+      "restoredAt": "2026-12-19T20:44:34.920Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2027-01-01T23:02:30.034Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "KTV (1080p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://stream.kingdommediaug.com/ktv/video.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2026-12-21T23:55:51.044Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2027-01-01T23:02:30.034Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Dream TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "logo": "",
+      "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2027-01-01T04:46:04.113Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2027-01-01T23:02:30.034Z",
     "okRuns": 0
   }
 ]

@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2027-01-01T14:14:23.477Z",
+  "generatedAt": "2027-01-01T23:02:30.034Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1269,
-    "ok": 1058,
-    "geoBlocked": 213,
-    "pending": 0,
-    "dead": 6,
+    "checked": 1271,
+    "ok": 1059,
+    "geoBlocked": 211,
+    "pending": 4,
+    "dead": 5,
     "promotedBackups": 0,
     "restored": 8,
-    "quarantined": 68
+    "quarantined": 65
   },
   "deadReasons": {
-    "HTTP 404": 5,
-    "CORS refusé pour l'appli Android": 1
+    "segment : HTTP 404": 4,
+    "HTTP 404": 1
   },
   "geoBlocked": [
     {
@@ -961,6 +961,14 @@
       "code": 403
     },
     {
+      "name": "Esport3 (1080p)",
+      "country": "ES",
+      "group": "Sport",
+      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
+      "reason": "segment refusé (HTTP 403)",
+      "code": 403
+    },
+    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1089,14 +1097,6 @@
       "code": 403
     },
     {
-      "name": "Ondambiental TV (360p)",
-      "country": "CO",
-      "group": "Music",
-      "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Pop Up (1080p)",
       "country": "GB",
       "group": "Kids",
@@ -1118,6 +1118,14 @@
       "group": "Kids",
       "url": "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
       "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "TVI Ficcao (720p)",
+      "country": "PT",
+      "group": "Series",
+      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
+      "reason": "segment refusé (HTTP 403)",
       "code": 403
     },
     {
@@ -1277,14 +1285,6 @@
       "country": "IN",
       "group": "Music",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "TRT Cocuk (1440p)",
-      "country": "TR",
-      "group": "Kids",
-      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1529,14 +1529,6 @@
       "code": 403
     },
     {
-      "name": "Equidia (1080p)",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "CCTV-1 综合",
       "country": "CN",
       "group": "China",
@@ -1697,14 +1689,6 @@
       "code": 403
     },
     {
-      "name": "Public Sénat",
-      "country": "FR",
-      "group": "France",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Cine Hispano (1080p)",
       "country": "US",
       "group": "USA",
@@ -1721,53 +1705,75 @@
       "code": 403
     }
   ],
-  "pending": [],
-  "dead": [
+  "pending": [
     {
-      "name": "Capuchin TV",
-      "country": "KE",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
+      "name": "Ondambiental TV (360p)",
+      "country": "CO",
+      "group": "Music",
+      "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
+      "reason": "délai dépassé"
     },
     {
-      "name": "PLEX TV (720p)",
+      "name": "Urbano TV (720p)",
+      "country": "CR",
+      "group": "Music",
+      "url": "https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "CRTV",
       "country": "CM",
       "group": "Afrique",
-      "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
-      "reason": "HTTP 404",
+      "url": "https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "Sportivnyy (1080p)",
+      "country": "RU",
+      "group": "Sport",
+      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+      "reason": "HTTP 503",
+      "code": 503
+    }
+  ],
+  "dead": [
+    {
+      "name": "PTC Chakde (720p)",
+      "country": "IN",
+      "group": "Music",
+      "url": "https://cdn.pishow.tv/ott/live/449/master.m3u8",
+      "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "MERU TV (720p)",
-      "country": "KE",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
-      "reason": "HTTP 404",
+      "name": "Rai 5",
+      "country": "IT",
+      "group": "Italy",
+      "url": "http://team-tv.co:81/rai5/index.m3u8",
+      "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Dodoma TV (360p)",
-      "country": "TZ",
-      "group": "Afrique",
-      "url": "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Lollywood HD TV",
+      "name": "Afrobeat Tv",
       "country": "CD",
       "group": "Afrique",
-      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
-      "reason": "CORS refusé pour l'appli Android",
-      "code": 200
+      "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
     },
     {
-      "name": "FORT TV (480p)",
+      "name": "KTV (1080p)",
       "country": "UG",
       "group": "Afrique",
-      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "url": "https://stream.kingdommediaug.com/ktv/video.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Dream TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
       "reason": "HTTP 404",
       "code": 404
     }
