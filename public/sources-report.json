@@ -1,21 +1,20 @@
 {
-  "generatedAt": "2026-12-31T22:58:47.151Z",
+  "generatedAt": "2027-01-01T04:46:04.113Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1268,
-    "ok": 1048,
-    "geoBlocked": 212,
-    "pending": 3,
-    "dead": 12,
+    "checked": 1263,
+    "ok": 1056,
+    "geoBlocked": 209,
+    "pending": 4,
+    "dead": 4,
     "promotedBackups": 0,
-    "restored": 7,
-    "quarantined": 80
+    "restored": 10,
+    "quarantined": 74
   },
   "deadReasons": {
-    "HTTP 404": 7,
-    "délai dépassé": 2,
-    "connexion refusée": 1,
-    "segment : HTTP 404": 2
+    "segment : HTTP 404": 1,
+    "HTTP 404": 2,
+    "délai dépassé": 1
   },
   "geoBlocked": [
     {
@@ -1131,14 +1130,6 @@
       "code": 403
     },
     {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "Video Rola (1080p)",
       "country": "IT",
       "group": "Music",
@@ -1419,26 +1410,10 @@
       "code": 403
     },
     {
-      "name": "CNA (360p)",
-      "country": "DZ",
-      "group": "Afrique",
-      "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "France 4 (1080p)",
       "country": "FR",
       "group": "France",
       "url": "https://sv1.data-stream.top/8c0a287e56a6e1843143904778be3775b4d3edd4fba4ffcc3f72638c7a71d4d4/hls/francetv4.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "ILTV (720p)",
-      "country": "FR",
-      "group": "France",
-      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1717,18 +1692,50 @@
   ],
   "pending": [
     {
-      "name": "Teletubbies (720p)",
-      "country": "GB",
+      "name": "Bolajon (576p)",
+      "country": "UZ",
       "group": "Kids",
-      "url": "https://dv8lsrd8fecw9.cloudfront.net/master.m3u8",
+      "url": "https://stream8.cinerama.uz/1007/playlist.m3u8",
       "reason": "délai dépassé"
     },
     {
-      "name": "Venus Media (1080p)",
-      "country": "PY",
-      "group": "Music",
-      "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+      "name": "V gostyakh u skazki (1080p)",
+      "country": "RU",
+      "group": "Kids",
+      "url": "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8",
       "reason": "délai dépassé"
+    },
+    {
+      "name": "365 days TV (576p)",
+      "country": "RU",
+      "group": "Documentary",
+      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
+      "reason": "délai dépassé"
+    },
+    {
+      "name": "AT5",
+      "country": "NL",
+      "group": "Netherlands",
+      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+      "reason": "délai dépassé"
+    }
+  ],
+  "dead": [
+    {
+      "name": "Number 1 Damar (720p)",
+      "country": "TR",
+      "group": "Music",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Dream Channel (1080p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
       "name": "ACTV (504p)",
@@ -1736,101 +1743,14 @@
       "group": "France",
       "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
       "reason": "délai dépassé"
-    }
-  ],
-  "dead": [
-    {
-      "name": "CAN TV27 (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
     },
     {
-      "name": "NAT TV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "WATC-DT 57.2 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://uni01rtmp.tulix.tv/watc57-2/watc57-2/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Extrema TV (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "VM Latino (720p)",
-      "country": "CR",
-      "group": "Music",
-      "url": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Aqlvoy",
-      "country": "UZ",
-      "group": "Kids",
-      "url": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "TeleHit (576p)",
-      "country": "MX",
-      "group": "Latino",
-      "url": "http://200.115.120.1:8000/play/ca048/index.m3u8",
-      "reason": "connexion refusée"
-    },
-    {
-      "name": "Bukedde TV 2 (576p)",
-      "country": "UG",
+      "name": "Tele Regency TV (576p)",
+      "country": "NG",
       "group": "Afrique",
-      "url": "https://stream.hydeinnovations.com/bukedde2flussonic/index.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "KRC TV",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://channels.ad-ug.com/live/ch03/index.m3u8",
+      "url": "https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8",
       "reason": "HTTP 404",
       "code": 404
-    },
-    {
-      "name": "WATC-DT 57.1 (720p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8",
-      "reason": "HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Diaspora 24",
-      "country": "SN",
-      "group": "Afrique",
-      "url": "https://vdo3.pro-fhi.net:3218/stream/play.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Telesambre (504p)",
-      "country": "BE",
-      "group": "France",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
-      "reason": "délai dépassé"
     }
   ]
 }
