@@ -1,20 +1,19 @@
 {
-  "generatedAt": "2027-01-01T04:46:04.113Z",
+  "generatedAt": "2027-01-01T14:14:23.477Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1263,
-    "ok": 1056,
-    "geoBlocked": 209,
-    "pending": 4,
-    "dead": 4,
+    "checked": 1269,
+    "ok": 1058,
+    "geoBlocked": 213,
+    "pending": 0,
+    "dead": 6,
     "promotedBackups": 0,
-    "restored": 10,
-    "quarantined": 74
+    "restored": 8,
+    "quarantined": 68
   },
   "deadReasons": {
-    "segment : HTTP 404": 1,
-    "HTTP 404": 2,
-    "délai dépassé": 1
+    "HTTP 404": 5,
+    "CORS refusé pour l'appli Android": 1
   },
   "geoBlocked": [
     {
@@ -962,14 +961,6 @@
       "code": 403
     },
     {
-      "name": "Esport3 (1080p)",
-      "country": "ES",
-      "group": "Sport",
-      "url": "https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8",
-      "reason": "segment refusé (HTTP 403)",
-      "code": 403
-    },
-    {
       "name": "K19",
       "country": "AT",
       "group": "Sport",
@@ -1290,6 +1281,14 @@
       "code": 403
     },
     {
+      "name": "TRT Cocuk (1440p)",
+      "country": "TR",
+      "group": "Kids",
+      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "France 2",
       "country": "FR",
       "group": "France",
@@ -1410,10 +1409,26 @@
       "code": 403
     },
     {
+      "name": "CNA (360p)",
+      "country": "DZ",
+      "group": "Afrique",
+      "url": "https://live.creacast.com/cna/stream/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "France 4 (1080p)",
       "country": "FR",
       "group": "France",
       "url": "https://sv1.data-stream.top/8c0a287e56a6e1843143904778be3775b4d3edd4fba4ffcc3f72638c7a71d4d4/hls/francetv4.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "ILTV (720p)",
+      "country": "FR",
+      "group": "France",
+      "url": "https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1511,6 +1526,14 @@
       "group": "Canada",
       "url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8",
       "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "Equidia (1080p)",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
     {
@@ -1674,6 +1697,14 @@
       "code": 403
     },
     {
+      "name": "Public Sénat",
+      "country": "FR",
+      "group": "France",
+      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8",
+      "reason": "variante : HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Cine Hispano (1080p)",
       "country": "US",
       "group": "USA",
@@ -1690,65 +1721,53 @@
       "code": 403
     }
   ],
-  "pending": [
-    {
-      "name": "Bolajon (576p)",
-      "country": "UZ",
-      "group": "Kids",
-      "url": "https://stream8.cinerama.uz/1007/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "V gostyakh u skazki (1080p)",
-      "country": "RU",
-      "group": "Kids",
-      "url": "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "365 days TV (576p)",
-      "country": "RU",
-      "group": "Documentary",
-      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "AT5",
-      "country": "NL",
-      "group": "Netherlands",
-      "url": "https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "reason": "délai dépassé"
-    }
-  ],
+  "pending": [],
   "dead": [
     {
-      "name": "Number 1 Damar (720p)",
-      "country": "TR",
-      "group": "Music",
-      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Dream Channel (1080p)",
-      "country": "CM",
+      "name": "Capuchin TV",
+      "country": "KE",
       "group": "Afrique",
-      "url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
+      "url": "https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "ACTV (504p)",
-      "country": "BE",
-      "group": "France",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
-      "reason": "délai dépassé"
+      "name": "PLEX TV (720p)",
+      "country": "CM",
+      "group": "Afrique",
+      "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
     },
     {
-      "name": "Tele Regency TV (576p)",
-      "country": "NG",
+      "name": "MERU TV (720p)",
+      "country": "KE",
       "group": "Afrique",
-      "url": "https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8",
+      "url": "https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Dodoma TV (360p)",
+      "country": "TZ",
+      "group": "Afrique",
+      "url": "https://goliveafrica.media:9998/live/625965017ed69/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Lollywood HD TV",
+      "country": "CD",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
+      "reason": "CORS refusé pour l'appli Android",
+      "code": 200
+    },
+    {
+      "name": "FORT TV (480p)",
+      "country": "UG",
+      "group": "Afrique",
+      "url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
       "reason": "HTTP 404",
       "code": 404
     }
