@@ -1,20 +1,23 @@
 {
-  "generatedAt": "2027-01-02T04:13:15.144Z",
+  "generatedAt": "2027-01-02T12:50:16.389Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1274,
-    "ok": 1056,
-    "geoBlocked": 212,
+    "checked": 1269,
+    "ok": 1052,
+    "geoBlocked": 211,
     "pending": 1,
-    "dead": 7,
+    "dead": 9,
     "promotedBackups": 0,
-    "restored": 2,
-    "quarantined": 70
+    "restored": 4,
+    "quarantined": 75
   },
   "deadReasons": {
-    "segment : HTTP 404": 3,
-    "HTTP 503": 1,
-    "HTTP 404": 3
+    "certificat invalide": 1,
+    "HTTP 404": 3,
+    "flux terminé (ENDLIST)": 1,
+    "segment : HTTP 404": 1,
+    "réponse qui n'est pas un flux HLS": 2,
+    "variante : réponse qui n'est pas un flux HLS": 1
   },
   "geoBlocked": [
     {
@@ -482,14 +485,6 @@
       "code": 403
     },
     {
-      "name": "Pasiones Latin America (1080p)",
-      "country": "US",
-      "group": "Latino",
-      "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
       "name": "RMC Life (1080p)",
       "country": "FR",
       "group": "France",
@@ -718,6 +713,14 @@
       "country": "US",
       "group": "USA",
       "url": "https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
+      "name": "ARTN TV (1080p)",
+      "country": "US",
+      "group": "USA",
+      "url": "https://streamer1.connectto.com/ARTN_mobile/index.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1127,14 +1130,6 @@
       "group": "Kids",
       "url": "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
       "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "TVI Ficcao (720p)",
-      "country": "PT",
-      "group": "Series",
-      "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
     {
@@ -1716,69 +1711,85 @@
   ],
   "pending": [
     {
+      "name": "Sensacion Costa",
+      "country": "CL",
+      "group": "Music",
+      "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8",
+      "reason": "HTTP 500",
+      "code": 500
+    }
+  ],
+  "dead": [
+    {
       "name": "CRTV News",
       "country": "CM",
       "group": "Afrique",
       "url": "https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8",
       "reason": "certificat invalide"
-    }
-  ],
-  "dead": [
-    {
-      "name": "La Deux",
-      "country": "BE",
-      "group": "Belgium",
-      "url": "http://41.205.93.154/TIPIK/index.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
     },
     {
-      "name": "Sportivnyy (1080p)",
-      "country": "RU",
-      "group": "Sport",
-      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "reason": "HTTP 503",
-      "code": 503
-    },
-    {
-      "name": "Télé MB",
-      "country": "BE",
-      "group": "Belgium",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
+      "name": "Itage TV (480p)",
+      "country": "NG",
+      "group": "Afrique",
+      "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_011/Stream/playlist.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Telesambre (504p)",
-      "country": "BE",
-      "group": "France",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
+      "name": "Mahaasin TV",
+      "country": "TZ",
+      "group": "Afrique",
+      "url": "https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8",
       "reason": "HTTP 404",
       "code": 404
     },
     {
-      "name": "Totalmusic 2000s (720p)",
-      "country": "GB",
+      "name": "Parranda Vallenata (720p)",
+      "country": "CO",
       "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
+      "url": "https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8",
+      "reason": "flux terminé (ENDLIST)",
+      "code": 200
     },
     {
-      "name": "Totalmusic 80s (720p)",
-      "country": "GB",
+      "name": "Slager Original",
+      "country": "CZ",
       "group": "Music",
-      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "url": "https://stream-13.mazana.tv/slagroriginal.m3u8s",
       "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "ACTV (504p)",
-      "country": "BE",
-      "group": "France",
-      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
+      "name": "Digital Channel (480p)",
+      "country": "BJ",
+      "group": "Afrique",
+      "url": "https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8",
       "reason": "HTTP 404",
       "code": 404
+    },
+    {
+      "name": "Espoir Tv",
+      "country": "CD",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live:19360/espoir-tv-stream/espoir-tv-stream.m3u8",
+      "reason": "réponse qui n'est pas un flux HLS",
+      "code": 200
+    },
+    {
+      "name": "RL PRO TV (480p)",
+      "country": "CD",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8",
+      "reason": "variante : réponse qui n'est pas un flux HLS",
+      "code": 200
+    },
+    {
+      "name": "Lollywood HD TV",
+      "country": "CD",
+      "group": "Afrique",
+      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
+      "reason": "réponse qui n'est pas un flux HLS",
+      "code": 200
     }
   ]
 }
