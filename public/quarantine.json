@@ -180,7 +180,7 @@
     "reason": "HTTP 503",
     "since": "2026-12-04T09:24:44.400Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 503"
   },
   {
     "channel": {
@@ -367,7 +367,7 @@
     },
     "reason": "CORS refusé pour l'appli Android",
     "since": "2026-12-20T11:25:18.503Z",
-    "okRuns": 0,
+    "okRuns": 1,
     "lastReason": "CORS refusé pour l'appli Android"
   },
   {
@@ -728,7 +728,7 @@
     "reason": "HTTP 404",
     "since": "2026-12-31T22:58:47.151Z",
     "okRuns": 0,
-    "lastReason": "délai dépassé"
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -792,20 +792,6 @@
   },
   {
     "channel": {
-      "name": "PLEX TV (720p)",
-      "country": "CM",
-      "group": "Afrique",
-      "logo": "",
-      "url": "http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2026-12-30T04:18:48.166Z"
-    },
-    "reason": "HTTP 404",
-    "since": "2027-01-01T14:14:23.477Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "MERU TV (720p)",
       "country": "KE",
       "group": "Afrique",
@@ -836,20 +822,6 @@
   },
   {
     "channel": {
-      "name": "Lollywood HD TV",
-      "country": "CD",
-      "group": "Afrique",
-      "logo": "",
-      "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
-      "source": "iptv-org (api/streams)",
-      "restoredAt": "2027-01-01T04:46:04.113Z"
-    },
-    "reason": "CORS refusé pour l'appli Android",
-    "since": "2027-01-01T14:14:23.477Z",
-    "okRuns": 1
-  },
-  {
-    "channel": {
       "name": "FORT TV (480p)",
       "country": "UG",
       "group": "Afrique",
@@ -860,7 +832,8 @@
     },
     "reason": "HTTP 404",
     "since": "2027-01-01T14:14:23.477Z",
-    "okRuns": 1
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
   },
   {
     "channel": {
@@ -873,7 +846,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2027-01-01T23:02:30.034Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -887,7 +860,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2027-01-01T23:02:30.034Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -901,7 +874,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2027-01-01T23:02:30.034Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -915,7 +888,7 @@
     },
     "reason": "segment : HTTP 404",
     "since": "2027-01-01T23:02:30.034Z",
-    "okRuns": 0
+    "okRuns": 1
   },
   {
     "channel": {
@@ -929,6 +902,105 @@
     },
     "reason": "HTTP 404",
     "since": "2027-01-01T23:02:30.034Z",
+    "okRuns": 0,
+    "lastReason": "HTTP 404"
+  },
+  {
+    "channel": {
+      "name": "La Deux",
+      "country": "BE",
+      "group": "Belgium",
+      "logo": "",
+      "url": "http://41.205.93.154/TIPIK/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2027-01-01T04:46:04.113Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2027-01-02T04:13:15.144Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Sportivnyy (1080p)",
+      "country": "RU",
+      "group": "Sport",
+      "logo": "https://i.imgur.com/ujS6mMo.png",
+      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2027-01-01T04:46:04.113Z"
+    },
+    "reason": "HTTP 503",
+    "since": "2027-01-02T04:13:15.144Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Télé MB",
+      "country": "BE",
+      "group": "Belgium",
+      "logo": "",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
+      "source": "iptv-org (api/streams)",
+      "restoredAt": "2027-01-01T14:14:23.477Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2027-01-02T04:13:15.144Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Telesambre (504p)",
+      "country": "BE",
+      "group": "France",
+      "logo": "https://i.imgur.com/TuIAkA3.png",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
+      "source": "iptv-org/api-2026-10-fr",
+      "restoredAt": "2027-01-01T14:14:23.477Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2027-01-02T04:13:15.144Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2027-01-01T23:02:30.034Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2027-01-02T04:13:15.144Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "Totalmusic 80s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "logo": "https://static.elektamedia.com/ch/tmc_80s.png",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+      "source": "iptv-org/api-2026-10-thematique",
+      "restoredAt": "2027-01-01T23:02:30.034Z"
+    },
+    "reason": "segment : HTTP 404",
+    "since": "2027-01-02T04:13:15.144Z",
+    "okRuns": 0
+  },
+  {
+    "channel": {
+      "name": "ACTV (504p)",
+      "country": "BE",
+      "group": "France",
+      "logo": "https://files.catbox.moe/8v2y8m.png",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
+      "source": "iptv-org/api-2026-10-fr",
+      "restoredAt": "2027-01-01T23:02:30.034Z"
+    },
+    "reason": "HTTP 404",
+    "since": "2027-01-02T04:13:15.144Z",
     "okRuns": 0
   }
 ]

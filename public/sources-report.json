@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2027-01-01T23:02:30.034Z",
+  "generatedAt": "2027-01-02T04:13:15.144Z",
   "note": "Vérification depuis un serveur aux États-Unis : « bloquée par pays » = le serveur répond mais refuse l'accès (HTTP 403/451) ; la chaîne marche probablement dans son pays d'origine. « pending » = premier échec, gardée. « dead » = mise en quarantaine : retestée à chaque passage et remise dans la playlist après deux succès de suite.",
   "counts": {
-    "checked": 1271,
-    "ok": 1059,
-    "geoBlocked": 211,
-    "pending": 4,
-    "dead": 5,
+    "checked": 1274,
+    "ok": 1056,
+    "geoBlocked": 212,
+    "pending": 1,
+    "dead": 7,
     "promotedBackups": 0,
-    "restored": 8,
-    "quarantined": 65
+    "restored": 2,
+    "quarantined": 70
   },
   "deadReasons": {
-    "segment : HTTP 404": 4,
-    "HTTP 404": 1
+    "segment : HTTP 404": 3,
+    "HTTP 503": 1,
+    "HTTP 404": 3
   },
   "geoBlocked": [
     {
@@ -481,6 +482,14 @@
       "code": 403
     },
     {
+      "name": "Pasiones Latin America (1080p)",
+      "country": "US",
+      "group": "Latino",
+      "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "RMC Life (1080p)",
       "country": "FR",
       "group": "France",
@@ -709,14 +718,6 @@
       "country": "US",
       "group": "USA",
       "url": "https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8",
-      "reason": "HTTP 403 (accès refusé)",
-      "code": 403
-    },
-    {
-      "name": "ARTN TV (1080p)",
-      "country": "US",
-      "group": "USA",
-      "url": "https://streamer1.connectto.com/ARTN_mobile/index.m3u8",
       "reason": "HTTP 403 (accès refusé)",
       "code": 403
     },
@@ -1097,6 +1098,14 @@
       "code": 403
     },
     {
+      "name": "Ondambiental TV (360p)",
+      "country": "CO",
+      "group": "Music",
+      "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
+      "reason": "HTTP 403 (accès refusé)",
+      "code": 403
+    },
+    {
       "name": "Pop Up (1080p)",
       "country": "GB",
       "group": "Kids",
@@ -1125,7 +1134,7 @@
       "country": "PT",
       "group": "Series",
       "url": "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8",
-      "reason": "segment refusé (HTTP 403)",
+      "reason": "variante : HTTP 403 (accès refusé)",
       "code": 403
     },
     {
@@ -1707,25 +1716,21 @@
   ],
   "pending": [
     {
-      "name": "Ondambiental TV (360p)",
-      "country": "CO",
-      "group": "Music",
-      "url": "https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "Urbano TV (720p)",
-      "country": "CR",
-      "group": "Music",
-      "url": "https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8",
-      "reason": "délai dépassé"
-    },
-    {
-      "name": "CRTV",
+      "name": "CRTV News",
       "country": "CM",
       "group": "Afrique",
-      "url": "https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8",
-      "reason": "délai dépassé"
+      "url": "https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8",
+      "reason": "certificat invalide"
+    }
+  ],
+  "dead": [
+    {
+      "name": "La Deux",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "http://41.205.93.154/TIPIK/index.m3u8",
+      "reason": "segment : HTTP 404",
+      "code": 404
     },
     {
       "name": "Sportivnyy (1080p)",
@@ -1734,46 +1739,44 @@
       "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
       "reason": "HTTP 503",
       "code": 503
-    }
-  ],
-  "dead": [
+    },
     {
-      "name": "PTC Chakde (720p)",
-      "country": "IN",
+      "name": "Télé MB",
+      "country": "BE",
+      "group": "Belgium",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Telesambre (504p)",
+      "country": "BE",
+      "group": "France",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8",
+      "reason": "HTTP 404",
+      "code": 404
+    },
+    {
+      "name": "Totalmusic 2000s (720p)",
+      "country": "GB",
       "group": "Music",
-      "url": "https://cdn.pishow.tv/ott/live/449/master.m3u8",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Rai 5",
-      "country": "IT",
-      "group": "Italy",
-      "url": "http://team-tv.co:81/rai5/index.m3u8",
+      "name": "Totalmusic 80s (720p)",
+      "country": "GB",
+      "group": "Music",
+      "url": "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
       "reason": "segment : HTTP 404",
       "code": 404
     },
     {
-      "name": "Afrobeat Tv",
-      "country": "CD",
-      "group": "Afrique",
-      "url": "https://stream.ecable.tv/afrobeats/index.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "KTV (1080p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://stream.kingdommediaug.com/ktv/video.m3u8",
-      "reason": "segment : HTTP 404",
-      "code": 404
-    },
-    {
-      "name": "Dream TV (480p)",
-      "country": "UG",
-      "group": "Afrique",
-      "url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "name": "ACTV (504p)",
+      "country": "BE",
+      "group": "France",
+      "url": "https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8",
       "reason": "HTTP 404",
       "code": 404
     }
